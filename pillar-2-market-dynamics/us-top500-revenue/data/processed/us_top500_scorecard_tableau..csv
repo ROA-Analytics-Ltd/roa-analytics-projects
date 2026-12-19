@@ -1,0 +1,2491 @@
+company,metric,metric_order,value,value_text,change_pp,arrow_up,arrow_down
+Abbott Laboratories,Revenue growth,1,0.056686532,5.70%,5.6686532,?,
+Abbott Laboratories,Operating margin,2,0.181668471,18.20%,1.8974787999999991,?,
+Abbott Laboratories,Net margin,3,0.1471756,14.70%,-17.2299966,,?
+Abbott Laboratories,ROA,4,0.0752367,7.50%,-8.9378722,,?
+Abbott Laboratories,Operating cash flow margin,5,0.21580039704024545,21.60%,1.1795629459792538,?,
+Advanced Micro Devices Inc,Revenue growth,1,0.343377933,34.30%,34.3377933,?,
+Advanced Micro Devices Inc,Operating margin,2,0.106642801,10.70%,3.2956549,?,
+Advanced Micro Devices Inc,Net margin,3,0.125147955,12.50%,6.1506302999999996,?,
+Advanced Micro Devices Inc,ROA,4,0.056352859,5.60%,3.2647893,?,
+Advanced Micro Devices Inc,Operating cash flow margin,5,0.22255261410548804,22.30%,10.46158291529963,?,
+"Air Products & Chemicals, Inc.",Revenue growth,1,-0.005231146,-0.50%,-0.5231146,,?
+"Air Products & Chemicals, Inc.",Operating margin,2,-0.07285687,-7.30%,-44.1937742,,?
+"Air Products & Chemicals, Inc.",Net margin,3,-0.03277313,-3.30%,-34.9137608,,?
+"Air Products & Chemicals, Inc.",ROA,4,-0.009608008,-1.00%,-10.6341772,,?
+"Air Products & Chemicals, Inc.",Operating cash flow margin,5,,–,,,
+"Cheniere Energy, Inc.",Revenue growth,1,0.272113609,27.20%,27.2113609,?,
+"Cheniere Energy, Inc.",Operating margin,2,0.456147377,45.60%,6.5903475000000045,?,
+"Cheniere Energy, Inc.",Net margin,3,0.266820184,26.70%,5.9725998,?,
+"Cheniere Energy, Inc.",ROA,4,0.111315317,11.10%,3.7166929,?,
+"Cheniere Energy, Inc.",Operating cash flow margin,5,0.2772827392871446,27.70%,-6.621850251,,?
+Howmet Aerospace Inc.,Revenue growth,1,0.110632571,11.10%,11.0632571,?,
+Howmet Aerospace Inc.,Operating margin,2,0.247939893,24.80%,2.8155236,?,
+Howmet Aerospace Inc.,Net margin,3,0.182743577,18.30%,2.7292702,?,
+Howmet Aerospace Inc.,ROA,4,0.134895787,13.50%,2.509447499999999,?,
+Howmet Aerospace Inc.,Operating cash flow margin,5,0.22830828889966068,22.80%,5.361111527920307,?,
+American Electric Power Co Inc,Revenue growth,1,0.095443165,9.50%,9.544316499999999,?,
+American Electric Power Co Inc,Operating margin,2,0.243143171,24.30%,2.7619885999999982,?,
+American Electric Power Co Inc,Net margin,3,0.168952276,16.90%,1.9928740999999999,?,
+American Electric Power Co Inc,ROA,4,0.032290757,3.20%,0.34194170000000046,?,
+American Electric Power Co Inc,Operating cash flow margin,5,0.31742548912049734,31.70%,-2.328557748,,?
+American Express Co,Revenue growth,1,0.063850612,6.40%,6.3850612,?,
+American Express Co,Operating margin,2,,–,,,
+American Express Co,Net margin,3,0.26227484,26.20%,0.13862370000000124,?,
+American Express Co,ROA,4,0.036103742,3.60%,-0.1209169,,?
+American Express Co,Operating cash flow margin,5,0.4461553360449351,44.60%,8.427510423553397,?,
+AFLAC Inc,Revenue growth,1,-0.093147356,-9.30%,-9.3147356,,?
+AFLAC Inc,Operating margin,2,,–,,,
+AFLAC Inc,Net margin,3,0.212421347,21.20%,-7.5157244,,?
+AFLAC Inc,ROA,4,0.031304199,3.10%,-1.49932,,?
+AFLAC Inc,Operating cash flow margin,5,0.14885807504078302,14.90%,0.5834880662381803,?,
+"American International Group, Inc.",Revenue growth,1,-0.017467249,-1.70%,-1.7467249,,?
+"American International Group, Inc.",Operating margin,2,,–,,,
+"American International Group, Inc.",Net margin,3,0.115630252,11.60%,16.715129700000002,?,
+"American International Group, Inc.",ROA,4,0.019199524,1.90%,2.7902614999999997,?,
+"American International Group, Inc.",Operating cash flow margin,5,0.12377217553688141,12.40%,0.3666491341806008,?,
+Unum Group,Revenue growth,1,0.014603524,1.50%,1.4603523999999999,?,
+Unum Group,Operating margin,2,,–,,,
+Unum Group,Net margin,3,0.056479676,5.60%,-8.1570963,,?
+Unum Group,ROA,4,0.011626369,1.20%,-1.7087642,,?
+Unum Group,Operating cash flow margin,5,0.052594547,5.30%,-6.482337602,,?
+American Airlines Group Inc.,Revenue growth,1,0.007784398,0.80%,0.7784398,?,
+American Airlines Group Inc.,Operating margin,2,0.026851903,2.70%,-2.1367093,,?
+American Airlines Group Inc.,Net margin,3,0.002031739,0.20%,-1.357395,,?
+American Airlines Group Inc.,ROA,4,0.001796872,0.20%,-1.1896215,,?
+American Airlines Group Inc.,Operating cash flow margin,5,0.056723958,5.70%,-1.67482155,,?
+Analog Devices Inc,Revenue growth,1,0.168932161,16.90%,16.8932161,?,
+Analog Devices Inc,Operating margin,2,0.266113791,26.60%,5.048165499999999,?,
+Analog Devices Inc,Net margin,3,0.205753383,20.60%,3.228931500000001,?,
+Analog Devices Inc,ROA,4,0.047243465,4.70%,1.3336530999999998,?,
+Analog Devices Inc,Operating cash flow margin,5,0.4366905581064905,43.70%,2.8027691878634076,?,
+Applied Materials Inc,Revenue growth,1,0.043862231,4.40%,4.3862231000000005,?,
+Applied Materials Inc,Operating margin,2,0.292195431,29.20%,0.2712062999999987,?,
+Applied Materials Inc,Net margin,3,0.246686407,24.70%,-1.7406911,,?
+Applied Materials Inc,ROA,4,0.19278768,19.30%,-1.5791471,,?
+Applied Materials Inc,Operating cash flow margin,5,0.28052735476593343,28.10%,-3.876172383,,?
+Archer-Daniels-Midland Co,Revenue growth,1,-0.061510581,-6.20%,-6.1510581,,?
+Archer-Daniels-Midland Co,Operating margin,2,,–,,,
+Archer-Daniels-Midland Co,Net margin,3,0.013429842,1.30%,-0.7615405,,?
+Archer-Daniels-Midland Co,ROA,4,0.020576839,2.10%,-1.3212652,,?
+Archer-Daniels-Midland Co,Operating cash flow margin,5,0.067921614,6.80%,3.530148029,?,
+"Arrow Electronics, Inc.",Revenue growth,1,0.10491627,10.50%,10.491627000000001,?,
+"Arrow Electronics, Inc.",Operating margin,2,0.02664975,2.70%,-0.0874086,,?
+"Arrow Electronics, Inc.",Net margin,3,0.018515775,1.90%,0.44746820000000026,?,
+"Arrow Electronics, Inc.",ROA,4,0.019645893,2.00%,0.16258869999999995,?,
+"Arrow Electronics, Inc.",Operating cash flow margin,5,0.002075945,0.20%,-3.840680686,,?
+Automatic Data Processing Inc,Revenue growth,1,0.067433819,6.70%,6.743381900000001,?,
+Automatic Data Processing Inc,Operating margin,2,,–,,,
+Automatic Data Processing Inc,Net margin,3,0.201094435,20.10%,0.2674131999999996,?,
+Automatic Data Processing Inc,ROA,4,0.069841265,7.00%,-0.6601559,,?
+Automatic Data Processing Inc,Operating cash flow margin,5,0.24792002697358229,24.80%,0.767276153,?,
+Avery Dennison Corp,Revenue growth,1,0.011398289,1.10%,1.1398289000000001,?,
+Avery Dennison Corp,Operating margin,2,,–,,,
+Avery Dennison Corp,Net margin,3,0.07769183,7.80%,-0.2815725,,?
+Avery Dennison Corp,ROA,4,0.078166718,7.80%,-0.5708011,,?
+Avery Dennison Corp,Operating cash flow margin,5,0.099531365,10.00%,-0.769021668,,?
+Avnet Inc,Revenue growth,1,0.244673176,24.50%,24.467317599999998,?,
+Avnet Inc,Operating margin,2,0.026229158,2.60%,0.3065349999999998,?,
+Avnet Inc,Net margin,3,0.012101214,1.20%,0.12809960000000012,?,
+Avnet Inc,ROA,4,0.021677827,2.20%,0.1855576000000001,?,
+Avnet Inc,Operating cash flow margin,5,-0.010166403,-1.00%,-4.280061024,,?
+Ball Corp,Revenue growth,1,0.115811785,11.60%,11.5811785,?,
+Ball Corp,Operating margin,2,,–,,,
+Ball Corp,Net margin,3,0.069523592,7.00%,-27.07901,,?
+Ball Corp,ROA,4,0.046865396,4.70%,-18.0840526,,?
+Ball Corp,Operating cash flow margin,5,0.09588937,9.60%,8.613947608576328,?,
+Baxter International Inc,Revenue growth,1,0.057164347,5.70%,5.7164347,?,
+Baxter International Inc,Operating margin,2,-0.027392387,-2.70%,-2.8708671,,?
+Baxter International Inc,Net margin,3,-0.08511206,-8.50%,-2.409288,,?
+Baxter International Inc,ROA,4,-0.047718773,-4.80%,-2.2546172,,?
+Baxter International Inc,Operating cash flow margin,5,0.075151192,7.50%,-2.06555025,,?
+Becton Dickinson & Co,Revenue growth,1,0.082366934,8.20%,8.2366934,?,
+Becton Dickinson & Co,Operating margin,2,0.118086081,11.80%,-0.0706664,,?
+Becton Dickinson & Co,Net margin,3,0.076831502,7.70%,-0.7666466,,?
+Becton Dickinson & Co,ROA,4,0.030329869,3.00%,0.0566925,?,
+Becton Dickinson & Co,Operating cash flow margin,5,,–,,,
+W.R. Berkley Corp,Revenue growth,1,0.078387231,7.80%,7.8387231,?,
+W.R. Berkley Corp,Operating margin,2,,–,,,
+W.R. Berkley Corp,Net margin,3,0.120983167,12.10%,-0.7776048,,?
+W.R. Berkley Corp,ROA,4,0.04037576,4.00%,-0.2913204,,?
+W.R. Berkley Corp,Operating cash flow margin,5,0.24358519691789204,24.40%,-2.611455274,,?
+Boeing Co,Revenue growth,1,0.344964445,34.50%,34.4964445,?,
+Boeing Co,Operating margin,2,0.047852185,4.80%,20.8818554,?,
+Boeing Co,Net margin,3,0.024982395,2.50%,20.2636228,?,
+Boeing Co,ROA,4,0.013284988,1.30%,8.885913299999999,?,
+Boeing Co,Operating cash flow margin,5,0.011904362697427987,1.20%,19.35120720048231,?,
+Bristol Myers Squibb Co,Revenue growth,1,-0.002194617,-0.20%,-0.2194617,,?
+Bristol Myers Squibb Co,Operating margin,2,,–,,,
+Bristol Myers Squibb Co,Net margin,3,0.146366768,14.60%,33.1625567,?,
+Bristol Myers Squibb Co,ROA,4,0.078344699,7.80%,17.4972238,?,
+Bristol Myers Squibb Co,Operating cash flow margin,5,0.29372950989749763,29.40%,-2.076324373,,?
+MasTec Inc,Revenue growth,1,0.16220692,16.20%,16.220692,?,
+MasTec Inc,Operating margin,2,,–,,,
+MasTec Inc,Net margin,3,0.027906653,2.80%,1.4675582,?,
+MasTec Inc,ROA,4,0.04021165,4.00%,2.2074267,?,
+MasTec Inc,Operating cash flow margin,5,0.038164031,3.80%,-5.299931979,,?
+CACI International Inc,Revenue growth,1,0.108944619,10.90%,10.894461900000001,?,
+CACI International Inc,Operating margin,2,0.096136731,9.60%,0.7564572000000005,?,
+CACI International Inc,Net margin,3,0.056001294,5.60%,-0.1931042,,?
+CACI International Inc,ROA,4,0.045331991,4.50%,-1.2467874,,?
+CACI International Inc,Operating cash flow margin,5,0.092676681,9.30%,2.927610606484539,?,
+Campbell's Co,Revenue growth,1,0.064030718,6.40%,6.4030718,?,
+Campbell's Co,Operating margin,2,0.109626451,11.00%,0.5848950000000006,?,
+Campbell's Co,Net margin,3,0.058714523,5.90%,-0.012732,,?
+Campbell's Co,ROA,4,0.040413534,4.00%,0.3196599000000001,?,
+Campbell's Co,Operating cash flow margin,5,0.11030917780161904,11.00%,-1.266716093,,?
+"Constellation Brands, Inc.",Revenue growth,1,-0.109647802,-11.00%,-10.9647802,,?
+"Constellation Brands, Inc.",Operating margin,2,0.278960586,27.90%,24.657003800000002,?,
+"Constellation Brands, Inc.",Net margin,3,0.17289734,17.30%,18.0326449,?,
+"Constellation Brands, Inc.",ROA,4,0.077016506,7.70%,8.0775922,?,
+"Constellation Brands, Inc.",Operating cash flow margin,5,0.27358925734201217,27.40%,-1.410160412,,?
+Caterpillar Inc,Revenue growth,1,0.042895277,4.30%,4.2895277,?,
+Caterpillar Inc,Operating margin,2,0.164982468,16.50%,-3.6717913,,?
+Caterpillar Inc,Net margin,3,0.131411916,13.10%,-3.5046446,,?
+Caterpillar Inc,ROA,4,0.090094842,9.00%,-3.2825718,,?
+Caterpillar Inc,Operating cash flow margin,5,0.17368210803533118,17.40%,-1.201740901,,?
+"Lumen Technologies, Inc.",Revenue growth,1,-0.053860238,-5.40%,-5.3860238,,?
+"Lumen Technologies, Inc.",Operating margin,2,-0.065473311,-6.50%,-10.0566384,,?
+"Lumen Technologies, Inc.",Net margin,3,-0.140219319,-14.00%,-13.6023408,,?
+"Lumen Technologies, Inc.",ROA,4,-0.050637703,-5.10%,-4.8995716,,?
+"Lumen Technologies, Inc.",Operating cash flow margin,5,0.3820351556200613,38.20%,5.147366645314033,?,
+JPMorgan Chase & Co,Revenue growth,1,0.027546239,2.80%,2.7546239,?,
+JPMorgan Chase & Co,Operating margin,2,,–,,,
+JPMorgan Chase & Co,Net margin,3,0.312682587,31.30%,-1.6627602,,?
+JPMorgan Chase & Co,ROA,4,0.012892495,1.30%,-0.1714979,,?
+JPMorgan Chase & Co,Operating cash flow margin,5,-0.809999616,-81.00%,-57.3386942,,?
+Cincinnati Financial Corp,Revenue growth,1,0.114139543,11.40%,11.4139543,?,
+Cincinnati Financial Corp,Operating margin,2,,–,,,
+Cincinnati Financial Corp,Net margin,3,0.189454517,18.90%,-1.2715369,,?
+Cincinnati Financial Corp,ROA,4,0.058363007,5.80%,-0.4429793,,?
+Cincinnati Financial Corp,Operating cash flow margin,5,0.24637795898978704,24.60%,1.2718260656894742,?,
+CNA Financial Corp,Revenue growth,1,0.050385424,5.00%,5.0385424,?,
+CNA Financial Corp,Operating margin,2,,–,,,
+CNA Financial Corp,Net margin,3,0.085262526,8.50%,1.8058602000000006,?,
+CNA Financial Corp,ROA,4,0.018403583,1.80%,0.39807950000000003,?,
+CNA Financial Corp,Operating cash flow margin,5,0.16612182266995798,16.60%,-1.404636233,,?
+Coca Cola Co,Revenue growth,1,0.018699135,1.90%,1.8699134999999998,?,
+Coca Cola Co,Operating margin,2,0.287061179,28.70%,7.474099900000001,?,
+Coca Cola Co,Net margin,3,0.273398552,27.30%,4.750025000000003,?,
+Coca Cola Co,ROA,4,0.125047703,12.50%,1.9318158000000016,?,
+Coca Cola Co,Operating cash flow margin,5,0.15452326818380926,15.50%,0.9923705913564257,?,
+Colgate Palmolive Co,Revenue growth,1,0.013979404,1.40%,1.3979404,?,
+Colgate Palmolive Co,Operating margin,2,0.162201943,16.20%,-5.0125802,,?
+Colgate Palmolive Co,Net margin,3,0.1046021,10.50%,-3.9122093,,?
+Colgate Palmolive Co,ROA,4,0.130557257,13.10%,-4.9487614,,?
+Colgate Palmolive Co,Operating cash flow margin,5,0.20596604847414385,20.60%,0.1647855349423688,?,
+Commercial Metals Co,Revenue growth,1,-0.016085346,-1.60%,-1.6085346,,?
+Commercial Metals Co,Operating margin,2,,–,,,
+Commercial Metals Co,Net margin,3,0.010856218,1.10%,-5.0396963,,?
+Commercial Metals Co,ROA,4,0.011804791,1.20%,-5.9404136,,?
+Commercial Metals Co,Operating cash flow margin,5,0.09169351,9.20%,-2.182039138,,?
+Conagra Brands Inc.,Revenue growth,1,-0.028520254,-2.90%,-2.8520254,,?
+Conagra Brands Inc.,Operating margin,2,-0.144341228,-14.40%,-26.1849495,,?
+Conagra Brands Inc.,Net margin,3,-0.169851794,-17.00%,-26.9087121,,?
+Conagra Brands Inc.,ROA,4,-0.110927152,-11.10%,-16.5976617,,?
+Conagra Brands Inc.,Operating cash flow margin,5,0.12428201673521486,12.40%,-2.14106672,,?
+Molson Coors Beverage Co,Revenue growth,1,-0.050530424,-5.10%,-5.0530424,,?
+Molson Coors Beverage Co,Operating margin,2,-0.179206,-17.90%,-30.6857209,,?
+Molson Coors Beverage Co,Net margin,3,-0.16407598,-16.40%,-24.5798383,,?
+Molson Coors Beverage Co,ROA,4,-0.09409633,-9.40%,-13.7159063,,?
+Molson Coors Beverage Co,Operating cash flow margin,5,0.13683734269917103,13.70%,-0.225238157,,?
+Corning Inc,Revenue growth,1,0.191416374,19.10%,19.1416374,?,
+Corning Inc,Operating margin,2,0.14581867,14.60%,5.9296334,?,
+Corning Inc,Net margin,3,0.102117858,10.20%,6.354490500000002,?,
+Corning Inc,ROA,4,0.05152376,5.20%,3.3279664,?,
+Corning Inc,Operating cash flow margin,5,0.1724358564207563,17.20%,2.4623689931962263,?,
+Cummins Inc,Revenue growth,1,-0.012667879,-1.30%,-1.2667879,,?
+Cummins Inc,Operating margin,2,0.11954262,12.00%,0.9578395000000004,?,
+Cummins Inc,Net margin,3,0.087822988,8.80%,-3.1466203,,?
+Cummins Inc,ROA,4,0.086991057,8.70%,-4.1988017,,?
+Cummins Inc,Operating cash flow margin,5,0.10754380754380755,10.80%,6.393932686818735,?,
+Dana Inc,Revenue growth,1,-0.270711785,-27.10%,-27.0711785,,?
+Dana Inc,Operating margin,2,0.018533333,1.90%,3.5647295999999997,?,
+Dana Inc,Net margin,3,0.011333333,1.10%,1.6875923000000002,?,
+Dana Inc,ROA,4,0.01088627,1.10%,1.8500482999999999,?,
+Dana Inc,Operating cash flow margin,5,0.068266667,6.80%,2.4509373784519646,?,
+Target Corp,Revenue growth,1,-0.016759567,-1.70%,-1.6759567,,?
+Target Corp,Operating margin,2,0.048835656,4.90%,-0.3394887,,?
+Target Corp,Net margin,3,0.035359801,3.50%,-0.3029554,,?
+Target Corp,ROA,4,0.062279375,6.20%,-0.8537153,,?
+Target Corp,Operating cash flow margin,5,0.062626455,6.30%,-0.650441183,,?
+"Delta Air Lines, Inc.",Revenue growth,1,0.027918823,2.80%,2.7918822999999997,?,
+"Delta Air Lines, Inc.",Operating margin,2,0.091881826,9.20%,-0.5371715,,?
+"Delta Air Lines, Inc.",Net margin,3,0.078988069,7.90%,2.2907086999999993,?,
+"Delta Air Lines, Inc.",ROA,4,0.061549246,6.20%,1.5683407000000003,?,
+"Delta Air Lines, Inc.",Operating cash flow margin,5,0.131652042,13.20%,0.1466944104392326,?,
+Dollar General Corp,Revenue growth,1,0.052005441,5.20%,5.2005441,?,
+Dollar General Corp,Operating margin,2,0.051578714,5.20%,0.9372936999999998,?,
+Dollar General Corp,Net margin,3,0.035396918,3.50%,0.7689726000000001,?,
+Dollar General Corp,ROA,4,0.04884137,4.90%,1.2697643,?,
+Dollar General Corp,Operating cash flow margin,5,0.085068547,8.50%,1.129623165408543,?,
+Dover Corp,Revenue growth,1,0.044754205,4.50%,4.4754205,?,
+Dover Corp,Operating margin,2,0.169706389,17.00%,1.3965468000000008,?,
+Dover Corp,Net margin,3,0.135180278,13.50%,-21.3019785,,?
+Dover Corp,ROA,4,0.081502125,8.20%,-13.4109954,,?
+Dover Corp,Operating cash flow margin,5,,–,,,
+Omnicom Group Inc.,Revenue growth,1,0.100885328,10.10%,10.0885328,?,
+Omnicom Group Inc.,Operating margin,2,0.025747023,2.60%,-11.9232613,,?
+Omnicom Group Inc.,Net margin,3,-0.003155414,-0.30%,-9.7526665,,?
+Omnicom Group Inc.,ROA,4,-0.001001557,-0.10%,-5.0986871,,?
+Omnicom Group Inc.,Operating cash flow margin,5,0.17011446337693015,17.00%,5.962374051838504,?,
+Ecolab Inc.,Revenue growth,1,0.02158639,2.20%,2.158639,?,
+Ecolab Inc.,Operating margin,2,0.170236052,17.00%,-0.7791315,,?
+Ecolab Inc.,Net margin,3,0.12906997,12.90%,-0.5123939,,?
+Ecolab Inc.,ROA,4,0.084044978,8.40%,-1.0309983,,?
+Ecolab Inc.,Operating cash flow margin,5,0.18360570106708454,18.40%,0.48477761048829615,?,
+Emerson Electric Co,Revenue growth,1,0.029956552,3.00%,2.9956552000000003,?,
+Emerson Electric Co,Operating margin,2,,–,,,
+Emerson Electric Co,Net margin,3,0.127275755,12.70%,1.476717999999999,?,
+Emerson Electric Co,ROA,4,0.054642074,5.50%,1.0163476999999996,?,
+Emerson Electric Co,Operating cash flow margin,5,0.1719582593250444,17.20%,-1.852882048,,?
+EQT Corp,Revenue growth,1,0.639238474,63.90%,63.9238474,?,
+EQT Corp,Operating margin,2,0.375930088,37.60%,24.5974495,?,
+EQT Corp,Net margin,3,0.23590898,23.60%,19.218368299999998,?,
+EQT Corp,ROA,4,0.048794132,4.90%,4.3005141,?,
+EQT Corp,Operating cash flow margin,5,0.5929924662875536,59.30%,5.690156017907411,?,
+Exxon Mobil Corp,Revenue growth,1,-0.049621694,-5.00%,-4.9621694,,?
+Exxon Mobil Corp,Operating margin,2,,–,,,
+Exxon Mobil Corp,Net margin,3,0.086817282,8.70%,-0.9525524,,?
+Exxon Mobil Corp,ROA,4,0.064243396,6.40%,-1.0027512,,?
+Exxon Mobil Corp,Operating cash flow margin,5,0.15642400929454187,15.60%,-0.096832733,,?
+US Bancorp,Revenue growth,1,0.043744309,4.40%,4.3744309,?,
+US Bancorp,Operating margin,2,,–,,,
+US Bancorp,Net margin,3,0.264168063,26.40%,3.4738087,?,
+US Bancorp,ROA,4,0.010933855,1.10%,0.16476499999999988,?,
+US Bancorp,Operating cash flow margin,5,0.27812674483528754,27.80%,-13.52770068,,?
+Ford Motor Co,Revenue growth,1,0.012297829,1.20%,1.2297829,?,
+Ford Motor Co,Operating margin,2,-0.048962177,-4.90%,-7.7174208,,?
+Ford Motor Co,Net margin,3,-0.043584828,-4.40%,-7.5364581,,?
+Ford Motor Co,ROA,4,-0.028226587,-2.80%,-4.8840481,,?
+Ford Motor Co,Operating cash flow margin,5,0.1136452231306103,11.40%,3.0274050323137556,?,
+Ford Motor Credit Co LLC,Revenue growth,1,0.064362786,6.40%,6.4362786000000005,?,
+Ford Motor Credit Co LLC,Operating margin,2,,–,,,
+Ford Motor Credit Co LLC,Net margin,3,0.154189707,15.40%,5.941871200000001,?,
+Ford Motor Credit Co LLC,ROA,4,0.013388488,1.30%,0.5453785000000001,?,
+Ford Motor Credit Co LLC,Operating cash flow margin,5,0.27264993619736283,27.30%,3.5043356555017695,?,
+Franklin Templeton Inc,Revenue growth,1,0.034524652,3.50%,3.4524652000000002,?,
+Franklin Templeton Inc,Operating margin,2,0.068877057,6.90%,2.079968000000001,?,
+Franklin Templeton Inc,Net margin,3,0.059846991,6.00%,0.5022740000000004,?,
+Franklin Templeton Inc,ROA,4,0.016216483,1.60%,0.1899306,?,
+Franklin Templeton Inc,Operating cash flow margin,5,0.12155244165231965,12.20%,0.6985326766733426,?,
+Gap Inc,Revenue growth,1,0.018560255,1.90%,1.8560255,?,
+Gap Inc,Operating margin,2,0.072562801,7.30%,-0.1147924,,?
+Gap Inc,Net margin,3,0.053104256,5.30%,-0.2841654,,?
+Gap Inc,ROA,4,0.064597847,6.50%,-0.6416036,,?
+Gap Inc,Operating cash flow margin,5,0.084146818,8.40%,-1.435510466,,?
+General Dynamics Corp,Revenue growth,1,0.101307737,10.10%,10.130773699999999,?,
+General Dynamics Corp,Operating margin,2,0.101921979,10.20%,0.14106200000000013,?,
+General Dynamics Corp,Net margin,3,0.080114177,8.00%,0.0853552,?,
+General Dynamics Corp,ROA,4,0.073538402,7.40%,0.5857658000000001,?,
+General Dynamics Corp,Operating cash flow margin,5,0.097431018,9.70%,1.1254473522735495,?,
+General Electric Co,Revenue growth,1,0.18482249,18.50%,18.482249,?,
+General Electric Co,Operating margin,2,,–,,,
+General Electric Co,Net margin,3,0.189815723,19.00%,2.041879299999999,?,
+General Electric Co,ROA,4,0.066866919,6.70%,1.3626704999999997,?,
+General Electric Co,Operating cash flow margin,5,0.18617380874495693,18.60%,6.447467174945282,?,
+General Mills Inc,Revenue growth,1,-0.054498989,-5.40%,-5.4498989,,?
+General Mills Inc,Operating margin,2,0.048077027,4.80%,-12.1516437,,?
+General Mills Inc,Net margin,3,-0.004754513,-0.50%,-12.2538016,,?
+General Mills Inc,ROA,4,-0.002918375,-0.30%,-7.232036,,?
+General Mills Inc,Operating cash flow margin,5,0.11757107345614017,11.80%,-3.21831166,,?
+Ally Financial Inc.,Revenue growth,1,-0.032636597,-3.30%,-3.2636597,,?
+Ally Financial Inc.,Operating margin,2,,–,,,
+Ally Financial Inc.,Net margin,3,0.107657316,10.80%,2.6004706000000004,?,
+Ally Financial Inc.,ROA,4,0.004346894,0.40%,0.0864753,?,
+Ally Financial Inc.,Operating cash flow margin,5,0.47119029567854437,47.10%,-8.22872743,,?
+Genuine Parts Co,Revenue growth,1,0.034639883,3.50%,3.4639883000000005,?,
+Genuine Parts Co,Operating margin,2,,–,,,
+Genuine Parts Co,Net margin,3,0.00271377,0.30%,-3.5779549,,?
+Genuine Parts Co,ROA,4,0.003171113,0.30%,-4.3714218,,?
+Genuine Parts Co,Operating cash flow margin,5,0.03665666,3.70%,-1.661851214,,?
+Goodyear Tire & Rubber Co,Revenue growth,1,-0.031677084,-3.20%,-3.1677084,,?
+Goodyear Tire & Rubber Co,Operating margin,2,,–,,,
+Goodyear Tire & Rubber Co,Net margin,3,-0.094146608,-9.40%,-9.6583307,,?
+Goodyear Tire & Rubber Co,ROA,4,-0.094518893,-9.50%,-9.6717641,,?
+Goodyear Tire & Rubber Co,Operating cash flow margin,5,0.043544858,4.40%,0.6570602020621645,?,
+Halliburton Co,Revenue growth,1,-0.033124128,-3.30%,-3.3124128,,?
+Halliburton Co,Operating margin,2,0.101875225,10.20%,-6.4704273,,?
+Halliburton Co,Net margin,3,0.057834475,5.80%,-5.1170058,,?
+Halliburton Co,ROA,4,0.05129948,5.10%,-4.6445469,,?
+Halliburton Co,Operating cash flow margin,5,0.13189686260367833,13.20%,-3.655676362,,?
+Hershey Co,Revenue growth,1,0.043769103,4.40%,4.3769103,?,
+Hershey Co,Operating margin,2,0.12328575,12.30%,-13.5432689,,?
+Hershey Co,Net margin,3,0.075540155,7.60%,-12.2744692,,?
+Hershey Co,ROA,4,0.064277702,6.40%,-10.7288132,,?
+Hershey Co,Operating cash flow margin,5,0.19477033974378272,19.50%,-3.121935537,,?
+HP Inc,Revenue growth,1,0.032412853,3.20%,3.2412853,?,
+HP Inc,Operating margin,2,0.057401212,5.70%,-1.388466,,?
+HP Inc,Net margin,3,0.045736504,4.60%,-0.6075516,,?
+HP Inc,ROA,4,0.060547296,6.10%,-0.8985892,,?
+HP Inc,Operating cash flow margin,5,0.066859571,6.70%,-0.313800138,,?
+Hormel Foods Corp,Revenue growth,1,0.015549548,1.60%,1.5549548,?,
+Hormel Foods Corp,Operating margin,2,0.059358459,5.90%,-3.0227162,,?
+Hormel Foods Corp,Net margin,3,0.039500304,4.00%,-2.8031926,,?
+Hormel Foods Corp,ROA,4,0.035704678,3.60%,-2.4217483,,?
+Hormel Foods Corp,Operating cash flow margin,5,0.06981991,7.00%,-3.644295159,,?
+Humana Inc,Revenue growth,1,0.101077606,10.10%,10.1077606,?,
+Humana Inc,Operating margin,2,0.020853899,2.10%,-0.090203,,?
+Humana Inc,Net margin,3,0.009162142,0.90%,-0.1087431,,?
+Humana Inc,ROA,4,0.024290008,2.40%,-0.1678709,,?
+Humana Inc,Operating cash flow margin,5,0.007102974,0.70%,-1.808363293,,?
+Illinois Tool Works Inc,Revenue growth,1,0.009183545,0.90%,0.9183545,?,
+Illinois Tool Works Inc,Operating margin,2,0.262777362,26.30%,-0.5432476,,?
+Illinois Tool Works Inc,Net margin,3,0.191099476,19.10%,-2.829919,,?
+Illinois Tool Works Inc,ROA,4,0.189868714,19.00%,-4.1630589,,?
+Illinois Tool Works Inc,Operating cash flow margin,5,0.19483919222139118,19.50%,-1.153896855,,?
+Intel Corp,Revenue growth,1,-0.004670345,-0.50%,-0.4670345,,?
+Intel Corp,Operating margin,2,-0.04188977,-4.20%,17.8030759,?,
+Intel Corp,Net margin,3,-0.005051747,-0.50%,34.816194,?,
+Intel Corp,ROA,4,-0.001262835,-0.10%,9.419483399999999,?,
+Intel Corp,Operating cash flow margin,5,0.18347113692694833,18.30%,2.739121376165954,?,
+International Business Machines Corp,Revenue growth,1,0.076203528,7.60%,7.620352800000001,?,
+International Business Machines Corp,Operating margin,2,,–,,,
+International Business Machines Corp,Net margin,3,0.156852003,15.70%,6.0872528,?,
+International Business Machines Corp,ROA,4,0.069745852,7.00%,2.5838434,?,
+International Business Machines Corp,Operating cash flow margin,5,0.19535055896942327,19.50%,-1.890214608,,?
+International Flavors & Fragrances Inc,Revenue growth,1,-0.051724138,-5.20%,-5.1724138,,?
+International Flavors & Fragrances Inc,Operating margin,2,-0.035078053,-3.50%,-10.1779551,,?
+International Flavors & Fragrances Inc,Net margin,3,-0.032966024,-3.30%,-5.6215763,,?
+International Flavors & Fragrances Inc,ROA,4,-0.014056933,-1.40%,-2.3352619,,?
+International Flavors & Fragrances Inc,Operating cash flow margin,5,0.07805326,7.80%,-1.511985054,,?
+International Paper Co,Revenue growth,1,0.269348515,26.90%,26.9348515,?,
+International Paper Co,Operating margin,2,,–,,,
+International Paper Co,Net margin,3,-0.148768723,-14.90%,-17.8684401,,?
+International Paper Co,ROA,4,-0.092614055,-9.30%,-11.704388,,?
+International Paper Co,Operating cash flow margin,5,0.071845646,7.20%,-1.827734654,,?
+Jacobs Solutions Inc.,Revenue growth,1,0.045982498,4.60%,4.5982498,?,
+Jacobs Solutions Inc.,Operating margin,2,0.07179132,7.20%,1.1584420000000004,?,
+Jacobs Solutions Inc.,Net margin,3,0.024051639,2.40%,-4.6037669,,?
+Jacobs Solutions Inc.,ROA,4,0.025712962,2.60%,-4.2838161,,?
+Jacobs Solutions Inc.,Operating cash flow margin,5,0.057083656454983436,5.70%,-3.461953548,,?
+Kimberly Clark Corp,Revenue growth,1,-0.180027919,-18.00%,-18.0027919,,?
+Kimberly Clark Corp,Operating margin,2,0.142944002,14.30%,0.833437,?,
+Kimberly Clark Corp,Net margin,3,0.122879553,12.30%,-0.4002489,,?
+Kimberly Clark Corp,ROA,4,0.118200959,11.80%,-3.5612652,,?
+Kimberly Clark Corp,Operating cash flow margin,5,0.16884538213655986,16.90%,0.7612956171857505,?,
+Kroger Co,Revenue growth,1,0.003527661,0.40%,0.3527661,?,
+Kroger Co,Operating margin,2,0.012801235,1.30%,-1.3360548,,?
+Kroger Co,Net margin,3,0.006881511,0.70%,-1.1232584,,?
+Kroger Co,ROA,4,0.020339119,2.00%,-3.0310873,,?
+Kroger Co,Operating cash flow margin,5,0.049518429715121715,5.00%,1.0136416025895691,?,
+Eli Lilly & Co,Revenue growth,1,0.447039496,44.70%,44.7039496,?,
+Eli Lilly & Co,Operating margin,2,,–,,,
+Eli Lilly & Co,Net margin,3,0.316666411,31.70%,8.1557737,?,
+Eli Lilly & Co,ROA,4,0.183505815,18.40%,4.896983099999999,?,
+Eli Lilly & Co,Operating cash flow margin,5,0.2579511805949769,25.80%,6.218269270562674,?,
+Lincoln National Corp,Revenue growth,1,-0.012471532,-1.20%,-1.2471532,,?
+Lincoln National Corp,Operating margin,2,,–,,,
+Lincoln National Corp,Net margin,3,0.064627718,6.50%,-11.2956058,,?
+Lincoln National Corp,ROA,4,0.002821162,0.30%,-0.5558419,,?
+Lincoln National Corp,Operating cash flow margin,5,-0.009169778,-0.90%,9.965789778881383,?,
+Loews Corp,Revenue growth,1,0.05391205,5.40%,5.391205,?,
+Loews Corp,Operating margin,2,,–,,,
+Loews Corp,Net margin,3,0.090332719,9.00%,0.9578864000000007,?,
+Loews Corp,ROA,4,0.019305601,1.90%,0.20497039999999994,?,
+Loews Corp,Operating cash flow margin,5,0.1776850547306817,17.80%,0.4926630972829027,?,
+Lowe's Companies Inc,Revenue growth,1,0.031216387,3.10%,3.1216387,?,
+Lowe's Companies Inc,Operating margin,2,0.117666829,11.80%,-0.7413841,,?
+Lowe's Companies Inc,Net margin,3,0.077115639,7.70%,-0.6028468,,?
+Lowe's Companies Inc,ROA,4,0.122894504,12.30%,-3.8513319,,?
+Lowe's Companies Inc,Operating cash flow margin,5,0.11431750225992629,11.40%,-0.071225609,,?
+"Marsh & McLennan Companies, Inc.",Revenue growth,1,0.103156431,10.30%,10.3156431,?,
+"Marsh & McLennan Companies, Inc.",Operating margin,2,0.230643786,23.10%,-0.7192505,,?
+"Marsh & McLennan Companies, Inc.",Net margin,3,0.154182573,15.40%,-1.1816282,,?
+"Marsh & McLennan Companies, Inc.",ROA,4,0.070856754,7.10%,-0.1025826,,?
+"Marsh & McLennan Companies, Inc.",Operating cash flow margin,5,0.1961380230532597,19.60%,2.0244654830183393,?,
+Masco Corp,Revenue growth,1,-0.033980583,-3.40%,-3.3980583,,?
+Masco Corp,Operating margin,2,0.165035705,16.50%,-0.9082844,,?
+Masco Corp,Net margin,3,0.10711452,10.70%,0.21068550000000047,?,
+Masco Corp,ROA,4,0.155739281,15.60%,-0.8136317,,?
+Masco Corp,Operating cash flow margin,5,0.13514943136736313,13.50%,-0.217811079,,?
+McDonald's Corp,Revenue growth,1,0.037229938,3.70%,3.7229938,?,
+McDonald's Corp,Operating margin,2,0.460963362,46.10%,0.9111509999999989,?,
+McDonald's Corp,Net margin,3,0.318504742,31.90%,0.12593719999999808,?,
+McDonald's Corp,ROA,4,0.143879694,14.40%,-0.5136289,,?
+McDonald's Corp,Operating cash flow margin,5,0.39244932118281567,39.20%,2.7981728590223076,?,
+S&P Global Inc.,Revenue growth,1,0.079391892,7.90%,7.9391892,?,
+S&P Global Inc.,Operating margin,2,0.422404799,42.20%,2.9668313,?,
+S&P Global Inc.,Net margin,3,0.291536255,29.20%,2.042139000000004,?,
+S&P Global Inc.,ROA,4,0.073055556,7.30%,0.9091157999999988,?,
+S&P Global Inc.,Operating cash flow margin,5,0.3684793948878456,36.80%,-3.192882583,,?
+CVS Health Corp,Revenue growth,1,0.078479865,7.80%,7.847986499999999,?,
+CVS Health Corp,Operating margin,2,0.011590108,1.20%,-1.1252688,,?
+CVS Health Corp,Net margin,3,0.004397277,0.40%,-0.7979034,,?
+CVS Health Corp,ROA,4,0.006973314,0.70%,-1.1248355,,?
+CVS Health Corp,Operating cash flow margin,5,0.026460764002019563,2.60%,0.20327056665180065,?,
+Entergy Corp,Revenue growth,1,0.089820216,9.00%,8.9820216,?,
+Entergy Corp,Operating margin,2,0.247343451,24.70%,2.418120899999998,?,
+Entergy Corp,Net margin,3,0.136971577,13.70%,4.764371500000002,?,
+Entergy Corp,ROA,4,0.024666991,2.50%,0.8288174999999999,?,
+Entergy Corp,Operating cash flow margin,5,0.397835477,39.80%,2.000373390548643,?,
+3M Co,Revenue growth,1,0.015178026,1.50%,1.5178026,?,
+3M Co,Operating margin,2,0.185545936,18.60%,-1.066973,,?
+3M Co,Net margin,3,0.130270964,13.00%,-3.953575,,?
+3M Co,ROA,4,0.086131503,8.60%,-1.8538909,,?
+3M Co,Operating cash flow margin,5,0.092432259,9.20%,1.8413947806962385,?,
+"Motorola Solutions, Inc.",Revenue growth,1,0.079966719,8.00%,7.996671900000001,?,
+"Motorola Solutions, Inc.",Operating margin,2,0.25577812,25.60%,0.7280385,?,
+"Motorola Solutions, Inc.",Net margin,3,0.184386235,18.40%,3.8597199,?,
+"Motorola Solutions, Inc.",ROA,4,0.111093919,11.10%,0.3043217000000001,?,
+"Motorola Solutions, Inc.",Operating cash flow margin,5,0.2428522513268276,24.30%,2.181129727302342,?,
+Tenet Healthcare Corp,Revenue growth,1,0.030713422,3.10%,3.0713422,?,
+Tenet Healthcare Corp,Operating margin,2,0.16461755,16.50%,-12.3459838,,?
+Tenet Healthcare Corp,Net margin,3,0.111074613,11.10%,-8.5491288,,?
+Tenet Healthcare Corp,ROA,4,0.079758736,8.00%,-6.0689149,,?
+Tenet Healthcare Corp,Operating cash flow margin,5,0.1661191928671985,16.60%,6.711072853829887,?,
+Bank of America Corp,Revenue growth,1,0.068404247,6.80%,6.8404247,?,
+Bank of America Corp,Operating margin,2,,–,,,
+Bank of America Corp,Net margin,3,0.269759587,27.00%,1.4951168000000015,?,
+Bank of America Corp,ROA,4,0.008942363,0.90%,0.0671732,?,
+Bank of America Corp,Operating cash flow margin,5,0.11152373626179297,11.20%,19.470277193289334,?,
+Eversource Energy,Revenue growth,1,0.138346477,13.80%,13.8346477,?,
+Eversource Energy,Operating margin,2,0.220604944,22.10%,1.8206182999999987,?,
+Eversource Energy,Net margin,3,0.125478732,12.50%,5.664542800000001,?,
+Eversource Energy,ROA,4,0.02664961,2.70%,1.2903852,?,
+Eversource Energy,Operating cash flow margin,5,0.3036464095575454,30.40%,12.216824282114958,?,
+Northern Trust Corp,Revenue growth,1,-0.024606774,-2.50%,-2.4606774,,?
+Northern Trust Corp,Operating margin,2,,–,,,
+Northern Trust Corp,Net margin,3,0.214792738,21.50%,-3.0201472,,?
+Northern Trust Corp,ROA,4,0.009805643,1.00%,-0.3255388,,?
+Northern Trust Corp,Operating cash flow margin,5,0.6842970914127424,68.40%,74.29191120631332,?,
+Nucor Corp,Revenue growth,1,0.057265569,5.70%,5.7265569,?,
+Nucor Corp,Operating margin,2,,–,,,
+Nucor Corp,Net margin,3,0.053671447,5.40%,-1.2281569,,?
+Nucor Corp,ROA,4,0.049680948,5.00%,-1.0042093,,?
+Nucor Corp,Operating cash flow margin,5,0.099526066,10.00%,-2.993967192,,?
+Old Republic International Corp,Revenue growth,1,0.109919213,11.00%,10.9919213,?,
+Old Republic International Corp,Operating margin,2,,–,,,
+Old Republic International Corp,Net margin,3,0.102382803,10.20%,-0.1207065,,?
+Old Republic International Corp,ROA,4,0.031323357,3.10%,0.0698175,?,
+Old Republic International Corp,Operating cash flow margin,5,0.12743670851438765,12.70%,-2.240232447,,?
+PACCAR Inc,Revenue growth,1,-0.155033003,-15.50%,-15.5033003,,?
+PACCAR Inc,Operating margin,2,,–,,,
+PACCAR Inc,Net margin,3,0.083523175,8.40%,-4.0111115,,?
+PACCAR Inc,ROA,4,0.053586009,5.40%,-4.2270864,,?
+PACCAR Inc,Operating cash flow margin,5,0.15524102823714703,15.50%,1.7380774789823779,?,
+Packaging Corp of America,Revenue growth,1,0.07228657,7.20%,7.228656999999999,?,
+Packaging Corp of America,Operating margin,2,0.123146407,12.30%,-0.8221909,,?
+Packaging Corp of America,Net margin,3,0.08611349,8.60%,-0.9922677,,?
+Packaging Corp of America,ROA,4,0.072173791,7.20%,-1.8970981,,?
+Packaging Corp of America,Operating cash flow margin,5,0.17326154428042229,17.30%,3.116952800997985,?,
+Parker-Hannifin Corp,Revenue growth,1,0.083073048,8.30%,8.307304799999999,?,
+Parker-Hannifin Corp,Operating margin,2,0.235731895,23.60%,1.6739451999999988,?,
+Parker-Hannifin Corp,Net margin,3,0.169728825,17.00%,-0.8205684,,?
+Parker-Hannifin Corp,ROA,4,0.11817858,11.80%,-0.157459,,?
+Parker-Hannifin Corp,Operating cash flow margin,5,0.20298618540397229,20.30%,1.2759485152083112,?,
+PepsiCo Inc,Revenue growth,1,0.02254665,2.30%,2.254665,?,
+PepsiCo Inc,Operating margin,2,0.122416822,12.20%,-1.7881913,,?
+PepsiCo Inc,Net margin,3,0.087729571,8.80%,-1.6544603,,?
+PepsiCo Inc,ROA,4,0.076723247,7.70%,-1.9569996,,?
+PepsiCo Inc,Operating cash flow margin,5,0.12868778280542986,12.90%,-0.747395212,,?
+Pfizer Inc,Revenue growth,1,-0.016470995,-1.60%,-1.6470995,,?
+Pfizer Inc,Operating margin,2,,–,,,
+Pfizer Inc,Net margin,3,0.124179038,12.40%,-0.2040963,,?
+Pfizer Inc,ROA,4,0.03733186,3.70%,-0.0302397,,?
+Pfizer Inc,Operating cash flow margin,5,0.18702759711724382,18.70%,-1.326473161,,?
+PVH Corp.,Revenue growth,1,0.034358423,3.40%,3.4358423,?,
+PVH Corp.,Operating margin,2,0.025764787,2.60%,-6.3488527,,?
+PVH Corp.,Net margin,3,0.002826752,0.30%,-6.634081,,?
+PVH Corp.,ROA,4,0.00216591,0.20%,-5.2079459,,?
+PVH Corp.,Operating cash flow margin,5,0.076020648,7.60%,-0.960382514,,?
+PPG Industries Inc,Revenue growth,1,0.001893342,0.20%,0.18933419999999998,?,
+PPG Industries Inc,Operating margin,2,,–,,,
+PPG Industries Inc,Net margin,3,0.099275591,9.90%,2.8843278,?,
+PPG Industries Inc,ROA,4,0.071318671,7.10%,1.3890584999999998,?,
+PPG Industries Inc,Operating cash flow margin,5,0.12226771653543307,12.20%,3.264954045465049,?,
+Procter & Gamble Co,Revenue growth,1,0.032604053,3.30%,3.2604053,?,
+Procter & Gamble Co,Operating margin,2,0.226905046,22.70%,-1.5738872,,?
+Procter & Gamble Co,Net margin,3,0.184368968,18.40%,-0.5156921,,?
+Procter & Gamble Co,ROA,4,0.126824796,12.70%,-0.073148,,?
+Procter & Gamble Co,Operating cash flow margin,5,0.22469896130159023,22.50%,1.3306526201215307,?,
+Progressive Corp,Revenue growth,1,0.163177307,16.30%,16.3177307,?,
+Progressive Corp,Operating margin,2,,–,,,
+Progressive Corp,Net margin,3,0.128982218,12.90%,1.647359400000001,?,
+Progressive Corp,ROA,4,0.091905818,9.20%,1.1712900999999998,?,
+Progressive Corp,Operating cash flow margin,5,0.20015740666811146,20.00%,-0.043432501,,?
+Publix Super Markets Inc,Revenue growth,1,0.050384698,5.00%,5.0384698,?,
+Publix Super Markets Inc,Operating margin,2,0.073154139,7.30%,-0.1093497,,?
+Publix Super Markets Inc,Net margin,3,0.074894398,7.50%,-0.2128385,,?
+Publix Super Markets Inc,ROA,4,0.115494401,11.50%,-0.7773597,,?
+Publix Super Markets Inc,Operating cash flow margin,5,0.093467702,9.30%,0.094065717,?,
+Ryder System Inc,Revenue growth,1,0.00229503,0.20%,0.229503,?,
+Ryder System Inc,Operating margin,2,,–,,,
+Ryder System Inc,Net margin,3,0.039399921,3.90%,0.0700966,?,
+Ryder System Inc,ROA,4,0.030450967,3.00%,0.11203529999999975,?,
+Ryder System Inc,Operating cash flow margin,5,0.20481642321358073,20.50%,2.5566660630484823,?,
+"Travelers Companies, Inc.",Revenue growth,1,0.051806217,5.20%,5.1806217000000006,?,
+"Travelers Companies, Inc.",Operating margin,2,,–,,,
+"Travelers Companies, Inc.",Net margin,3,0.12877857,12.90%,2.1094879000000013,?,
+"Travelers Companies, Inc.",ROA,4,0.043755393,4.40%,0.6222262999999999,?,
+"Travelers Companies, Inc.",Operating cash flow margin,5,0.21721143606127633,21.70%,2.174798044660256,?,
+SLB Limited,Revenue growth,1,-0.016010361,-1.60%,-1.6010361,,?
+SLB Limited,Operating margin,2,,–,,,
+SLB Limited,Net margin,3,0.09448863,9.40%,-2.8441183,,?
+SLB Limited,ROA,4,0.061493038,6.10%,-2.9668707,,?
+SLB Limited,Operating cash flow margin,5,0.18172398342108212,18.20%,-0.020442464,,?
+Seaboard Corp,Revenue growth,1,0.070989011,7.10%,7.098901100000001,?,
+Seaboard Corp,Operating margin,2,0.024522881,2.50%,0.7380023999999998,?,
+Seaboard Corp,Net margin,3,0.051405705,5.10%,4.1515595,?,
+Seaboard Corp,ROA,4,0.060756731,6.10%,4.9015048000000006,?,
+Seaboard Corp,Operating cash flow margin,5,0.05828032,5.80%,0.1247353098368896,?,
+Sherwin Williams Co,Revenue growth,1,0.02059874,2.10%,2.059874,?,
+Sherwin Williams Co,Operating margin,2,,–,,,
+Sherwin Williams Co,Net margin,3,0.108953394,10.90%,-0.7132066,,?
+Sherwin Williams Co,ROA,4,0.099163375,9.90%,-1.4298538,,?
+Sherwin Williams Co,Operating cash flow margin,5,0.14641367930330912,14.60%,0.9902650448621597,?,
+Smithfield Foods Inc,Revenue growth,1,0.098218074,9.80%,9.8218074,?,
+Smithfield Foods Inc,Operating margin,2,0.083188462,8.30%,0.41331660000000076,?,
+Smithfield Foods Inc,Net margin,3,0.063550319,6.40%,-0.3837604,,?
+Smithfield Foods Inc,ROA,4,0.081054447,8.10%,-0.5158689,,?
+Smithfield Foods Inc,Operating cash flow margin,5,,–,,,
+J.M. Smucker Co,Revenue growth,1,0.037221668,3.70%,3.7221668,?,
+J.M. Smucker Co,Operating margin,2,0.039797147,4.00%,11.702523300000001,?,
+J.M. Smucker Co,Net margin,3,-0.015324443,-1.50%,12.572367700000001,?,
+J.M. Smucker Co,ROA,4,-0.008551488,-0.90%,6.1526459000000004,?,
+J.M. Smucker Co,Operating cash flow margin,5,0.16281253797964843,16.30%,2.410223211563128,?,
+KeyCorp,Revenue growth,1,0.626542542,62.70%,62.654254200000004,?,
+KeyCorp,Operating margin,2,,–,,,
+KeyCorp,Net margin,3,0.243444696,24.30%,27.830072499999996,?,
+KeyCorp,ROA,4,0.009919677,1.00%,1.0779867,?,
+KeyCorp,Operating cash flow margin,5,0.29389059,29.40%,15.013653032441681,?,
+Sonoco Products Co,Revenue growth,1,0.417198063,41.70%,41.7198063,?,
+Sonoco Products Co,Operating margin,2,0.135359547,13.50%,7.380336799999999,?,
+Sonoco Products Co,Net margin,3,0.133401244,13.30%,10.2498752,?,
+Sonoco Products Co,ROA,4,0.089856745,9.00%,7.6748994,?,
+Sonoco Products Co,Operating cash flow margin,5,0.091741543,9.20%,-6.54286048,,?
+Southern Co,Revenue growth,1,0.104207144,10.40%,10.4207144,?,
+Southern Co,Operating margin,2,0.246506277,24.70%,-1.7579809,,?
+Southern Co,Net margin,3,0.146888641,14.70%,-1.7548663,,?
+Southern Co,ROA,4,0.027876959,2.80%,-0.2437134,,?
+Southern Co,Operating cash flow margin,5,0.3316752952322945,33.20%,-3.403984451,,?
+Southwest Airlines Co,Revenue growth,1,0.021103955,2.10%,2.1103955,?,
+Southwest Airlines Co,Operating margin,2,0.015251399,1.50%,0.3571451,?,
+Southwest Airlines Co,Net margin,3,0.015714642,1.60%,-0.1204908,,?
+Southwest Airlines Co,ROA,4,0.015174977,1.50%,0.1397199,?,
+Southwest Airlines Co,Operating cash flow margin,5,0.065638029,6.60%,4.882763684247596,?,
+Chevron Corp,Revenue growth,1,-0.067857706,-6.80%,-6.7857706,,?
+Chevron Corp,Operating margin,2,,–,,,
+Chevron Corp,Net margin,3,0.065063402,6.50%,-2.2025832,,?
+Chevron Corp,ROA,4,0.037958471,3.80%,-3.0777956,,?
+Chevron Corp,Operating cash flow margin,5,0.17954197988689685,18.00%,2.4249857909698553,?,
+"Stanley Black & Decker, Inc.",Revenue growth,1,-0.015313328,-1.50%,-1.5313328,,?
+"Stanley Black & Decker, Inc.",Operating margin,2,,–,,,
+"Stanley Black & Decker, Inc.",Net margin,3,0.026562417,2.70%,0.7409368000000003,?,
+"Stanley Black & Decker, Inc.",ROA,4,0.01891855,1.90%,0.5448764,?,
+"Stanley Black & Decker, Inc.",Operating cash flow margin,5,0.064188653,6.40%,-0.784841627,,?
+State Street Corp,Revenue growth,1,0.072615385,7.30%,7.2615385,?,
+State Street Corp,Operating margin,2,,–,,,
+State Street Corp,Net margin,3,0.211201951,21.10%,0.45096430000000076,?,
+State Street Corp,ROA,4,0.008045415,0.80%,0.0438689,?,
+State Street Corp,Operating cash flow margin,5,0.8532702237521514,85.30%,186.94240699059975,?,
+Sysco Corp,Revenue growth,1,0.039117611,3.90%,3.9117610999999997,?,
+Sysco Corp,Operating margin,2,0.03660426,3.70%,-0.1345844,,?
+Sysco Corp,Net margin,3,0.020779866,2.10%,-0.1685416,,?
+Sysco Corp,ROA,4,0.061872733,6.20%,-0.6402459,,?
+Sysco Corp,Operating cash flow margin,5,0.031199366078081204,3.10%,0.035261666183443105,?,
+Jefferies Financial Group Inc.,Revenue growth,1,0.029349118,2.90%,2.9349118,?,
+Jefferies Financial Group Inc.,Operating margin,2,,–,,,
+Jefferies Financial Group Inc.,Net margin,3,0.063014168,6.30%,-0.5080392,,?
+Jefferies Financial Group Inc.,ROA,4,0.008972819,0.90%,-0.2152345,,?
+Jefferies Financial Group Inc.,Operating cash flow margin,5,,–,,,
+Texas Instruments Inc,Revenue growth,1,0.130490378,13.00%,13.049037799999999,?,
+Texas Instruments Inc,Operating margin,2,0.340628888,34.10%,-0.8773324,,?
+Texas Instruments Inc,Net margin,3,0.282829997,28.30%,-2.3991817,,?
+Texas Instruments Inc,ROA,4,0.14460026,14.50%,0.9451424000000014,?,
+Texas Instruments Inc,Operating cash flow margin,5,0.4045356860083701,40.50%,0.05973189,?,
+Thermo Fisher Scientific Inc.,Revenue growth,1,0.039110054,3.90%,3.9110053999999996,?,
+Thermo Fisher Scientific Inc.,Operating margin,2,0.17384864,17.40%,0.27392390000000044,?,
+Thermo Fisher Scientific Inc.,Net margin,3,0.15046234,15.00%,0.2721021,?,
+Thermo Fisher Scientific Inc.,ROA,4,0.060756006,6.10%,-0.4337859,,?
+Thermo Fisher Scientific Inc.,Operating cash flow margin,5,0.17546458389442499,17.50%,-2.666233138,,?
+"Tyson Foods, Inc.",Revenue growth,1,0.021234688,2.10%,2.1234688000000004,?,
+"Tyson Foods, Inc.",Operating margin,2,0.020168623,2.00%,-0.6262186,,?
+"Tyson Foods, Inc.",Net margin,3,0.008706673,0.90%,-0.6300174,,?
+"Tyson Foods, Inc.",ROA,4,0.012930329,1.30%,-0.8633013,,?
+"Tyson Foods, Inc.",Operating cash flow margin,5,0.039584137,4.00%,-0.90005298,,?
+"United Airlines Holdings, Inc.",Revenue growth,1,0.035171652,3.50%,3.5171652,?,
+"United Airlines Holdings, Inc.",Operating margin,2,0.079786694,8.00%,-0.9518109,,?
+"United Airlines Holdings, Inc.",Net margin,3,0.056763162,5.70%,0.15785409999999958,?,
+"United Airlines Holdings, Inc.",ROA,4,0.043859879,4.40%,0.1353501,?,
+"United Airlines Holdings, Inc.",Operating cash flow margin,5,0.14272896563399357,14.30%,-2.278984691,,?
+Union Pacific Corp,Revenue growth,1,0.010721649,1.10%,1.0721649,?,
+Union Pacific Corp,Operating margin,2,0.401713586,40.20%,0.11775039999999959,?,
+Union Pacific Corp,Net margin,3,0.29122807,29.10%,1.3001266000000011,?,
+Union Pacific Corp,ROA,4,0.102413269,10.20%,0.2775079999999999,?,
+Union Pacific Corp,Operating cash flow margin,5,0.37902896776825784,37.90%,-0.637309409,,?
+RTX Corp,Revenue growth,1,0.097413857,9.70%,9.7413857,?,
+RTX Corp,Operating margin,2,0.104962586,10.50%,2.398460799999999,?,
+RTX Corp,Net margin,3,0.075979369,7.60%,1.6849839000000006,?,
+RTX Corp,ROA,4,0.039350242,3.90%,1.0036901,?,
+RTX Corp,Operating cash flow margin,5,0.11926232746069546,11.90%,3.0592803816314866,?,
+V.F. Corp,Revenue growth,1,0.01057541,1.10%,1.057541,?,
+V.F. Corp,Operating margin,2,0.060026713,6.00%,2.8066389000000003,?,
+V.F. Corp,Net margin,3,0.026539772,2.70%,4.6500021,?,
+V.F. Corp,ROA,4,0.027439736,2.70%,4.7670637000000005,?,
+V.F. Corp,Operating cash flow margin,5,0.069886469,7.00%,2.093842837131843,?,
+Walmart Inc.,Revenue growth,1,0.047252142,4.70%,4.7252142,?,
+Walmart Inc.,Operating margin,2,0.041820734,4.20%,-0.1275663,,?
+Walmart Inc.,Net margin,3,0.030698452,3.10%,0.21574420000000025,?,
+Walmart Inc.,ROA,4,0.076907134,7.70%,0.2389165999999998,?,
+Walmart Inc.,Operating cash flow margin,5,0.058282609,5.80%,0.47674797834517946,?,
+"EMCOR Group, Inc.",Revenue growth,1,0.166160011,16.60%,16.6160011,?,
+"EMCOR Group, Inc.",Operating margin,2,0.100869859,10.10%,0.8541678,?,
+"EMCOR Group, Inc.",Net margin,3,0.074931436,7.50%,0.5788433,?,
+"EMCOR Group, Inc.",ROA,4,0.136988735,13.70%,0.6469908999999996,?,
+"EMCOR Group, Inc.",Operating cash flow margin,5,0.076653165,7.70%,-2.000225139,,?
+Whirlpool Corp,Revenue growth,1,-0.065213464,-6.50%,-6.5213464,,?
+Whirlpool Corp,Operating margin,2,0.053980933,5.40%,4.5370106,?,
+Whirlpool Corp,Net margin,3,0.020484411,2.00%,3.9934041000000002,?,
+Whirlpool Corp,ROA,4,0.019873758,2.00%,3.9688493,?,
+Whirlpool Corp,Operating cash flow margin,5,0.030275702138624065,3.00%,-2.000430027,,?
+"Williams Companies, Inc.",Revenue growth,1,0.179464851,17.90%,17.9464851,?,
+"Williams Companies, Inc.",Operating margin,2,0.28162964,28.20%,1.7300951000000009,?,
+"Williams Companies, Inc.",Net margin,3,0.175716491,17.60%,-0.0423471,,?
+"Williams Companies, Inc.",ROA,4,0.044696362,4.50%,0.3894631000000003,?,
+"Williams Companies, Inc.",Operating cash flow margin,5,0.3958654943284784,39.60%,0.2103619724298511,?,
+TJX Companies Inc,Revenue growth,1,0.071185238,7.10%,7.1185238,?,
+TJX Companies Inc,Operating margin,2,,–,,,
+TJX Companies Inc,Net margin,3,0.091002451,9.10%,0.4700108999999994,?,
+TJX Companies Inc,ROA,4,0.153605279,15.40%,0.0403603,?,
+TJX Companies Inc,Operating cash flow margin,5,0.1138607301397999,11.40%,0.5344051644413108,?,
+RPM International Inc,Revenue growth,1,0.066567435,6.70%,6.656743499999999,?,
+RPM International Inc,Operating margin,2,,–,,,
+RPM International Inc,Net margin,3,0.084109946,8.40%,-0.9301319,,?
+RPM International Inc,ROA,4,0.079259833,7.90%,-0.9306591,,?
+RPM International Inc,Operating cash flow margin,5,0.1142896820239331,11.40%,1.0095040318732083,?,
+Johnson & Johnson,Revenue growth,1,0.060481193,6.00%,6.048119300000001,?,
+Johnson & Johnson,Operating margin,2,,–,,,
+Johnson & Johnson,Net margin,3,0.28456467,28.50%,12.620122000000004,?,
+Johnson & Johnson,ROA,4,0.134551478,13.50%,5.6452158,?,
+Johnson & Johnson,Operating cash flow margin,5,0.2604227490365526,26.00%,-1.277840835,,?
+Graybar Electric Co Inc,Revenue growth,1,0.105628784,10.60%,10.5628784,?,
+Graybar Electric Co Inc,Operating margin,2,0.045178477,4.50%,-0.4299862,,?
+Graybar Electric Co Inc,Net margin,3,0.033505235,3.40%,-0.2826395,,?
+Graybar Electric Co Inc,ROA,4,0.087551244,8.80%,-1.0679625,,?
+Graybar Electric Co Inc,Operating cash flow margin,5,0.037046817235701635,3.70%,0.4441948402246654,?,
+Textron Inc,Revenue growth,1,0.080061305,8.00%,8.0061305,?,
+Textron Inc,Operating margin,2,,–,,,
+Textron Inc,Net margin,3,0.062233935,6.20%,0.20967289999999986,?,
+Textron Inc,ROA,4,0.050802581,5.10%,0.18656530000000018,?,
+Textron Inc,Operating cash flow margin,5,0.088654639,8.90%,1.4650843760534105,?,
+"W.W. Grainger, Inc.",Revenue growth,1,0.045083877,4.50%,4.5083877,?,
+"W.W. Grainger, Inc.",Operating margin,2,0.139059191,13.90%,-1.4540529,,?
+"W.W. Grainger, Inc.",Net margin,3,0.09508416,9.50%,-1.6111087,,?
+"W.W. Grainger, Inc.",ROA,4,0.190359295,19.00%,-2.5859982,,?
+"W.W. Grainger, Inc.",Operating cash flow margin,5,0.11230632036562256,11.20%,-1.065500303,,?
+CSX Corp,Revenue growth,1,-0.030811554,-3.10%,-3.0811554,,?
+CSX Corp,Operating margin,2,0.320820324,32.10%,-3.9908699,,?
+CSX Corp,Net margin,3,0.205009935,20.50%,-3.3642059,,?
+CSX Corp,ROA,4,0.066137082,6.60%,-1.5005935,,?
+CSX Corp,Operating cash flow margin,5,0.32734885,32.70%,-3.351772455,,?
+"Merck & Co., Inc.",Revenue growth,1,0.013137389,1.30%,1.3137389,?,
+"Merck & Co., Inc.",Operating margin,2,,–,,,
+"Merck & Co., Inc.",Net margin,3,0.280783252,28.10%,1.4030352999999995,?,
+"Merck & Co., Inc.",ROA,4,0.133371327,13.30%,-1.2795394,,?
+"Merck & Co., Inc.",Operating cash flow margin,5,0.25337250619125995,25.30%,-8.118677569,,?
+Stryker Corp,Revenue growth,1,0.111573357,11.20%,11.157335699999999,?,
+Stryker Corp,Operating margin,2,0.194656792,19.50%,3.1390583,?,
+Stryker Corp,Net margin,3,0.129240325,12.90%,-0.3222609,,?
+Stryker Corp,ROA,4,0.067845498,6.80%,-0.1806128,,?
+Stryker Corp,Operating cash flow margin,5,0.20082815734989648,20.10%,1.3087506763483554,?,
+Danaher Corp,Revenue growth,1,0.029026178,2.90%,2.9026178,?,
+Danaher Corp,Operating margin,2,0.19089873,19.10%,-1.2787134,,?
+Danaher Corp,Net margin,3,0.147101921,14.70%,-1.620698,,?
+Danaher Corp,ROA,4,0.043300105,4.30%,-0.6982323,,?
+Danaher Corp,Operating cash flow margin,5,0.2611527189840443,26.10%,-1.897293547,,?
+Deere & Co,Revenue growth,1,-0.116637018,-11.70%,-11.6637018,,?
+Deere & Co,Operating margin,2,,–,,,
+Deere & Co,Net margin,3,0.110038526,11.00%,-2.7249741,,?
+Deere & Co,ROA,4,0.047426318,4.70%,-1.8730969,,?
+Deere & Co,Operating cash flow margin,5,0.1632737938884511,16.30%,-1.522028918,,?
+Charles Schwab Corp,Revenue growth,1,0.220085688,22.00%,22.0085688,?,
+Charles Schwab Corp,Operating margin,2,,–,,,
+Charles Schwab Corp,Net margin,3,0.370051419,37.00%,6.698092999999999,?,
+Charles Schwab Corp,ROA,4,0.018028697,1.80%,0.5645479999999999,?,
+Charles Schwab Corp,Operating cash flow margin,5,0.38923958028510514,38.90%,25.30567791017939,?,
+Amgen Inc,Revenue growth,1,0.099539253,10.00%,9.9539253,?,
+Amgen Inc,Operating margin,2,0.247068107,24.70%,2.991875300000002,?,
+Amgen Inc,Net margin,3,0.20981742,21.00%,8.7450259,?,
+Amgen Inc,ROA,4,0.085123529,8.50%,4.0589072,?,
+Amgen Inc,Operating cash flow margin,5,0.27095861337106475,27.10%,-7.280634594,,?
+KLA Corp,Revenue growth,1,0.117085804,11.70%,11.7085804,?,
+KLA Corp,Operating margin,2,,–,,,
+KLA Corp,Net margin,3,0.355740604,35.60%,2.161845300000004,?,
+KLA Corp,ROA,4,0.26910072,26.90%,1.6321175999999993,?,
+KLA Corp,Operating cash flow margin,5,0.3050985914331304,30.50%,-3.069020441,,?
+"Nike, Inc.",Revenue growth,1,0.001921873,0.20%,0.1921873,?,
+"Nike, Inc.",Operating margin,2,,–,,,
+"Nike, Inc.",Net margin,3,0.066985646,6.70%,-0.252568,,?
+"Nike, Inc.",ROA,4,0.080916428,8.10%,-0.7084884,,?
+"Nike, Inc.",Operating cash flow margin,5,0.061813009181430234,6.20%,-1.804187864,,?
+Apple Inc.,Revenue growth,1,0.064255118,6.40%,6.4255118,?,
+Apple Inc.,Operating margin,2,0.319707998,32.00%,0.4605768999999982,?,
+Apple Inc.,Net margin,3,0.269150641,26.90%,2.9438083000000033,?,
+Apple Inc.,ROA,4,0.311796259,31.20%,5.497122700000001,?,
+Apple Inc.,Operating cash flow margin,5,0.26788190147563085,26.80%,-3.453092602,,?
+"AutoNation, Inc.",Revenue growth,1,0.032355205,3.20%,3.2355205,?,
+"AutoNation, Inc.",Operating margin,2,0.044872862,4.50%,-0.3902796,,?
+"AutoNation, Inc.",Net margin,3,0.02349139,2.30%,-0.2370357,,?
+"AutoNation, Inc.",ROA,4,0.045100818,4.50%,-0.8138374,,?
+"AutoNation, Inc.",Operating cash flow margin,5,0.004049741,0.40%,-0.770797654,,?
+Universal Health Services Inc,Revenue growth,1,0.097100095,9.70%,9.7100095,?,
+Universal Health Services Inc,Operating margin,2,0.114830673,11.50%,0.8574613999999994,?,
+Universal Health Services Inc,Net margin,3,0.085736289,8.60%,1.3579244999999989,?,
+Universal Health Services Inc,ROA,4,0.095880669,9.60%,1.6950689000000005,?,
+Universal Health Services Inc,Operating cash flow margin,5,0.10736627466933306,10.70%,-2.323199984,,?
+Arthur J. Gallagher & Co.,Revenue growth,1,0.206577239,20.70%,20.6577239,?,
+Arthur J. Gallagher & Co.,Operating margin,2,,–,,,
+Arthur J. Gallagher & Co.,Net margin,3,0.107158227,10.70%,-1.9453629,,?
+Arthur J. Gallagher & Co.,ROA,4,0.021142008,2.10%,-0.1626648,,?
+Arthur J. Gallagher & Co.,Operating cash flow margin,5,0.13843064122794435,13.80%,-8.510895202,,?
+"Home Depot, Inc.",Revenue growth,1,0.032404679,3.20%,3.2404679,?,
+"Home Depot, Inc.",Operating margin,2,0.126849766,12.70%,-0.8097637,,?
+"Home Depot, Inc.",Net margin,3,0.085959085,8.60%,-0.6860354,,?
+"Home Depot, Inc.",ROA,4,0.134697179,13.50%,-1.9341044,,?
+"Home Depot, Inc.",Operating cash flow margin,5,0.099129843,9.90%,-2.50598829,,?
+Norfolk Southern Corp,Revenue growth,1,0.004701806,0.50%,0.4701806,?,
+Norfolk Southern Corp,Operating margin,2,0.357635468,35.80%,2.18275,?,
+Norfolk Southern Corp,Net margin,3,0.235878489,23.60%,1.9595390999999989,?,
+Norfolk Southern Corp,ROA,4,0.063511363,6.40%,0.34866389999999997,?,
+Norfolk Southern Corp,Operating cash flow margin,5,0.35804597701149427,35.80%,2.380527751467004,?,
+Lam Research Corp,Revenue growth,1,0.260208582,26.00%,26.020858200000003,?,
+Lam Research Corp,Operating margin,2,0.352942126,35.30%,3.2856483000000045,?,
+Lam Research Corp,Net margin,3,0.312722978,31.30%,2.2077725999999966,?,
+Lam Research Corp,ROA,4,0.308774983,30.90%,5.774889999999999,?,
+Lam Research Corp,Operating cash flow margin,5,0.25212995137455024,25.20%,-8.272581756,,?
+Electronic Arts Inc.,Revenue growth,1,0.009111617,0.90%,0.9111617000000001,?,
+Electronic Arts Inc.,Operating margin,2,0.154295578,15.40%,-4.9375868,,?
+Electronic Arts Inc.,Net margin,3,0.117779843,11.80%,-3.2427848,,?
+Electronic Arts Inc.,ROA,4,0.067550072,6.80%,-2.3087056,,?
+Electronic Arts Inc.,Operating cash flow margin,5,0.33899880493958306,33.90%,6.042450506017799,?,
+"PNC Financial Services Group, Inc.",Revenue growth,1,0.071630712,7.20%,7.1630712,?,
+"PNC Financial Services Group, Inc.",Operating margin,2,,–,,,
+"PNC Financial Services Group, Inc.",Net margin,3,0.302913546,30.30%,2.6736325000000005,?,
+"PNC Financial Services Group, Inc.",ROA,4,0.012198992,1.20%,0.1569356000000001,?,
+"PNC Financial Services Group, Inc.",Operating cash flow margin,5,0.1897917658773107,19.00%,-17.57846665,,?
+"Dominion Energy, Inc",Revenue growth,1,0.142748461,14.30%,14.2748461,?,
+"Dominion Energy, Inc",Operating margin,2,0.267142771,26.70%,4.257675699999999,?,
+"Dominion Energy, Inc",Net margin,3,0.181444048,18.10%,4.0770419,?,
+"Dominion Energy, Inc",ROA,4,0.025876727,2.60%,0.6016354999999998,?,
+"Dominion Energy, Inc",Operating cash flow margin,5,0.32445681776917024,32.40%,-2.259346233,,?
+Williams Sonoma Inc,Revenue growth,1,0.012354859,1.20%,1.2354859,?,
+Williams Sonoma Inc,Operating margin,2,0.181344353,18.10%,-0.4115855,,?
+Williams Sonoma Inc,Net margin,3,0.139421372,13.90%,-0.6496415,,?
+Williams Sonoma Inc,ROA,4,0.201118754,20.10%,-1.11284,,?
+Williams Sonoma Inc,Operating cash flow margin,5,0.16842833237007251,16.80%,-0.795949984,,?
+Raymond James Financial Inc,Revenue growth,1,0.066273537,6.60%,6.6273537,?,
+Raymond James Financial Inc,Operating margin,2,,–,,,
+Raymond James Financial Inc,Net margin,3,0.134175465,13.40%,-0.4402569,,?
+Raymond James Financial Inc,ROA,4,0.024198119,2.40%,-0.0719945,,?
+Raymond James Financial Inc,Operating cash flow margin,5,0.15296631473102063,15.30%,0.8558353865242979,?,
+Cardinal Health Inc,Revenue growth,1,0.142287198,14.20%,14.2287198,?,
+Cardinal Health Inc,Operating margin,2,0.010277367,1.00%,0.0056231,?,
+Cardinal Health Inc,Net margin,3,0.006741449,0.70%,-0.0271823,,?
+Cardinal Health Inc,ROA,4,0.029913262,3.00%,0.0528073,?,
+Cardinal Health Inc,Operating cash flow margin,5,0.020350209244517165,2.00%,0.958095083,?,
+Micron Technology Inc,Revenue growth,1,0.488511011,48.90%,48.8511011,?,
+Micron Technology Inc,Operating margin,2,0.261383702,26.10%,20.9454269,?,
+Micron Technology Inc,Net margin,3,0.22844989,22.80%,19.7467452,?,
+Micron Technology Inc,ROA,4,0.10313051,10.30%,9.1922719,?,
+Micron Technology Inc,Operating cash flow margin,5,0.46885868692813953,46.90%,13.008285163683292,?,
+Cintas Corp,Revenue growth,1,0.08941623,8.90%,8.941623,?,
+Cintas Corp,Operating margin,2,0.231386356,23.10%,0.3177004999999983,?,
+Cintas Corp,Net margin,3,0.177541982,17.80%,0.22760939999999785,?,
+Cintas Corp,ROA,4,0.189945997,19.00%,0.5494440000000017,?,
+Cintas Corp,Operating cash flow margin,5,0.20207086506318242,20.20%,-0.739403695,,?
+"Avis Budget Group, Inc.",Revenue growth,1,-0.011621003,-1.20%,-1.1621003,,?
+"Avis Budget Group, Inc.",Operating margin,2,,–,,,
+"Avis Budget Group, Inc.",Net margin,3,-0.076295915,-7.60%,7.8170113,?,
+"Avis Budget Group, Inc.",ROA,4,-0.028441629,-2.80%,3.4262822999999996,?,
+"Avis Budget Group, Inc.",Operating cash flow margin,5,0.2828698935805012,28.30%,-1.554388197,,?
+Lincoln National Life Insurance Co,Revenue growth,1,0.222981771,22.30%,22.2981771,?,
+Lincoln National Life Insurance Co,Operating margin,2,,–,,,
+Lincoln National Life Insurance Co,Net margin,3,0.064213468,6.40%,-10.9126376,,?
+Lincoln National Life Insurance Co,ROA,4,0.002228679,0.20%,-0.3025054,,?
+Lincoln National Life Insurance Co,Operating cash flow margin,5,0.045714666,4.60%,12.782729616521383,?,
+Casey's General Stores Inc,Revenue growth,1,0.101638057,10.20%,10.163805700000001,?,
+Casey's General Stores Inc,Operating margin,2,,–,,,
+Casey's General Stores Inc,Net margin,3,0.040683554,4.10%,0.6399414999999998,?,
+Casey's General Stores Inc,ROA,4,0.079951164,8.00%,1.3368300999999998,?,
+Casey's General Stores Inc,Operating cash flow margin,5,0.07844269,7.80%,1.0011543071871007,?,
+"J.B. Hunt Transport Services, Inc.",Revenue growth,1,-0.007289362,-0.70%,-0.7289362,,?
+"J.B. Hunt Transport Services, Inc.",Operating margin,2,0.072094514,7.20%,0.3325508000000005,?,
+"J.B. Hunt Transport Services, Inc.",Net margin,3,0.049860589,5.00%,0.26299799999999973,?,
+"J.B. Hunt Transport Services, Inc.",ROA,4,0.075472474,7.50%,0.6792559000000004,?,
+"J.B. Hunt Transport Services, Inc.",Operating cash flow margin,5,0.1398665366124248,14.00%,1.7161897888696793,?,
+Thor Industries Inc,Revenue growth,1,-0.046191293,-4.60%,-4.6191293,,?
+Thor Industries Inc,Operating margin,2,,–,,,
+Thor Industries Inc,Net margin,3,0.026990894,2.70%,0.0574761,?,
+Thor Industries Inc,ROA,4,0.036595698,3.70%,-0.1193034,,?
+Thor Industries Inc,Operating cash flow margin,5,0.060329203,6.00%,0.6010191296626999,?,
+UnitedHealth Group Inc,Revenue growth,1,0.978222916,97.80%,97.8222916,?,
+UnitedHealth Group Inc,Operating margin,2,0.04237131,4.20%,,,
+UnitedHealth Group Inc,Net margin,3,0.026936749,2.70%,,,
+UnitedHealth Group Inc,ROA,4,0.038942958,3.90%,,,
+UnitedHealth Group Inc,Operating cash flow margin,5,0.044009053,4.40%,,,
+Verizon Communications Inc,Revenue growth,1,0.025247055,2.50%,2.5247055,?,
+Verizon Communications Inc,Operating margin,2,0.211728694,21.20%,-0.1094406,,?
+Verizon Communications Inc,Net margin,3,0.124277268,12.40%,-0.5600763,,?
+Verizon Communications Inc,ROA,4,0.042482771,4.20%,-0.3021517,,?
+Verizon Communications Inc,Operating cash flow margin,5,0.2687367484134278,26.90%,-0.51155233,,?
+AT&T Inc.,Revenue growth,1,0.027072979,2.70%,2.7072979,?,
+AT&T Inc.,Operating margin,2,0.192299121,19.20%,3.658861899999999,?,
+AT&T Inc.,Net margin,3,0.174718261,17.50%,8.522702400000002,?,
+AT&T Inc.,ROA,4,0.052244418,5.20%,2.4513570000000002,?,
+AT&T Inc.,Operating cash flow margin,5,0.32060995797784286,32.10%,0.3687711051345355,?,
+"Continental Resources, Inc",Revenue growth,1,0.042824734,4.30%,4.282473400000001,?,
+"Continental Resources, Inc",Operating margin,2,0.372079348,37.20%,-0.1170378,,?
+"Continental Resources, Inc",Net margin,3,0.270152857,27.00%,-0.2533395,,?
+"Continental Resources, Inc",ROA,4,0.084757657,8.50%,-0.5434031,,?
+"Continental Resources, Inc",Operating cash flow margin,5,0.6318807097975532,63.20%,0.3110816380575976,?,
+"Ross Stores, Inc.",Revenue growth,1,0.076734497,7.70%,7.6734497,?,
+"Ross Stores, Inc.",Operating margin,2,0.119001779,11.90%,-0.3368385,,?
+"Ross Stores, Inc.",Net margin,3,0.094285332,9.40%,-0.4664374,,?
+"Ross Stores, Inc.",ROA,4,0.137956157,13.80%,-0.2311098,,?
+"Ross Stores, Inc.",Operating cash flow margin,5,0.13304653305441858,13.30%,2.1495415145138543,?,
+Expeditors International of Washington Inc,Revenue growth,1,0.0441954,4.40%,4.4195400000000005,?,
+Expeditors International of Washington Inc,Operating margin,2,0.095089452,9.50%,-0.3143794,,?
+Expeditors International of Washington Inc,Net margin,3,0.073207276,7.30%,-0.3210992,,?
+Expeditors International of Washington Inc,ROA,4,0.165588873,16.60%,-0.4792903,,?
+Expeditors International of Washington Inc,Operating cash flow margin,5,0.09092964,9.10%,2.2691351258604846,?,
+NextEra Energy Inc,Revenue growth,1,0.09787234,9.80%,9.787234,?,
+NextEra Energy Inc,Operating margin,2,0.320930233,32.10%,0.2674914000000028,?,
+NextEra Energy Inc,Net margin,3,0.264922481,26.50%,-3.0651987,,?
+NextEra Energy Inc,ROA,4,0.032131289,3.20%,-0.439892,,?
+NextEra Energy Inc,Operating cash flow margin,5,0.48391472868217056,48.40%,-8.034059047,,?
+Citizens Financial Group Inc,Revenue growth,1,0.056089128,5.60%,5.608912800000001,?,
+Citizens Financial Group Inc,Operating margin,2,,–,,,
+Citizens Financial Group Inc,Net margin,3,0.222020129,22.20%,2.8781558000000014,?,
+Citizens Financial Group Inc,ROA,4,0.008089207,0.80%,0.11519459999999992,?,
+Citizens Financial Group Inc,Operating cash flow margin,5,0.2680974899963623,26.80%,1.1854693223407986,?,
+Cleveland-Cliffs Inc.,Revenue growth,1,-0.029971332,-3.00%,-2.9971332,,?
+Cleveland-Cliffs Inc.,Operating margin,2,-0.084846857,-8.50%,-4.5076203,,?
+Cleveland-Cliffs Inc.,Net margin,3,-0.079419667,-7.90%,-3.9805385,,?
+Cleveland-Cliffs Inc.,ROA,4,-0.073855687,-7.40%,-3.7573642,,?
+Cleveland-Cliffs Inc.,Operating cash flow margin,5,-0.024825363,-2.50%,-3.029838851,,?
+"Altria Group, Inc.",Revenue growth,1,-0.03076859,-3.10%,-3.076859,,?
+"Altria Group, Inc.",Operating margin,2,0.425233043,42.50%,-4.2790939,,?
+"Altria Group, Inc.",Net margin,3,0.298423472,29.80%,-17.0558125,,?
+"Altria Group, Inc.",ROA,4,0.198389354,19.80%,-12.1819874,,?
+"Altria Group, Inc.",Operating cash flow margin,5,0.399072125,39.90%,3.463711801325914,?,
+Best Buy Co Inc,Revenue growth,1,0.003925063,0.40%,0.39250630000000003,?,
+Best Buy Co Inc,Operating margin,2,0.033316543,3.30%,0.2927407999999996,?,
+Best Buy Co Inc,Net margin,3,0.025641026,2.60%,0.3318737000000002,?,
+Best Buy Co Inc,ROA,4,0.072869802,7.30%,1.0158396,?,
+Best Buy Co Inc,Operating cash flow margin,5,0.047060517,4.70%,-0.345961434,,?
+"Alaska Air Group, Inc.",Revenue growth,1,0.213378781,21.30%,21.337878099999998,?,
+"Alaska Air Group, Inc.",Operating margin,2,0.021279584,2.10%,-2.7293062,,?
+"Alaska Air Group, Inc.",Net margin,3,0.007022965,0.70%,-2.6637026,,?
+"Alaska Air Group, Inc.",ROA,4,0.00491135,0.50%,-1.5070439,,?
+"Alaska Air Group, Inc.",Operating cash flow margin,5,0.087716834,8.80%,-3.703817234,,?
+Welltower Inc.,Revenue growth,1,0.356260038,35.60%,35.6260038,?,
+Welltower Inc.,Operating margin,2,,–,,,
+Welltower Inc.,Net margin,3,0.088746446,8.90%,-3.2995843,,?
+Welltower Inc.,ROA,4,0.014291136,1.40%,-0.4767933,,?
+Welltower Inc.,Operating cash flow margin,5,0.2658855840459626,26.60%,-1.648053794,,?
+ABM Industries Inc,Revenue growth,1,0.046235376,4.60%,4.623537600000001,?,
+ABM Industries Inc,Operating margin,2,0.035639557,3.60%,1.0278885000000002,?,
+ABM Industries Inc,Net margin,3,0.018568701,1.90%,0.8831159999999999,?,
+ABM Industries Inc,ROA,4,0.030818863,3.10%,1.4849310999999996,?,
+ABM Industries Inc,Operating cash flow margin,5,0.026801129672189256,2.70%,-0.031804156,,?
+Honeywell International Inc,Revenue growth,1,-0.027429996,-2.70%,-2.7429996,,?
+Honeywell International Inc,Operating margin,2,0.217055713,21.70%,1.790251000000001,?,
+Honeywell International Inc,Net margin,3,0.126302014,12.60%,-2.1887502,,?
+Honeywell International Inc,ROA,4,0.064182082,6.40%,-1.1686315,,?
+Honeywell International Inc,Operating cash flow margin,5,0.17114470380855723,17.10%,1.2772840335130042,?,
+Oshkosh Corp,Revenue growth,1,-0.028694712,-2.90%,-2.8694712,,?
+Oshkosh Corp,Operating margin,2,0.090143251,9.00%,-0.4048842,,?
+Oshkosh Corp,Net margin,3,0.062078428,6.20%,-0.1424582,,?
+Oshkosh Corp,ROA,4,0.064234939,6.40%,-0.8076721,,?
+Oshkosh Corp,Operating cash flow margin,5,0.07516575,7.50%,2.389923156479121,?,
+"WEC Energy Group, Inc.",Revenue growth,1,0.139559762,14.00%,13.9559762,?,
+"WEC Energy Group, Inc.",Operating margin,2,0.229069091,22.90%,-2.1259401,,?
+"WEC Energy Group, Inc.",Net margin,3,0.15872287,15.90%,-1.8523377,,?
+"WEC Energy Group, Inc.",ROA,4,0.030193155,3.00%,-0.1990059,,?
+"WEC Energy Group, Inc.",Operating cash flow margin,5,0.344833216,34.50%,-2.863624296,,?
+Public Service Enterprise Group Inc,Revenue growth,1,0.182507289,18.30%,18.2507289,?,
+Public Service Enterprise Group Inc,Operating margin,2,0.244904668,24.50%,1.6236057999999998,?,
+Public Service Enterprise Group Inc,Net margin,3,0.173487837,17.30%,0.12818119999999933,?,
+Public Service Enterprise Group Inc,ROA,4,0.036664582,3.70%,0.42341280000000037,?,
+Public Service Enterprise Group Inc,Operating cash flow margin,5,0.2710387902695595,27.10%,6.375016053195018,?,
+Microsoft Corp,Revenue growth,1,0.177886868,17.80%,17.7886868,?,
+Microsoft Corp,Operating margin,2,0.467808184,46.80%,1.1588621999999993,?,
+Microsoft Corp,Net margin,3,0.403053891,40.30%,4.159373900000002,?,
+Microsoft Corp,ROA,4,0.176362385,17.60%,1.1852681000000005,?,
+Microsoft Corp,Operating cash flow margin,5,0.5512763719755664,55.10%,6.795936667960301,?,
+World Kinect Corp,Revenue growth,1,-0.124535193,-12.50%,-12.4535193,,?
+World Kinect Corp,Operating margin,2,-0.015296642,-1.50%,-2.029095,,?
+World Kinect Corp,Net margin,3,-0.016642919,-1.70%,-1.8241287,,?
+World Kinect Corp,ROA,4,-0.104776684,-10.50%,-11.4788865,,?
+World Kinect Corp,Operating cash flow margin,5,0.0079341,0.80%,0.17706586345206432,?,
+MGM Resorts International,Revenue growth,1,0.017234838,1.70%,1.7234838,?,
+MGM Resorts International,Operating margin,2,0.057121571,5.70%,-2.932906,,?
+MGM Resorts International,Net margin,3,0.011738267,1.20%,-3.1564192,,?
+MGM Resorts International,ROA,4,0.004975663,0.50%,-1.2702036,,?
+MGM Resorts International,Operating cash flow margin,5,0.1442253232653367,14.40%,0.7193982318748321,?,
+"Toll Brothers, Inc.",Revenue growth,1,0.011061665,1.10%,1.1061665,?,
+"Toll Brothers, Inc.",Operating margin,2,0.156894088,15.70%,-3.1198095,,?
+"Toll Brothers, Inc.",Net margin,3,0.122779248,12.30%,-2.2074874,,?
+"Toll Brothers, Inc.",ROA,4,0.092734051,9.30%,-2.4800583,,?
+"Toll Brothers, Inc.",Operating cash flow margin,5,0.10143513244567225,10.10%,0.8304200939984824,?,
+"Macy's, Inc.",Revenue growth,1,-0.016734765,-1.70%,-1.6734765,,?
+"Macy's, Inc.",Operating margin,2,0.045532912,4.60%,0.6021480000000002,?,
+"Macy's, Inc.",Net margin,3,0.028380708,2.80%,0.30829600000000024,?,
+"Macy's, Inc.",ROA,4,0.039536889,4.00%,0.4053411,?,
+"Macy's, Inc.",Operating cash flow margin,5,0.063215596,6.30%,0.7664870229900221,?,
+Adobe Inc.,Revenue growth,1,0.105277842,10.50%,10.5277842,?,
+Adobe Inc.,Operating margin,2,0.366275401,36.60%,5.281341499999997,?,
+Adobe Inc.,Net margin,3,0.29997055,30.00%,4.142602499999998,?,
+Adobe Inc.,ROA,4,0.241727692,24.20%,5.780443699999998,?,
+Adobe Inc.,Operating cash flow margin,5,0.4220202785140309,42.20%,4.740972282930644,?,
+Occidental Petroleum Corp,Revenue growth,1,-0.212308029,-21.20%,-21.2308029,,?
+Occidental Petroleum Corp,Operating margin,2,,–,,,
+Occidental Petroleum Corp,Net margin,3,0.109711481,11.00%,-0.2571013,,?
+Occidental Petroleum Corp,ROA,4,0.028140071,2.80%,-0.7883102,,?
+Occidental Petroleum Corp,Operating cash flow margin,5,0.4877506599360904,48.80%,7.046688946222762,?,
+Fiserv Inc,Revenue growth,1,0.036028549,3.60%,3.6028549,?,
+Fiserv Inc,Operating margin,2,0.274524607,27.50%,-1.2872734,,?
+Fiserv Inc,Net margin,3,0.164205162,16.40%,1.1144934999999996,?,
+Fiserv Inc,ROA,4,0.043427801,4.30%,0.28581940000000017,?,
+Fiserv Inc,Operating cash flow margin,5,0.2860378426839051,28.60%,-3.812132822,,?
+First Citizens Bancshares Inc,Revenue growth,1,-0.022238164,-2.20%,-2.2238164,,?
+First Citizens Bancshares Inc,Operating margin,2,,–,,,
+First Citizens Bancshares Inc,Net margin,3,0.231212661,23.10%,-5.3374345,,?
+First Citizens Bancshares Inc,ROA,4,0.009603915,1.00%,-0.2808922,,?
+First Citizens Bancshares Inc,Operating cash flow margin,5,0.30636201656010903,30.60%,0.015172757,?,
+Pilgrim's Pride Corp,Revenue growth,1,0.034637651,3.50%,3.4637651,?,
+Pilgrim's Pride Corp,Operating margin,2,0.087229862,8.70%,0.29897630000000064,?,
+Pilgrim's Pride Corp,Net margin,3,0.058513632,5.90%,-0.2254928,,?
+Pilgrim's Pride Corp,ROA,4,0.104641162,10.50%,0.26337209999999917,?,
+Pilgrim's Pride Corp,Operating cash flow margin,5,0.074153051,7.40%,-3.716223027,,?
+"General Motors Financial Company, Inc.",Revenue growth,1,0.074582677,7.50%,7.4582677,?,
+"General Motors Financial Company, Inc.",Operating margin,2,,–,,,
+"General Motors Financial Company, Inc.",Net margin,3,0.120640131,12.10%,0.34747769999999983,?,
+"General Motors Financial Company, Inc.",ROA,4,0.014650085,1.50%,0.14614020000000005,?,
+"General Motors Financial Company, Inc.",Operating cash flow margin,5,0.46772964417609475,46.80%,6.275326622333882,?,
+Qualcomm Inc,Revenue growth,1,0.136594631,13.70%,13.6594631,?,
+Qualcomm Inc,Operating margin,2,0.278994671,27.90%,2.051204700000003,?,
+Qualcomm Inc,Net margin,3,0.125124198,12.50%,-13.5180714,,?
+Qualcomm Inc,ROA,4,0.110503959,11.10%,-7.3381163,,?
+Qualcomm Inc,Operating cash flow margin,5,0.31641224821605995,31.60%,0.3235306580620323,?,
+CMS Energy Corp,Revenue growth,1,0.136260812,13.60%,13.626081200000002,?,
+CMS Energy Corp,Operating margin,2,0.202248507,20.20%,0.4377581999999991,?,
+CMS Energy Corp,Net margin,3,0.125424523,12.50%,-0.8041878,,?
+CMS Energy Corp,ROA,4,0.026814551,2.70%,-0.1108612,,?
+CMS Energy Corp,Operating cash flow margin,5,0.2617402506148261,26.20%,-5.362901086,,?
+Icahn Enterprises L.P.,Revenue growth,1,-0.036127745,-3.60%,-3.6127745,,?
+Icahn Enterprises L.P.,Operating margin,2,,–,,,
+Icahn Enterprises L.P.,Net margin,3,-0.030958791,-3.10%,1.3452387000000003,?,
+Icahn Enterprises L.P.,ROA,4,-0.021034119,-2.10%,0.6301712000000002,?,
+Icahn Enterprises L.P.,Operating cash flow margin,5,-0.032408366,-3.20%,-11.54422983,,?
+Carnival Corp Ltd.,Revenue growth,1,0.063986252,6.40%,6.3986252,?,
+Carnival Corp Ltd.,Operating margin,2,0.168394561,16.80%,2.555454700000001,?,
+Carnival Corp Ltd.,Net margin,3,0.103673653,10.40%,2.709797700000001,?,
+Carnival Corp Ltd.,ROA,4,0.05339834,5.30%,1.4341732000000003,?,
+Carnival Corp Ltd.,Operating cash flow margin,5,0.2335662234242356,23.40%,-0.315493081,,?
+Fastenal Co,Revenue growth,1,0.086734694,8.70%,8.6734694,?,
+Fastenal Co,Operating margin,2,0.201902323,20.20%,0.1796306999999997,?,
+Fastenal Co,Net margin,3,0.153454058,15.30%,0.0975924,?,
+Fastenal Co,ROA,4,0.249045103,24.90%,0.4132373999999994,?,
+Fastenal Co,Operating cash flow margin,5,0.15802694957624536,15.80%,0.25405991919357773,?,
+Jones Financial Companies LLLP,Revenue growth,1,0.100879621,10.10%,10.0879621,?,
+Jones Financial Companies LLLP,Operating margin,2,,–,,,
+Jones Financial Companies LLLP,Net margin,3,0,0.00%,0,,
+Jones Financial Companies LLLP,ROA,4,0,0.00%,0,,
+Jones Financial Companies LLLP,Operating cash flow margin,5,0.25032128289657485,25.00%,8.091733383,?,
+Ameriprise Financial Inc,Revenue growth,1,0.05494812,5.50%,5.4948120000000005,?,
+Ameriprise Financial Inc,Operating margin,2,,–,,,
+Ameriprise Financial Inc,Net margin,3,0.188408863,18.80%,-0.131556,,?
+Ameriprise Financial Inc,ROA,4,0.018663831,1.90%,-0.0084481,,?
+Ameriprise Financial Inc,Operating cash flow margin,5,0.44011421923748084,44.00%,7.221284692910196,?,
+Amphenol Corp,Revenue growth,1,0.517122455,51.70%,51.712245499999995,?,
+Amphenol Corp,Operating margin,2,0.25411025,25.40%,4.6729167999999985,?,
+Amphenol Corp,Net margin,3,0.184903896,18.50%,2.5668018000000012,?,
+Amphenol Corp,ROA,4,0.117843966,11.80%,0.4785318999999996,?,
+Amphenol Corp,Operating cash flow margin,5,0.23272439131056044,23.30%,4.782289552,?,
+"Andersons, Inc.",Revenue growth,1,-0.022084738,-2.20%,-2.2084738,,?
+"Andersons, Inc.",Operating margin,2,,–,,,
+"Andersons, Inc.",Net margin,3,0.008694125,0.90%,-0.143348,,?
+"Andersons, Inc.",ROA,4,0.025778974,2.60%,-0.1885019,,?
+"Andersons, Inc.",Operating cash flow margin,5,0.016077678,1.60%,-1.336976468,,?
+EOG Resources Inc,Revenue growth,1,-0.044982699,-4.50%,-4.4982699,,?
+EOG Resources Inc,Operating margin,2,0.282122658,28.20%,-5.891878,,?
+EOG Resources Inc,Net margin,3,0.220042418,22.00%,-5.0149159,,?
+EOG Resources Inc,ROA,4,0.096140852,9.60%,-3.9556177,,?
+EOG Resources Inc,Operating cash flow margin,5,0.443796394,44.40%,-6.860971573,,?
+"Par Pacific Holdings, Inc.",Revenue growth,1,-0.063929995,-6.40%,-6.3929995,,?
+"Par Pacific Holdings, Inc.",Operating margin,2,0.072174583,7.20%,6.620201300000001,?,
+"Par Pacific Holdings, Inc.",Net margin,3,0.049485374,4.90%,5.3663966,?,
+"Par Pacific Holdings, Inc.",ROA,4,0.09635393,9.60%,10.505562,?,
+"Par Pacific Holdings, Inc.",Operating cash flow margin,5,0.059659462,6.00%,4.9153918710414475,?,
+PulteGroup Inc,Revenue growth,1,-0.035381889,-3.50%,-3.5381889,,?
+PulteGroup Inc,Operating margin,2,,–,,,
+PulteGroup Inc,Net margin,3,0.128161739,12.80%,-4.3636923,,?
+PulteGroup Inc,ROA,4,0.12293207,12.30%,-5.4636698,,?
+PulteGroup Inc,Operating cash flow margin,5,0.10809000001328561,10.80%,1.4436538,?,
+CHS Inc,Revenue growth,1,-0.096752473,-9.70%,-9.6752473,,?
+CHS Inc,Operating margin,2,0.002559174,0.30%,-1.232467,,?
+CHS Inc,Net margin,3,0.016860491,1.70%,-1.1216037,,?
+CHS Inc,ROA,4,0.031696448,3.20%,-2.720361,,?
+CHS Inc,Operating cash flow margin,5,0.017928376841319735,1.80%,-1.449241162,,?
+Waste Management Inc,Revenue growth,1,0.142365046,14.20%,14.2365046,?,
+Waste Management Inc,Operating margin,2,0.17092525,17.10%,-1.3229217,,?
+Waste Management Inc,Net margin,3,0.107443263,10.70%,-1.7018506,,?
+Waste Management Inc,ROA,4,0.059081488,5.90%,-0.2533608,,?
+Waste Management Inc,Operating cash flow margin,5,0.23976352959847644,24.00%,-0.453688286,,?
+Edison International,Revenue growth,1,0.097619183,9.80%,9.7619183,?,
+Edison International,Operating margin,2,0.367189522,36.70%,20.070279,?,
+Edison International,Net margin,3,0.230832945,23.10%,15.7874254,?,
+Edison International,ROA,4,0.047423053,4.70%,3.2419372,?,
+Edison International,Operating cash flow margin,5,0.3002536625770047,30.00%,1.5351111295681896,?,
+Starbucks Corp,Revenue growth,1,0.027869152,2.80%,2.7869152,?,
+Starbucks Corp,Operating margin,2,0.078973978,7.90%,-7.0538685,,?
+Starbucks Corp,Net margin,3,0.049924162,5.00%,-5.4036453,,?
+Starbucks Corp,ROA,4,0.057976808,5.80%,-6.2029063,,?
+Starbucks Corp,Operating cash flow margin,5,0.127674509,12.80%,-4.08230118,,?
+Citigroup Inc,Revenue growth,1,0.050358028,5.00%,5.0358028,?,
+Citigroup Inc,Operating margin,2,,–,,,
+Citigroup Inc,Net margin,3,0.167861543,16.80%,1.1561860000000008,?,
+Citigroup Inc,ROA,4,0.005383859,0.50%,-0.0005982,,?
+Citigroup Inc,Operating cash flow margin,5,-0.793569962,-79.40%,-55.11587909,,?
+Freeport-McMoRan Inc,Revenue growth,1,0.018071106,1.80%,1.8071106,?,
+Freeport-McMoRan Inc,Operating margin,2,0.251514567,25.20%,-1.8137761,,?
+Freeport-McMoRan Inc,Net margin,3,0.160216091,16.00%,-1.259868,,?
+Freeport-McMoRan Inc,ROA,4,0.07138068,7.10%,-0.8822791,,?
+Freeport-McMoRan Inc,Operating cash flow margin,5,0.2164769438549103,21.60%,-6.480374756,,?
+Lear Corp,Revenue growth,1,-0.002012357,-0.20%,-0.2012357,,?
+Lear Corp,Operating margin,2,0.033419178,3.30%,-0.4669726,,?
+Lear Corp,Net margin,3,0.018779746,1.90%,-0.2957146,,?
+Lear Corp,ROA,4,0.029427815,2.90%,-0.668696,,?
+Lear Corp,Operating cash flow margin,5,0.046811785494709594,4.70%,-0.124879976,,?
+Mohawk Industries Inc,Revenue growth,1,-0.004752282,-0.50%,-0.4752282,,?
+Mohawk Industries Inc,Operating margin,2,0.045413244,4.50%,-1.8581072,,?
+Mohawk Industries Inc,Net margin,3,0.034296364,3.40%,-1.3198768,,?
+Mohawk Industries Inc,ROA,4,0.027025052,2.70%,-1.3386364,,?
+Mohawk Industries Inc,Operating cash flow margin,5,0.097928681,9.80%,-0.670456246,,?
+Coterra Energy Inc.,Revenue growth,1,0.399926753,40.00%,39.9926753,?,
+Coterra Energy Inc.,Operating margin,2,0.320732505,32.10%,6.638348500000002,?,
+Coterra Energy Inc.,Net margin,3,0.224591236,22.50%,1.9317476999999998,?,
+Coterra Energy Inc.,ROA,4,0.070830411,7.10%,1.8992260999999997,?,
+Coterra Energy Inc.,Operating cash flow margin,5,0.5259646827992152,52.60%,1.4153659177167932,?,
+"Cisco Systems, Inc.",Revenue growth,1,0.05298961,5.30%,5.298961,?,
+"Cisco Systems, Inc.",Operating margin,2,0.207575811,20.80%,-1.8824204,,?
+"Cisco Systems, Inc.",Net margin,3,0.179687224,18.00%,-1.2123642,,?
+"Cisco Systems, Inc.",ROA,4,0.083244065,8.30%,0.029453399999999907,?,
+"Cisco Systems, Inc.",Operating cash flow margin,5,0.25052070462809334,25.10%,4.830149752068297,?,
+"HCA Healthcare, Inc.",Revenue growth,1,0.070776029,7.10%,7.0776029000000005,?,
+"HCA Healthcare, Inc.",Operating margin,2,,–,,,
+"HCA Healthcare, Inc.",Net margin,3,0.08973545,9.00%,0.8152514,?,
+"HCA Healthcare, Inc.",ROA,4,0.111725955,11.20%,1.4940379000000004,?,
+"HCA Healthcare, Inc.",Operating cash flow margin,5,0.16714285714285715,16.70%,1.8225672320682451,?,
+"Reliance, Inc.",Revenue growth,1,0.03319841,3.30%,3.319841,?,
+"Reliance, Inc.",Operating margin,2,0.070846421,7.10%,-1.2998899,,?
+"Reliance, Inc.",Net margin,3,0.051726912,5.20%,-1.1532936,,?
+"Reliance, Inc.",ROA,4,0.071279149,7.10%,-1.6050472,,?
+"Reliance, Inc.",Operating cash flow margin,5,0.058163044,5.80%,-4.518354074,,?
+Monster Beverage Corp,Revenue growth,1,0.10698854,10.70%,10.698853999999999,?,
+Monster Beverage Corp,Operating margin,2,0.291687238,29.20%,3.406426100000004,?,
+Monster Beverage Corp,Net margin,3,0.229726694,23.00%,2.8324504,?,
+Monster Beverage Corp,ROA,4,0.190754079,19.10%,-0.4741529,,?
+Monster Beverage Corp,Operating cash flow margin,5,0.2529648219274269,25.30%,-0.442312681,,?
+Flex Ltd.,Revenue growth,1,0.081393097,8.10%,8.1393097,?,
+Flex Ltd.,Operating margin,2,0.049007666,4.90%,0.37204080000000017,?,
+Flex Ltd.,Net margin,3,0.031525399,3.20%,-0.0938863,,?
+Flex Ltd.,ROA,4,0.039891206,4.00%,-0.5699349,,?
+Flex Ltd.,Operating cash flow margin,5,0.060363975066274986,6.00%,0.20600196949504615,?,
+AutoZone Inc,Revenue growth,1,0.024253245,2.40%,2.4253245,?,
+AutoZone Inc,Operating margin,2,0.19062305,19.10%,-1.4279767,,?
+AutoZone Inc,Net margin,3,0.131912156,13.20%,-1.2078564,,?
+AutoZone Inc,ROA,4,0.129072859,12.90%,-2.5930844,,?
+AutoZone Inc,Operating cash flow margin,5,0.16460127684467749,16.50%,0.21311601324697504,?,
+AECOM,Revenue growth,1,0.00211878,0.20%,0.21187799999999998,?,
+AECOM,Operating margin,2,0.063602605,6.40%,1.2226237000000009,?,
+AECOM,Net margin,3,0.034807135,3.50%,0.9830199000000002,?,
+AECOM,ROA,4,0.046046109,4.60%,1.2695335,?,
+AECOM,Operating cash flow margin,5,0.050905901,5.10%,-0.047344782,,?
+ManpowerGroup Inc.,Revenue growth,1,0.00578025,0.60%,0.578025,?,
+ManpowerGroup Inc.,Operating margin,2,0.008358811,0.80%,-0.8780301,,?
+ManpowerGroup Inc.,Net margin,3,-0.000740654,-0.10%,-0.886773,,?
+ManpowerGroup Inc.,ROA,4,-0.001451949,-0.10%,-1.9144913,,?
+ManpowerGroup Inc.,Operating cash flow margin,5,-0.00579715,-0.60%,-2.311549489,,?
+"Regeneron Pharmaceuticals, Inc.",Revenue growth,1,0.009921138,1.00%,0.9921137999999999,?,
+"Regeneron Pharmaceuticals, Inc.",Operating margin,2,0.249454434,24.90%,-3.15412,,?
+"Regeneron Pharmaceuticals, Inc.",Net margin,3,0.314085715,31.40%,0.33829969999999987,?,
+"Regeneron Pharmaceuticals, Inc.",ROA,4,0.111071114,11.10%,-0.5789853,,?
+"Regeneron Pharmaceuticals, Inc.",Operating cash flow margin,5,0.3471334249001248,34.70%,3.5874447291337264,?,
+AES Corp,Revenue growth,1,-0.003665092,-0.40%,-0.3665092,,?
+AES Corp,Operating margin,2,,–,,,
+AES Corp,Net margin,3,0.074388948,7.40%,-6.2359708,,?
+AES Corp,ROA,4,0.017578427,1.80%,-1.7839031,,?
+AES Corp,Operating cash flow margin,5,0.35199869206245404,35.20%,12.785795252832797,?,
+"Hartford Insurance Group, Inc.",Revenue growth,1,0.069078575,6.90%,6.9078575,?,
+"Hartford Insurance Group, Inc.",Operating margin,2,,–,,,
+"Hartford Insurance Group, Inc.",Net margin,3,0.135222786,13.50%,1.7981407000000005,?,
+"Hartford Insurance Group, Inc.",ROA,4,0.044606207,4.50%,0.6159403000000001,?,
+"Hartford Insurance Group, Inc.",Operating cash flow margin,5,0.20875634517766498,20.90%,-1.393067197,,?
+Biogen Inc.,Revenue growth,1,0.02218915,2.20%,2.218915,?,
+Biogen Inc.,Operating margin,2,,–,,,
+Biogen Inc.,Net margin,3,0.130720078,13.10%,-3.7967073,,?
+Biogen Inc.,ROA,4,0.043917186,4.40%,-1.4273214,,?
+Biogen Inc.,Operating cash flow margin,5,0.22289850969607505,22.30%,-7.428314782,,?
+Vertex Pharmaceuticals Inc,Revenue growth,1,0.089037305,8.90%,8.9037305,?,
+Vertex Pharmaceuticals Inc,Operating margin,2,0.347737328,34.80%,36.8871437,?,
+Vertex Pharmaceuticals Inc,Net margin,3,0.329397649,32.90%,37.7999749,?,
+Vertex Pharmaceuticals Inc,ROA,4,0.154162929,15.40%,17.79323,?,
+Vertex Pharmaceuticals Inc,Operating cash flow margin,5,0.30258388674560255,30.30%,34.728402558281815,?,
+AGCO Corp,Revenue growth,1,-0.135475351,-13.50%,-13.5475351,,?
+AGCO Corp,Operating margin,2,0.059085499,5.90%,6.9555491,?,
+AGCO Corp,Net margin,3,0.072059115,7.20%,10.848542600000002,?,
+AGCO Corp,ROA,4,0.060908131,6.10%,9.886856199999999,?,
+AGCO Corp,Operating cash flow margin,5,0.098006348,9.80%,3.884789177760109,?,
+"Gilead Sciences, Inc.",Revenue growth,1,0.023961884,2.40%,2.3961883999999998,?,
+"Gilead Sciences, Inc.",Operating margin,2,0.34038651,34.00%,28.258585599999996,?,
+"Gilead Sciences, Inc.",Net margin,3,0.289033047,28.90%,27.233971699999998,?,
+"Gilead Sciences, Inc.",ROA,4,0.144181082,14.40%,13.6044799,?,
+"Gilead Sciences, Inc.",Operating cash flow margin,5,0.3402846177359644,34.00%,-3.628907636,,?
+"D.R. Horton, Inc.",Revenue growth,1,-0.069318015,-6.90%,-6.9318015,,?
+"D.R. Horton, Inc.",Operating margin,2,,–,,,
+"D.R. Horton, Inc.",Net margin,3,0.10467615,10.50%,-2.4568933,,?
+"D.R. Horton, Inc.",ROA,4,0.101073547,10.10%,-3.0666994,,?
+"D.R. Horton, Inc.",Operating cash flow margin,5,0.099879125,10.00%,4.037595442425079,?,
+Roper Technologies Inc,Revenue growth,1,0.122641777,12.30%,12.2641777,?,
+Roper Technologies Inc,Operating margin,2,0.282872509,28.30%,-0.079609,,?
+Roper Technologies Inc,Net margin,3,0.194406833,19.40%,-2.5689201,,?
+Roper Technologies Inc,ROA,4,0.044431269,4.40%,-0.5012319,,?
+Roper Technologies Inc,Operating cash flow margin,5,0.32145523568490986,32.10%,-1.852658043,,?
+Royal Caribbean Cruises Ltd,Revenue growth,1,0.088024751,8.80%,8.8024751,?,
+Royal Caribbean Cruises Ltd,Operating margin,2,0.273766379,27.40%,2.467635200000001,?,
+Royal Caribbean Cruises Ltd,Net margin,3,0.237970449,23.80%,6.3437569,?,
+Royal Caribbean Cruises Ltd,ROA,4,0.102549316,10.30%,2.4939389000000007,?,
+Royal Caribbean Cruises Ltd,Operating cash flow margin,5,0.36046835795929744,36.00%,4.106772704447092,?,
+Kohl's Corp,Revenue growth,1,-0.042784045,-4.30%,-4.2784045,,?
+Kohl's Corp,Operating margin,2,0.04018806,4.00%,1.3494267999999996,?,
+Kohl's Corp,Net margin,3,0.017517872,1.80%,1.0798188,?,
+Kohl's Corp,ROA,4,0.020356234,2.00%,1.2317293,?,
+Kohl's Corp,Operating cash flow margin,5,0.088877439,8.90%,4.892922402279168,?,
+Boston Scientific Corp,Revenue growth,1,0.198662447,19.90%,19.8662447,?,
+Boston Scientific Corp,Operating margin,2,0.179984059,18.00%,2.4553236000000007,?,
+Boston Scientific Corp,Net margin,3,0.144066952,14.40%,3.3838253999999997,?,
+Boston Scientific Corp,ROA,4,0.066219403,6.60%,1.9360665,?,
+Boston Scientific Corp,Operating cash flow margin,5,0.2258643020822955,22.60%,2.075293885,?,
+Expand Energy Corp,Revenue growth,1,1.862809917,186.30%,186.28099170000002,?,
+Expand Energy Corp,Operating margin,2,0.203810624,20.40%,39.3421014,?,
+Expand Energy Corp,Net margin,3,0.150032992,15.00%,31.862803299999996,?,
+Expand Energy Corp,ROA,4,0.064305158,6.40%,8.9902061,?,
+Expand Energy Corp,Operating cash flow margin,5,0.3773507093368525,37.70%,0.7811157979119299,?,
+Intuit Inc.,Revenue growth,1,0.15634019,15.60%,15.634018999999999,?,
+Intuit Inc.,Operating margin,2,0.26143062,26.10%,3.8526107000000005,?,
+Intuit Inc.,Net margin,3,0.205459083,20.50%,2.351250599999999,?,
+Intuit Inc.,ROA,4,0.104686401,10.50%,1.2473030999999994,?,
+Intuit Inc.,Operating cash flow margin,5,0.3296160586267325,33.00%,2.9708167929772102,?,
+Sanmina Corp,Revenue growth,1,0.0739997,7.40%,7.39997,?,
+Sanmina Corp,Operating margin,2,0.043620981,4.40%,-0.07077,,?
+Sanmina Corp,Net margin,3,0.030251162,3.00%,0.0847574,?,
+Sanmina Corp,ROA,4,0.041974349,4.20%,-0.416771,,?
+Sanmina Corp,Operating cash flow margin,5,0.076356771,7.60%,3.140417344218085,?,
+O'Reilly Automotive Inc,Revenue growth,1,0.064249594,6.40%,6.4249594,?,
+O'Reilly Automotive Inc,Operating margin,2,0.194613292,19.50%,0.0032026,?,
+O'Reilly Automotive Inc,Net margin,3,0.14274042,14.30%,-0.0102025,,?
+O'Reilly Automotive Inc,ROA,4,0.153475038,15.30%,-0.6772142,,?
+O'Reilly Automotive Inc,Operating cash flow margin,5,0.15532528639086104,15.50%,-2.719138673,,?
+Reinsurance Group of America Inc,Revenue growth,1,0.071968155,7.20%,7.1968155000000005,?,
+Reinsurance Group of America Inc,Operating margin,2,,–,,,
+Reinsurance Group of America Inc,Net margin,3,0.049877627,5.00%,1.7444461000000002,?,
+Reinsurance Group of America Inc,ROA,4,0.007548375,0.80%,0.15066640000000003,?,
+Reinsurance Group of America Inc,Operating cash flow margin,5,0.17263060173854333,17.30%,-25.12170483,,?
+Jabil Inc,Revenue growth,1,0.031818024,3.20%,3.1818024,?,
+Jabil Inc,Operating margin,2,0.039661768,4.00%,-3.0033208,,?
+Jabil Inc,Net margin,3,0.0220455,2.20%,-2.601045,,?
+Jabil Inc,ROA,4,0.03543116,3.50%,-4.4564229,,?
+Jabil Inc,Operating cash flow margin,5,0.055029864,5.50%,-0.438224716,,?
+Allstate Corp,Revenue growth,1,0.055829408,5.60%,5.582940799999999,?,
+Allstate Corp,Operating margin,2,,–,,,
+Allstate Corp,Net margin,3,0.151909581,15.20%,7.910828299999999,?,
+Allstate Corp,ROA,4,0.085856477,8.60%,4.404385,?,
+Allstate Corp,Operating cash flow margin,5,0.14936839772475438,14.90%,1.0052265069464716,?,
+NVR Inc,Revenue growth,1,-0.019052725,-1.90%,-1.9052725,,?
+NVR Inc,Operating margin,2,,–,,,
+NVR Inc,Net margin,3,0.129777346,13.00%,-3.00337,,?
+NVR Inc,ROA,4,0.228757387,22.90%,-3.4826873,,?
+NVR Inc,Operating cash flow margin,5,0.10861337206007889,10.90%,-2.198330641,,?
+BorgWarner Inc,Revenue growth,1,0.016328269,1.60%,1.6328269,?,
+BorgWarner Inc,Operating margin,2,0.037440626,3.70%,-0.1321265,,?
+BorgWarner Inc,Net margin,3,0.01934898,1.90%,-0.4646476,,?
+BorgWarner Inc,ROA,4,0.020117656,2.00%,-0.4037279,,?
+BorgWarner Inc,Operating cash flow margin,5,,–,,,
+Sirius XM Holdings Inc.,Revenue growth,1,-0.01620876,-1.60%,-1.620876,,?
+Sirius XM Holdings Inc.,Operating margin,2,0.171885955,17.20%,34.6273816,?,
+Sirius XM Holdings Inc.,Net margin,3,0.094064034,9.40%,28.546534400000002,?,
+Sirius XM Holdings Inc.,ROA,4,0.029555384,3.00%,9.0054639,?,
+Sirius XM Holdings Inc.,Operating cash flow margin,5,0.22178078990418323,22.20%,2.1642843013736064,?,
+Costco Wholesale Corp,Revenue growth,1,0.081673236,8.20%,8.1673236,?,
+Costco Wholesale Corp,Operating margin,2,0.037724127,3.80%,0.12340880000000012,?,
+Costco Wholesale Corp,Net margin,3,0.029425763,2.90%,0.0473461,?,
+Costco Wholesale Corp,ROA,4,0.105046758,10.50%,-0.04508,,?
+Costco Wholesale Corp,Operating cash flow margin,5,0.048449507,4.80%,0.3887249708165452,?,
+StoneX Group Inc.,Revenue growth,1,0.325268952,32.50%,32.5268952,?,
+StoneX Group Inc.,Operating margin,2,,–,,,
+StoneX Group Inc.,Net margin,3,0.002310803,0.20%,-0.0300126,,?
+StoneX Group Inc.,ROA,4,0.006757533,0.70%,-0.2737739,,?
+StoneX Group Inc.,Operating cash flow margin,5,0.033149768,3.30%,2.8075074281902213,?,
+Everest Reinsurance Holdings Inc,Revenue growth,1,-0.006297109,-0.60%,-0.6297109,,?
+Everest Reinsurance Holdings Inc,Operating margin,2,,–,,,
+Everest Reinsurance Holdings Inc,Net margin,3,0.074411906,7.40%,5.3326132,?,
+Everest Reinsurance Holdings Inc,ROA,4,0.019595449,2.00%,1.3491994,?,
+Everest Reinsurance Holdings Inc,Operating cash flow margin,5,0.14536725876140183,14.50%,-8.982022335,,?
+Eastman Chemical Co,Revenue growth,1,-0.067149861,-6.70%,-6.7149861,,?
+Eastman Chemical Co,Operating margin,2,,–,,,
+Eastman Chemical Co,Net margin,3,0.054159049,5.40%,-4.230226,,?
+Eastman Chemical Co,ROA,4,0.031899859,3.20%,-2.7588736,,?
+Eastman Chemical Co,Operating cash flow margin,5,0.11083180987202924,11.10%,-2.634576421,,?
+Tractor Supply Co,Revenue growth,1,0.043056175,4.30%,4.3056175,?,
+Tractor Supply Co,Operating margin,2,0.094523618,9.50%,-0.4079434,,?
+Tractor Supply Co,Net margin,3,0.070605756,7.10%,-0.3386242,,?
+Tractor Supply Co,ROA,4,0.10024869,10.00%,-1.205988,,?
+Tractor Supply Co,Operating cash flow margin,5,0.10533716532403987,10.50%,0.9871671305973495,?,
+Labcorp Holdings Inc.,Revenue growth,1,0.07247346,7.20%,7.247346,?,
+Labcorp Holdings Inc.,Operating margin,2,0.099249554,9.90%,1.5714435999999998,?,
+Labcorp Holdings Inc.,Net margin,3,0.062823885,6.30%,0.5478528999999996,?,
+Labcorp Holdings Inc.,ROA,4,0.047654776,4.80%,0.7064972000000003,?,
+Labcorp Holdings Inc.,Operating cash flow margin,5,0.11758423704638145,11.80%,-0.431692293,,?
+Lennar Corp,Revenue growth,1,-0.035396913,-3.50%,-3.5396913,,?
+Lennar Corp,Operating margin,2,,–,,,
+Lennar Corp,Net margin,3,0.060788692,6.10%,-5.0169883,,?
+Lennar Corp,ROA,4,0.060358775,6.00%,-3.4830484,,?
+Lennar Corp,Operating cash flow margin,5,0.006341955,0.60%,-6.147070112,,?
+PPL Corp,Revenue growth,1,0.083668164,8.40%,8.366816400000001,?,
+PPL Corp,Operating margin,2,0.23217012,23.20%,2.6544972,?,
+PPL Corp,Net margin,3,0.128789531,12.90%,2.384980000000002,?,
+PPL Corp,ROA,4,0.026102909,2.60%,0.4480761,?,
+PPL Corp,Operating cash flow margin,5,0.2866957470010905,28.70%,1.016537593042166,?,
+DaVita Inc.,Revenue growth,1,0.064571478,6.50%,6.4571478,?,
+DaVita Inc.,Operating margin,2,0.149791444,15.00%,-1.3329374,,?
+DaVita Inc.,Net margin,3,0.054738637,5.50%,-1.8324322,,?
+DaVita Inc.,ROA,4,0.042723032,4.30%,-1.1446912,,?
+DaVita Inc.,Operating cash flow margin,5,0.1382753396614794,13.80%,-1.950470099,,?
+Capital One Financial Corp,Revenue growth,1,0.366179178,36.60%,36.6179178,?,
+Capital One Financial Corp,Operating margin,2,,–,,,
+Capital One Financial Corp,Net margin,3,0.0459071,4.60%,-7.5539003,,?
+Capital One Financial Corp,ROA,4,0.003666617,0.40%,-0.6024413,,?
+Capital One Financial Corp,Operating cash flow margin,5,0.5187333907250066,51.90%,5.445132895368321,?,
+McKesson Corp,Revenue growth,1,0.123600826,12.40%,12.3600826,?,
+McKesson Corp,Operating margin,2,0.015397962,1.50%,0.3082162999999999,?,
+McKesson Corp,Net margin,3,0.011803783,1.20%,0.2626814,?,
+McKesson Corp,ROA,4,0.057845317,5.80%,1.399384,?,
+McKesson Corp,Operating cash flow margin,5,0.015256674020276133,1.50%,-0.169077913,,?
+Wesco International Inc,Revenue growth,1,0.077552386,7.80%,7.7552386,?,
+Wesco International Inc,Operating margin,2,0.05244376,5.20%,-0.3617985,,?
+Wesco International Inc,Net margin,3,0.027229923,2.70%,-0.5659145,,?
+Wesco International Inc,ROA,4,0.038811996,3.90%,-0.8832977,,?
+Wesco International Inc,Operating cash flow margin,5,0.005316683,0.50%,-4.515355378,,?
+Insight Enterprises Inc,Revenue growth,1,-0.052233254,-5.20%,-5.2233254,,?
+Insight Enterprises Inc,Operating margin,2,0.040610609,4.10%,-0.4045503,,?
+Insight Enterprises Inc,Net margin,3,0.019078885,1.90%,-0.961563,,?
+Insight Enterprises Inc,ROA,4,0.017314907,1.70%,-1.6207062,,?
+Insight Enterprises Inc,Operating cash flow margin,5,0.036840108,3.70%,-3.58865026,,?
+"Burlington Northern Santa Fe, LLC",Revenue growth,1,-0.000682681,-0.10%,-0.0682681,,?
+"Burlington Northern Santa Fe, LLC",Operating margin,2,0.343922121,34.40%,2.510998600000003,?,
+"Burlington Northern Santa Fe, LLC",Net margin,3,0.233807267,23.40%,1.9146688000000023,?,
+"Burlington Northern Santa Fe, LLC",ROA,4,0.055940913,5.60%,0.3627301999999999,?,
+"Burlington Northern Santa Fe, LLC",Operating cash flow margin,5,0.3469535886597498,34.70%,2.161331473390604,?,
+"Dollar Tree, Inc.",Revenue growth,1,0.104292175,10.40%,10.4292175,?,
+"Dollar Tree, Inc.",Operating margin,2,0.085159542,8.50%,0.19897610000000066,?,
+"Dollar Tree, Inc.",Net margin,3,0.066068062,6.60%,23.8443407,?,
+"Dollar Tree, Inc.",ROA,4,0.095238449,9.50%,25.776258500000004,?,
+"Dollar Tree, Inc.",Operating cash flow margin,5,,–,,,
+Lockheed Martin Corp,Revenue growth,1,0.056374309,5.60%,5.6374309,?,
+Lockheed Martin Corp,Operating margin,2,0.103014071,10.30%,0.4299207999999999,?,
+Lockheed Martin Corp,Net margin,3,0.066850549,6.70%,-0.8258892,,?
+Lockheed Martin Corp,ROA,4,0.083840241,8.40%,-1.2101647,,?
+Lockheed Martin Corp,Operating cash flow margin,5,0.11402036030273958,11.40%,1.588261274,?,
+Metropolitan Life Insurance Co,Revenue growth,1,0.033281641,3.30%,3.3281641,?,
+Metropolitan Life Insurance Co,Operating margin,2,,–,,,
+Metropolitan Life Insurance Co,Net margin,3,0.036134842,3.60%,-4.7224337,,?
+Metropolitan Life Insurance Co,ROA,4,0.004080664,0.40%,-0.5367789,,?
+Metropolitan Life Insurance Co,Operating cash flow margin,5,0.20713461094435465,20.70%,5.134312818162054,?,
+Darden Restaurants Inc,Revenue growth,1,0.093916384,9.40%,9.3916384,?,
+Darden Restaurants Inc,Operating margin,2,0.119810157,12.00%,0.7006162999999996,?,
+Darden Restaurants Inc,Net margin,3,0.091341241,9.10%,0.44300810000000024,?,
+Darden Restaurants Inc,ROA,4,0.093816084,9.40%,1.0428462,?,
+Darden Restaurants Inc,Operating cash flow margin,5,,–,,,
+Westinghouse Air Brake Technologies Corp,Revenue growth,1,0.075093867,7.50%,7.509386699999999,?,
+Westinghouse Air Brake Technologies Corp,Operating margin,2,0.160562371,16.10%,0.5657201000000001,?,
+Westinghouse Air Brake Technologies Corp,Net margin,3,0.104772992,10.50%,0.3107448999999998,?,
+Westinghouse Air Brake Technologies Corp,ROA,4,0.053015542,5.30%,-0.3449007,,?
+Westinghouse Air Brake Technologies Corp,Operating cash flow margin,5,0.1575176860392227,15.80%,-1.904917638,,?
+Henry Schein Inc,Revenue growth,1,0.040321944,4.00%,4.0321944,?,
+Henry Schein Inc,Operating margin,2,0.049529733,5.00%,0.0527918,?,
+Henry Schein Inc,Net margin,3,0.030188107,3.00%,-0.058598,,?
+Henry Schein Inc,ROA,4,0.035488185,3.50%,-0.2679754,,?
+Henry Schein Inc,Operating cash flow margin,5,0.054004854368932036,5.40%,-1.29090571,,?
+Estee Lauder Companies Inc,Revenue growth,1,0.050467681,5.00%,5.0467681,?,
+Estee Lauder Companies Inc,Operating margin,2,0.051830686,5.20%,10.6626163,?,
+Estee Lauder Companies Inc,Net margin,3,0.012093827,1.20%,9.118080200000001,?,
+Estee Lauder Companies Inc,ROA,4,0.009209594,0.90%,6.6167165,?,
+Estee Lauder Companies Inc,Operating cash flow margin,5,0.11781513721841982,11.80%,2.902552392789909,?,
+Southern Copper Corp,Revenue growth,1,0.173754089,17.40%,17.3754089,?,
+Southern Copper Corp,Operating margin,2,0.521736215,52.20%,3.590522899999998,?,
+Southern Copper Corp,Net margin,3,0.324008942,32.40%,2.763166100000003,?,
+Southern Copper Corp,ROA,4,0.203363671,20.30%,2.2285839000000003,?,
+Southern Copper Corp,Operating cash flow margin,5,0.3541058122205663,35.40%,-3.262954209,,?
+Ameren Corp,Revenue growth,1,0.154269972,15.40%,15.4269972,?,
+Ameren Corp,Operating margin,2,0.230253438,23.00%,3.138160300000001,?,
+Ameren Corp,Net margin,3,0.166041596,16.60%,1.032862200000001,?,
+Ameren Corp,ROA,4,0.030138625,3.00%,0.3523082,?,
+Ameren Corp,Operating cash flow margin,5,0.38106603,38.10%,1.8610304138618305,?,
+PG&E Corp,Revenue growth,1,0.021131086,2.10%,2.1131086,?,
+PG&E Corp,Operating margin,2,0.190455183,19.00%,0.7851472999999998,?,
+PG&E Corp,Net margin,3,0.108401845,10.80%,0.5531129999999995,?,
+PG&E Corp,ROA,4,0.0190875,1.90%,0.029354499999999922,?,
+PG&E Corp,Operating cash flow margin,5,0.34954882695007017,35.00%,2.0501773426174816,?,
+Rush Enterprises Inc,Revenue growth,1,-0.04747765,-4.70%,-4.747765,,?
+Rush Enterprises Inc,Operating margin,2,0.052965519,5.30%,-0.7009527,,?
+Rush Enterprises Inc,Net margin,3,0.035481717,3.50%,-0.3488545,,?
+Rush Enterprises Inc,ROA,4,0.059536363,6.00%,-0.6332593,,?
+Rush Enterprises Inc,Operating cash flow margin,5,0.11592902795796989,11.60%,3.6547841177516043,?,
+"NRG Energy, Inc.",Revenue growth,1,0.091823676,9.20%,9.182367600000001,?,
+"NRG Energy, Inc.",Operating margin,2,0.060072282,6.00%,-2.6099065,,?
+"NRG Energy, Inc.",Net margin,3,0.02813141,2.80%,-1.186148,,?
+"NRG Energy, Inc.",ROA,4,0.029649966,3.00%,-1.7182105,,?
+"NRG Energy, Inc.",Operating cash flow margin,5,0.062286328264904114,6.20%,-1.969020924,,?
+"Amazon.com, Inc.",Revenue growth,1,0.123777547,12.40%,12.3777547,?,
+"Amazon.com, Inc.",Operating margin,2,0.111552968,11.20%,0.40335189999999993,?,
+"Amazon.com, Inc.",Net margin,3,0.108337843,10.80%,1.5466671,?,
+"Amazon.com, Inc.",ROA,4,0.094946225,9.50%,0.013334499999999305,?,
+"Amazon.com, Inc.",Operating cash flow margin,5,0.19460082240237458,19.50%,1.2963757951524295,?,
+"Penske Automotive Group, Inc.",Revenue growth,1,-0.00176684,-0.20%,-0.176684,,?
+"Penske Automotive Group, Inc.",Operating margin,2,0.040262823,4.00%,-0.2734466,,?
+"Penske Automotive Group, Inc.",Net margin,3,0.029407234,2.90%,-0.0999359,,?
+"Penske Automotive Group, Inc.",ROA,4,0.053154674,5.30%,-0.3436977,,?
+"Penske Automotive Group, Inc.",Operating cash flow margin,5,0.030655328,3.10%,-0.796408906,,?
+United Natural Foods Inc,Revenue growth,1,0.025952227,2.60%,2.5952227000000003,?,
+United Natural Foods Inc,Operating margin,2,-0.000975334,-0.10%,-0.1233565,,?
+United Natural Foods Inc,Net margin,3,-0.00371256,-0.40%,-0.0097324,,?
+United Natural Foods Inc,ROA,4,-0.015536537,-1.60%,-0.0658747,,?
+United Natural Foods Inc,Operating cash flow margin,5,0.014787314372011074,1.50%,0.6620755301643095,?,
+NOV Inc.,Revenue growth,1,-0.014205186,-1.40%,-1.4205186,,?
+NOV Inc.,Operating margin,2,0.056495883,5.60%,-4.2263982,,?
+NOV Inc.,Net margin,3,0.0165828,1.70%,-5.5006828,,?
+NOV Inc.,ROA,4,0.012842087,1.30%,-4.305088,,?
+NOV Inc.,Operating cash flow margin,5,0.14306953339432754,14.30%,-0.394286796,,?
+Quest Diagnostics Inc,Revenue growth,1,0.117807942,11.80%,11.780794199999999,?,
+Quest Diagnostics Inc,Operating margin,2,0.14100589,14.10%,0.4660671000000005,?,
+Quest Diagnostics Inc,Net margin,3,0.089895786,9.00%,0.16664509999999993,?,
+Quest Diagnostics Inc,ROA,4,0.061140216,6.10%,0.7218343999999994,?,
+Quest Diagnostics Inc,Operating cash flow margin,5,0.17091073855913005,17.10%,3.578107891569407,?,
+Steel Dynamics Inc,Revenue growth,1,0.03627006,3.60%,3.627006,?,
+Steel Dynamics Inc,Operating margin,2,0.08120262,8.10%,-2.9572397,,?
+Steel Dynamics Inc,Net margin,3,0.065226513,6.50%,-2.2407456,,?
+Steel Dynamics Inc,ROA,4,0.072205291,7.20%,-3.0714697,,?
+Steel Dynamics Inc,Operating cash flow margin,5,0.079747341,8.00%,-2.541012717,,?
+Lithia Motors Inc,Revenue growth,1,0.03997712,4.00%,3.997712,?,
+Lithia Motors Inc,Operating margin,2,0.042372904,4.20%,-0.0972717,,?
+Lithia Motors Inc,Net margin,3,0.021777659,2.20%,-0.0237805,,?
+Lithia Motors Inc,ROA,4,0.032644022,3.30%,-0.1811446,,?
+Lithia Motors Inc,Operating cash flow margin,5,0.009477905,0.90%,-0.226901821,,?
+"Rockwell Automation, Inc",Revenue growth,1,0.009414099,0.90%,0.9414099,?,
+"Rockwell Automation, Inc",Operating margin,2,0.204147686,20.40%,1.1146549000000006,?,
+"Rockwell Automation, Inc",Net margin,3,0.104171661,10.40%,-1.1145006,,?
+"Rockwell Automation, Inc",ROA,4,0.077457884,7.70%,-0.7388982,,?
+"Rockwell Automation, Inc",Operating cash flow margin,5,0.1850875089906497,18.50%,8.054018438572728,?,
+Group 1 Automotive Inc,Revenue growth,1,0.132289571,13.20%,13.228957099999999,?,
+Group 1 Automotive Inc,Operating margin,2,0.032519029,3.30%,-1.3085783,,?
+Group 1 Automotive Inc,Net margin,3,0.014407613,1.40%,-1.057947,,?
+Group 1 Automotive Inc,ROA,4,0.031421504,3.10%,-1.9279825,,?
+Group 1 Automotive Inc,Operating cash flow margin,5,0.030769026289906697,3.10%,0.13574091275282835,?,
+FirstEnergy Corp,Revenue growth,1,0.12010095,12.00%,12.010095,?,
+FirstEnergy Corp,Operating margin,2,0.146189529,14.60%,-3.0102039,,?
+FirstEnergy Corp,Net margin,3,0.067594433,6.80%,-0.5000579,,?
+FirstEnergy Corp,ROA,4,0.018245564,1.80%,-0.0546228,,?
+FirstEnergy Corp,Operating cash flow margin,5,0.24519549370444002,24.50%,3.060226330063956,?,
+Sempra,Revenue growth,1,0.039211225,3.90%,3.9211225,?,
+Sempra,Operating margin,2,,–,,,
+Sempra,Net margin,3,0.134068019,13.40%,-8.2996827,,?
+Sempra,ROA,4,0.016567759,1.70%,-1.3196684,,?
+Sempra,Operating cash flow margin,5,0.33316304189169466,33.30%,-3.900229751,,?
+Valero Energy Corp,Revenue growth,1,-0.055389164,-5.50%,-5.5389164,,?
+Valero Energy Corp,Operating margin,2,0.025927767,2.60%,-0.2983313,,?
+Valero Energy Corp,Net margin,3,0.019138132,1.90%,-0.2189083,,?
+Valero Energy Corp,ROA,4,0.040491136,4.00%,-0.5565762,,?
+Valero Energy Corp,Operating cash flow margin,5,0.047486694,4.70%,-0.396809945,,?
+Intuitive Surgical Inc,Revenue growth,1,0.205050227,20.50%,20.5050227,?,
+Intuitive Surgical Inc,Operating margin,2,0.292656512,29.30%,1.1421851999999955,?,
+Intuitive Surgical Inc,Net margin,3,0.283764047,28.40%,0.5678296000000027,?,
+Intuitive Surgical Inc,ROA,4,0.139598313,14.00%,1.5681371999999998,?,
+Intuitive Surgical Inc,Operating cash flow margin,5,0.3011018708953074,30.10%,1.1953034075824875,?,
+Ralph Lauren Corp,Revenue growth,1,0.146277723,14.60%,14.6277723,?,
+Ralph Lauren Corp,Operating margin,2,0.145320106,14.50%,1.3648966000000011,?,
+Ralph Lauren Corp,Net margin,3,0.115977571,11.60%,1.103337,?,
+Ralph Lauren Corp,ROA,4,0.121597002,12.20%,1.6180742999999997,?,
+Ralph Lauren Corp,Operating cash flow margin,5,0.14223920142953972,14.20%,-3.22345943,,?
+Ametek Inc,Revenue growth,1,0.066261932,6.60%,6.6261931999999995,?,
+Ametek Inc,Operating margin,2,0.25811202,25.80%,0.17345739999999887,?,
+Ametek Inc,Net margin,3,0.199989029,20.00%,0.17339770000000254,?,
+Ametek Inc,ROA,4,0.092119996,9.20%,-0.1934279,,?
+Ametek Inc,Operating cash flow margin,5,0.24344477238297577,24.30%,-2.003319534,,?
+Jones Lang LaSalle Inc,Revenue growth,1,0.114484336,11.40%,11.448433600000001,?,
+Jones Lang LaSalle Inc,Operating margin,2,0.042043836,4.20%,0.4997632000000002,?,
+Jones Lang LaSalle Inc,Net margin,3,0.03033053,3.00%,0.6995817000000002,?,
+Jones Lang LaSalle Inc,ROA,4,0.04449725,4.40%,1.1879347000000005,?,
+Jones Lang LaSalle Inc,Operating cash flow margin,5,0.045723628788923096,4.60%,1.2210918027557667,?,
+Oneok Inc,Revenue growth,1,0.549866347,55.00%,54.9866347,?,
+Oneok Inc,Operating margin,2,0.170715751,17.10%,-5.9213275,,?
+Oneok Inc,Net margin,3,0.100895061,10.10%,-3.8979582,,?
+Oneok Inc,ROA,4,0.050914602,5.10%,0.3543799,?,
+Oneok Inc,Operating cash flow margin,5,0.16649320526926165,16.60%,-5.878101355,,?
+American National Group Inc.,Revenue growth,1,-0.212143534,-21.20%,-21.2143534,,?
+American National Group Inc.,Operating margin,2,,–,,,
+American National Group Inc.,Net margin,3,0.071190063,7.10%,-0.5522554,,?
+American National Group Inc.,ROA,4,0.004091911,0.40%,-0.1921898,,?
+American National Group Inc.,Operating cash flow margin,5,,–,,,
+Yum Brands Inc,Revenue growth,1,0.088091138,8.80%,8.8091138,?,
+Yum Brands Inc,Operating margin,2,0.313367421,31.30%,-0.4952886,,?
+Yum Brands Inc,Net margin,3,0.189797906,19.00%,-0.7049359,,?
+Yum Brands Inc,ROA,4,0.190191533,19.00%,-3.0709314,,?
+Yum Brands Inc,Operating cash flow margin,5,0.24470416362308253,24.50%,2.096592014712545,?,
+American Financial Group Inc,Revenue growth,1,-0.018020183,-1.80%,-1.8020183,,?
+American Financial Group Inc,Operating margin,2,0.13126988,13.10%,-0.3761355,,?
+American Financial Group Inc,Net margin,3,0.103009542,10.30%,-0.3549804,,?
+American Financial Group Inc,ROA,4,0.025794988,2.60%,-0.2970092,,?
+American Financial Group Inc,Operating cash flow margin,5,0.18754587717151947,18.80%,4.915087476882846,?,
+"C. H. Robinson Worldwide, Inc.",Revenue growth,1,-0.084185992,-8.40%,-8.4185992,,?
+"C. H. Robinson Worldwide, Inc.",Operating margin,2,0.048972624,4.90%,1.1221275000000004,?,
+"C. H. Robinson Worldwide, Inc.",Net margin,3,0.036166425,3.60%,0.9893299000000001,?,
+"C. H. Robinson Worldwide, Inc.",ROA,4,0.116061048,11.60%,2.8160613000000003,?,
+"C. H. Robinson Worldwide, Inc.",Operating cash flow margin,5,0.056337852,5.60%,2.761653955250706,?,
+Sonic Automotive Inc,Revenue growth,1,0.065331862,6.50%,6.5331862,?,
+Sonic Automotive Inc,Operating margin,2,0.024251663,2.40%,-0.8192816,,?
+Sonic Automotive Inc,Net margin,3,0.007833122,0.80%,-0.735216,,?
+Sonic Automotive Inc,ROA,4,0.019880416,2.00%,-1.6756455,,?
+Sonic Automotive Inc,Operating cash flow margin,5,0.037443247809101465,3.70%,2.9766244371322452,?,
+"Prologis, Inc.",Revenue growth,1,0.071756277,7.20%,7.1756277,?,
+"Prologis, Inc.",Operating margin,2,0.495768036,49.60%,-4.2653079,,?
+"Prologis, Inc.",Net margin,3,0.378632868,37.90%,-7.6355238,,?
+"Prologis, Inc.",ROA,4,0.033712394,3.40%,-0.5432447,,?
+"Prologis, Inc.",Operating cash flow margin,5,0.5697794810018103,57.00%,-2.915280181,,?
+NVIDIA Corp,Revenue growth,1,0.654735358,65.50%,65.47353580000001,?,
+NVIDIA Corp,Operating margin,2,0.603816836,60.40%,-2.0358432,,?
+NVIDIA Corp,Net margin,3,0.556025341,55.60%,-0.2454931,,?
+NVIDIA Corp,ROA,4,0.580586355,58.10%,-7.2454388,,?
+NVIDIA Corp,Operating cash flow margin,5,0.47568283488779184,47.60%,-1.543190338,,?
+Consolidated Edison Inc,Revenue growth,1,0.102139763,10.20%,10.213976299999999,?,
+Consolidated Edison Inc,Operating margin,2,0.172150859,17.20%,-0.0452412,,?
+Consolidated Edison Inc,Net margin,3,0.118657986,11.90%,0.1003321999999987,?,
+Consolidated Edison Inc,ROA,4,0.027116872,2.70%,0.1323952,?,
+Consolidated Edison Inc,Operating cash flow margin,5,0.2815414393806088,28.20%,4.791289196319334,?,
+Marriott International Inc,Revenue growth,1,0.043266932,4.30%,4.3266932,?,
+Marriott International Inc,Operating margin,2,0.158137936,15.80%,0.8058255000000014,?,
+Marriott International Inc,Net margin,3,0.099327885,9.90%,0.4706371000000001,?,
+Marriott International Inc,ROA,4,0.094444444,9.40%,0.3733267999999998,?,
+Marriott International Inc,Operating cash flow margin,5,0.1226609638738257,12.30%,1.3139051523228098,?,
+FedEx Corp,Revenue growth,1,0.077269522,7.70%,7.7269521999999995,?,
+FedEx Corp,Operating margin,2,0.057675253,5.80%,-0.1658732,,?
+FedEx Corp,Net margin,3,0.046801098,4.70%,0.0261963,?,
+FedEx Corp,ROA,4,0.044806291,4.50%,-0.1891645,,?
+FedEx Corp,Operating cash flow margin,5,0.094225084,9.40%,1.420324792,?,
+"Quanta Services, Inc.",Revenue growth,1,0.203055955,20.30%,20.305595500000003,?,
+"Quanta Services, Inc.",Operating margin,2,0.056584485,5.70%,-0.0293801,,?
+"Quanta Services, Inc.",Net margin,3,0.036109162,3.60%,-0.2112941,,?
+"Quanta Services, Inc.",ROA,4,0.04125575,4.10%,-0.717227,,?
+"Quanta Services, Inc.",Operating cash flow margin,5,0.078300341,7.80%,-0.961475263,,?
+American Tower Corp,Revenue growth,1,0.051090134,5.10%,5.1090134,?,
+American Tower Corp,Operating margin,2,0.455235518,45.50%,0.9258348000000027,?,
+American Tower Corp,Net margin,3,0.246932717,24.70%,2.177670200000001,?,
+American Tower Corp,ROA,4,0.041596508,4.20%,0.4263549999999998,?,
+American Tower Corp,Operating cash flow margin,5,0.5133119140221333,51.30%,-0.909309427,,?
+Chipotle Mexican Grill Inc,Revenue growth,1,0.054070704,5.40%,5.407070399999999,?,
+Chipotle Mexican Grill Inc,Operating margin,2,0.162322888,16.20%,-0.7056456,,?
+Chipotle Mexican Grill Inc,Net margin,3,0.128778499,12.90%,-0.6817217,,?
+Chipotle Mexican Grill Inc,ROA,4,0.170743866,17.10%,0.4072020999999981,?,
+Chipotle Mexican Grill Inc,Operating cash flow margin,5,0.1772594940917443,17.70%,-0.88023188,,?
+Cognizant Technology Solutions Corp,Revenue growth,1,0.069517633,7.00%,6.9517633,?,
+Cognizant Technology Solutions Corp,Operating margin,2,0.16055524,16.10%,1.4020987999999983,?,
+Cognizant Technology Solutions Corp,Net margin,3,0.105647148,10.60%,-0.7851028,,?
+Cognizant Technology Solutions Corp,ROA,4,0.107771119,10.80%,-0.4419605,,?
+Cognizant Technology Solutions Corp,Operating cash flow margin,5,0.13658328595793065,13.70%,2.896269414601334,?,
+Moody's Corp,Revenue growth,1,0.088882619,8.90%,8.8882619,?,
+Moody's Corp,Operating margin,2,0.434179839,43.40%,2.856471500000002,?,
+Moody's Corp,Net margin,3,0.318605856,31.90%,2.8255969000000047,?,
+Moody's Corp,ROA,4,0.155337966,15.50%,2.2606588999999984,?,
+Moody's Corp,Operating cash flow margin,5,0.37587457890645243,37.60%,-2.452045495,,?
+"Republic Services, Inc.",Revenue growth,1,0.033065479,3.30%,3.3065479,?,
+"Republic Services, Inc.",Operating margin,2,0.17354286,17.40%,0.0016961,?,
+"Republic Services, Inc.",Net margin,3,0.11243228,11.20%,0.14987909999999993,?,
+"Republic Services, Inc.",ROA,4,0.062248996,6.20%,-0.0808007,,?
+"Republic Services, Inc.",Operating cash flow margin,5,0.22578441162558469,22.60%,1.2080426393746264,?,
+Enterprise Products Partners L.P.,Revenue growth,1,-0.064444405,-6.40%,-6.4444405,,?
+Enterprise Products Partners L.P.,Operating margin,2,0.138147388,13.80%,0.7622121,?,
+Enterprise Products Partners L.P.,Net margin,3,0.110464674,11.00%,0.5571310999999995,?,
+Enterprise Products Partners L.P.,ROA,4,0.074580884,7.50%,-0.1836802,,?
+Enterprise Products Partners L.P.,Operating cash flow margin,5,0.1632253403300631,16.30%,1.8879122859101343,?,
+eBay Inc,Revenue growth,1,0.079451522,7.90%,7.9451522,?,
+eBay Inc,Operating margin,2,0.205135135,20.50%,-2.0285462,,?
+eBay Inc,Net margin,3,0.182972973,18.30%,-0.90916,,?
+eBay Inc,ROA,4,0.115332198,11.50%,1.3344074999999997,?,
+eBay Inc,Operating cash flow margin,5,0.1764864864864865,17.60%,-5.826990756,,?
+Netflix Inc,Revenue growth,1,0.158510689,15.90%,15.851068900000001,?,
+Netflix Inc,Operating margin,2,0.294947046,29.50%,2.783535399999998,?,
+Netflix Inc,Net margin,3,0.243038139,24.30%,1.9668517999999997,?,
+Netflix Inc,ROA,4,0.197514297,19.80%,3.507591800000001,?,
+Netflix Inc,Operating cash flow margin,5,0.2246257422807976,22.50%,3.587749435278473,?,
+LKQ Corp,Revenue growth,1,-0.049042146,-4.90%,-4.9042146,,?
+LKQ Corp,Operating margin,2,0.072741924,7.30%,-0.7021225,,?
+LKQ Corp,Net margin,3,0.044538862,4.50%,-0.3737,,?
+LKQ Corp,ROA,4,0.040166479,4.00%,-0.6172538,,?
+LKQ Corp,Operating cash flow margin,5,0.077869753,7.80%,-0.022150427,,?
+"United Rentals, Inc.",Revenue growth,1,0.049136527,4.90%,4.9136527,?,
+"United Rentals, Inc.",Operating margin,2,0.246785515,24.70%,-1.8121621,,?
+"United Rentals, Inc.",Net margin,3,0.154916454,15.50%,-1.2890649,,?
+"United Rentals, Inc.",ROA,4,0.083506328,8.40%,-0.7925693,,?
+"United Rentals, Inc.",Operating cash flow margin,5,0.322380272,32.20%,2.612742097502724,?,
+Berkshire Hathaway Inc,Revenue growth,1,2.96e-05,0.00%,0.00296,?,
+Berkshire Hathaway Inc,Operating margin,2,,–,,,
+Berkshire Hathaway Inc,Net margin,3,0.180290973,18.00%,-5.9308093,,?
+Berkshire Hathaway Inc,ROA,4,0.054794072,5.50%,-2.2332599,,?
+Berkshire Hathaway Inc,Operating cash flow margin,5,0.12375755160939468,12.40%,4.1395456695910955,?,
+Plains All American Pipeline LP,Revenue growth,1,-0.116050566,-11.60%,-11.6050566,,?
+Plains All American Pipeline LP,Operating margin,2,0.032397994,3.20%,1.5063303000000001,?,
+Plains All American Pipeline LP,Net margin,3,0.032420587,3.20%,1.7003097000000003,?,
+Plains All American Pipeline LP,ROA,4,0.047565382,4.80%,1.8501305000000003,?,
+Plains All American Pipeline LP,Operating cash flow margin,5,0.066332294,6.60%,1.660489606822406,?,
+Centene Corp,Revenue growth,1,0.194430647,19.40%,19.4430647,?,
+Centene Corp,Operating margin,2,-0.039137064,-3.90%,-5.8607111,,?
+Centene Corp,Net margin,3,-0.034264826,-3.40%,-5.4532072,,?
+Centene Corp,ROA,4,-0.086961054,-8.70%,-12.7048385,,?
+Centene Corp,Operating cash flow margin,5,0.026122180750293926,2.60%,2.5177806827278797,?,
+Booking Holdings Inc.,Revenue growth,1,0.13387253,13.40%,13.387253,?,
+Booking Holdings Inc.,Operating margin,2,0.327859717,32.80%,0.9607052999999977,?,
+Booking Holdings Inc.,Net margin,3,,–,,,
+Booking Holdings Inc.,ROA,4,,–,,,
+Booking Holdings Inc.,Operating cash flow margin,5,0.34955604264962664,35.00%,-0.104844785,,?
+Berkshire Hathaway Energy Co,Revenue growth,1,0.010725309,1.10%,1.0725309,?,
+Berkshire Hathaway Energy Co,Operating margin,2,0.184937782,18.50%,1.7268028999999991,?,
+Berkshire Hathaway Energy Co,Net margin,3,0.1553172,15.50%,-1.0577862,,?
+Berkshire Hathaway Energy Co,ROA,4,0.027432632,2.70%,-0.325097,,?
+Berkshire Hathaway Energy Co,Operating cash flow margin,5,0.31907015802733035,31.90%,-0.662428642,,?
+"Dick's Sporting Goods, Inc.",Revenue growth,1,0.280615441,28.10%,28.061544100000003,?,
+"Dick's Sporting Goods, Inc.",Operating margin,2,0.063659678,6.40%,-4.5984639,,?
+"Dick's Sporting Goods, Inc.",Net margin,3,0.049330995,4.90%,-3.7355094,,?
+"Dick's Sporting Goods, Inc.",ROA,4,0.048774606,4.90%,-6.2645424,,?
+"Dick's Sporting Goods, Inc.",Operating cash flow margin,5,0.089301904,8.90%,-0.828418024,,?
+Devon Energy Corp,Revenue growth,1,0.078293601,7.80%,7.829360100000001,?,
+Devon Energy Corp,Operating margin,2,,–,,,
+Devon Energy Corp,Net margin,3,0.153711892,15.40%,-2.7781207,,?
+Devon Energy Corp,ROA,4,0.083610241,8.40%,-1.1276439,,?
+Devon Energy Corp,Operating cash flow margin,5,0.3904468233651385,39.00%,-2.360587425,,?
+United Parcel Service Inc,Revenue growth,1,-0.025253414,-2.50%,-2.5253414,,?
+United Parcel Service Inc,Operating margin,2,0.088731235,8.90%,,,
+United Parcel Service Inc,Net margin,3,0.062846122,6.30%,,,
+United Parcel Service Inc,ROA,4,0.076234779,7.60%,,,
+United Parcel Service Inc,Operating cash flow margin,5,0.095306843,9.50%,,,
+"Charter Communications, Inc.",Revenue growth,1,-0.00564582,-0.60%,-0.564582,,?
+"Charter Communications, Inc.",Operating margin,2,0.235659254,23.60%,-0.2481801,,?
+"Charter Communications, Inc.",Net margin,3,0.091046847,9.10%,-0.1228727,,?
+"Charter Communications, Inc.",ROA,4,0.032338389,3.20%,-0.154376,,?
+"Charter Communications, Inc.",Operating cash flow margin,5,0.2935151714317012,29.40%,3.1556380472274825,?,
+Markel Group Inc.,Revenue growth,1,-0.066635328,-6.70%,-6.6635328,,?
+Markel Group Inc.,Operating margin,2,0.205943661,20.60%,-1.7425266,,?
+Markel Group Inc.,Net margin,3,0.135820174,13.60%,-2.9456354,,?
+Markel Group Inc.,ROA,4,0.030578455,3.10%,-1.3801376,,?
+Markel Group Inc.,Operating cash flow margin,5,0.1779935877969473,17.80%,2.192337609848316,?,
+MetLife Inc,Revenue growth,1,0.085904263,8.60%,8.590426299999999,?,
+MetLife Inc,Operating margin,2,0.079614447,8.00%,-0.4852913,,?
+MetLife Inc,Net margin,3,0.043835297,4.40%,-1.8515026,,?
+MetLife Inc,ROA,4,0.00453456,0.50%,-0.1998696,,?
+MetLife Inc,Operating cash flow margin,5,0.22173213637071246,22.20%,1.6085952616169297,?,
+Equinix Inc,Revenue growth,1,0.053612254,5.40%,5.3612253999999995,?,
+Equinix Inc,Operating margin,2,0.200499078,20.00%,4.869295099999999,?,
+Equinix Inc,Net margin,3,0.146468482,14.60%,5.330433000000001,?,
+Equinix Inc,ROA,4,0.033631449,3.40%,1.0402149,?,
+Equinix Inc,Operating cash flow margin,5,0.42432461755451883,42.40%,5.292544059978632,?,
+"Mondelez International, Inc.",Revenue growth,1,0.057517631,5.80%,5.7517631,?,
+"Mondelez International, Inc.",Operating margin,2,0.092067364,9.20%,-8.2049702,,?
+"Mondelez International, Inc.",Net margin,3,0.063601214,6.40%,-6.2932086,,?
+"Mondelez International, Inc.",ROA,4,0.034285954,3.40%,-3.3030863,,?
+"Mondelez International, Inc.",Operating cash flow margin,5,0.11713418273347692,11.70%,-1.760416144,,?
+Community Health Systems Inc,Revenue growth,1,-0.011793573,-1.20%,-1.1793573,,?
+Community Health Systems Inc,Operating margin,2,0.11918302,11.90%,7.628290900000001,?,
+Community Health Systems Inc,Net margin,3,0.040768923,4.10%,8.1611095,?,
+Community Health Systems Inc,ROA,4,0.038548925,3.90%,7.526445099999999,?,
+Community Health Systems Inc,Operating cash flow margin,5,0.043492191,4.30%,0.5499472566383126,?,
+"Salesforce, Inc.",Revenue growth,1,0.095791001,9.60%,9.5791001,?,
+"Salesforce, Inc.",Operating margin,2,0.200626129,20.10%,1.0495504999999987,?,
+"Salesforce, Inc.",Net margin,3,0.179578567,18.00%,1.6047757999999996,?,
+"Salesforce, Inc.",ROA,4,0.066399537,6.60%,0.6192401999999992,?,
+"Salesforce, Inc.",Operating cash flow margin,5,0.36113184828416617,36.10%,1.5650914123986726,?,
+Exelon Corp,Revenue growth,1,0.053413236,5.30%,5.3413236,?,
+Exelon Corp,Operating margin,2,0.21221865,21.20%,2.466436800000002,?,
+Exelon Corp,Net margin,3,0.114106686,11.40%,0.7280213999999994,?,
+Exelon Corp,ROA,4,0.023745389,2.40%,0.0921964,?,
+Exelon Corp,Operating cash flow margin,5,0.2578118558825954,25.80%,1.5975830174761478,?,
+"Tapestry, Inc.",Revenue growth,1,0.141711955,14.20%,14.1711955,?,
+"Tapestry, Inc.",Operating margin,2,0.239174433,23.90%,17.997920299999997,?,
+"Tapestry, Inc.",Net margin,3,0.190862297,19.10%,16.4730812,?,
+"Tapestry, Inc.",ROA,4,0.228297742,22.80%,20.0457912,?,
+"Tapestry, Inc.",Operating cash flow margin,5,0.2471827290672397,24.70%,7.364798931229369,?,
+"Nasdaq, Inc.",Revenue growth,1,0.116486486,11.60%,11.6486486,?,
+"Nasdaq, Inc.",Operating margin,2,0.282135076,28.20%,3.9162102999999977,?,
+"Nasdaq, Inc.",Net margin,3,0.216412491,21.60%,6.546654500000002,?,
+"Nasdaq, Inc.",ROA,4,0.057578978,5.80%,2.0829513,?,
+"Nasdaq, Inc.",Operating cash flow margin,5,0.2729363350278383,27.30%,1.0909308000811302,?,
+Global Payments Inc,Revenue growth,1,-0.237486758,-23.70%,-23.7486758,,?
+Global Payments Inc,Operating margin,2,0.227699426,22.80%,3.2318394,?,
+Global Payments Inc,Net margin,3,0.181693377,18.20%,2.630237399999999,?,
+Global Payments Inc,ROA,4,0.026249471,2.60%,-0.724075,,?
+Global Payments Inc,Operating cash flow margin,5,0.3447487748962545,34.50%,4.219434478,?,
+Fluor Corp,Revenue growth,1,-0.04977015,-5.00%,-4.977015,,?
+Fluor Corp,Operating margin,2,-0.024382378,-2.40%,-5.2761171,,?
+Fluor Corp,Net margin,3,-0.003289686,-0.30%,-13.476379,,?
+Fluor Corp,ROA,4,-0.006192326,-0.60%,-24.0798035,,?
+Fluor Corp,Operating cash flow margin,5,-0.02496291,-2.50%,-7.571375319,,?
+Principal Financial Group Inc,Revenue growth,1,-0.031138972,-3.10%,-3.1138972,,?
+Principal Financial Group Inc,Operating margin,2,,–,,,
+Principal Financial Group Inc,Net margin,3,0.075843973,7.60%,-2.1566073,,?
+Principal Financial Group Inc,ROA,4,0.003471534,0.30%,-0.1537017,,?
+Principal Financial Group Inc,Operating cash flow margin,5,0.29033950913570766,29.00%,0.49361348169889574,?,
+CenterPoint Energy Inc,Revenue growth,1,0.082610205,8.30%,8.2610205,?,
+CenterPoint Energy Inc,Operating margin,2,0.225499626,22.50%,-0.4744502,,?
+CenterPoint Energy Inc,Net margin,3,0.112429197,11.20%,-0.5469681,,?
+CenterPoint Energy Inc,ROA,4,0.022607126,2.30%,-0.0674724,,?
+CenterPoint Energy Inc,Operating cash flow margin,5,0.265683446,26.60%,1.8199932879574887,?,
+Northrop Grumman Corp,Revenue growth,1,0.022445349,2.20%,2.2445349,?,
+Northrop Grumman Corp,Operating margin,2,0.107522525,10.80%,0.1022877999999991,?,
+Northrop Grumman Corp,Net margin,3,0.099680603,10.00%,-0.20424,,?
+Northrop Grumman Corp,ROA,4,0.081398291,8.10%,-0.3165821,,?
+Northrop Grumman Corp,Operating cash flow margin,5,0.11338608952662439,11.30%,0.644777159,?,
+"Zimmer Biomet Holdings, Inc.",Revenue growth,1,0.072005313,7.20%,7.2005313,?,
+"Zimmer Biomet Holdings, Inc.",Operating margin,2,0.133402175,13.30%,-3.4037202,,?
+"Zimmer Biomet Holdings, Inc.",Net margin,3,0.08565875,8.60%,-3.2044998,,?
+"Zimmer Biomet Holdings, Inc.",ROA,4,0.030534781,3.10%,-1.1767457,,?
+"Zimmer Biomet Holdings, Inc.",Operating cash flow margin,5,0.206171415,20.60%,1.0901443599001333,?,
+"Fidelity National Information Services, Inc.",Revenue growth,1,0.05431026,5.40%,5.431026,?,
+"Fidelity National Information Services, Inc.",Operating margin,2,0.163060785,16.30%,-0.5696004,,?
+"Fidelity National Information Services, Inc.",Net margin,3,0.03577784,3.60%,-10.7403754,,?
+"Fidelity National Information Services, Inc.",ROA,4,0.011407071,1.10%,-3.1512654,,?
+"Fidelity National Information Services, Inc.",Operating cash flow margin,5,,–,,,
+Prudential Financial Inc,Revenue growth,1,-0.136794262,-13.70%,-13.6794262,,?
+Prudential Financial Inc,Operating margin,2,,–,,,
+Prudential Financial Inc,Net margin,3,0.058840952,5.90%,2.0107907000000003,?,
+Prudential Financial Inc,ROA,4,0.004621708,0.50%,0.0914465,?,
+Prudential Financial Inc,Operating cash flow margin,5,0.10318557277783262,10.30%,-1.757289608,,?
+"CBRE Group, Inc.",Revenue growth,1,0.13372662,13.40%,13.372661999999998,?,
+"CBRE Group, Inc.",Operating margin,2,0.04323058,4.30%,0.37248899999999946,?,
+"CBRE Group, Inc.",Net margin,3,0.028532676,2.90%,0.1468622999999999,?,
+"CBRE Group, Inc.",ROA,4,0.037471257,3.70%,-0.2228534,,?
+"CBRE Group, Inc.",Operating cash flow margin,5,0.038446363,3.80%,-0.93071533,,?
+"Cencora, Inc.",Revenue growth,1,0.093122705,9.30%,9.3122705,?,
+"Cencora, Inc.",Operating margin,2,0.008180307,0.80%,0.0780459,?,
+"Cencora, Inc.",Net margin,3,0.004836633,0.50%,-0.0297151,,?
+"Cencora, Inc.",ROA,4,0.020292032,2.00%,-0.219802,,?
+"Cencora, Inc.",Operating cash flow margin,5,0.012059514584558697,1.20%,0.020519136261277875,?,
+Mastercard Inc,Revenue growth,1,0.164163738,16.40%,16.4163738,?,
+Mastercard Inc,Operating margin,2,0.576286176,57.60%,2.3085621999999972,?,
+Mastercard Inc,Net margin,3,0.456466713,45.60%,-0.0592967,,?
+Mastercard Inc,ROA,4,0.276381631,27.60%,0.8625137000000005,?,
+Mastercard Inc,Operating cash flow margin,5,0.5381964563447288,53.80%,1.3468938327190538,?,
+Asbury Automotive Group Inc,Revenue growth,1,0.047147528,4.70%,4.7147528,?,
+Asbury Automotive Group Inc,Operating margin,2,0.047813767,4.80%,-0.0799849,,?
+Asbury Automotive Group Inc,Net margin,3,0.027334852,2.70%,0.23008179999999995,?,
+Asbury Automotive Group Inc,ROA,4,0.042347352,4.20%,0.0720187,?,
+Asbury Automotive Group Inc,Operating cash flow margin,5,0.043069059392188455,4.30%,0.40199221733340995,?,
+"Elevance Health, Inc.",Revenue growth,1,0.124930089,12.50%,12.4930089,?,
+"Elevance Health, Inc.",Operating margin,2,0.03615317,3.60%,-0.8262149,,?
+"Elevance Health, Inc.",Net margin,3,0.028434401,2.80%,-0.534881,,?
+"Elevance Health, Inc.",ROA,4,0.046603124,4.70%,-0.4556523,,?
+"Elevance Health, Inc.",Operating cash flow margin,5,0.021544256120527308,2.20%,-1.126726407,,?
+Advance Auto Parts Inc,Revenue growth,1,-0.054245575,-5.40%,-5.4245575,,?
+Advance Auto Parts Inc,Operating margin,2,-0.004999419,-0.50%,7.3401105,?,
+Advance Auto Parts Inc,Net margin,3,0.005115684,0.50%,4.2061793,?,
+Advance Auto Parts Inc,ROA,4,0.003720616,0.40%,3.4837489,?,
+Advance Auto Parts Inc,Operating cash flow margin,5,-0.005348215,-0.50%,-1.469470133,,?
+JetBlue Airways Corp,Revenue growth,1,-0.023386141,-2.30%,-2.3386141,,?
+JetBlue Airways Corp,Operating margin,2,-0.040609137,-4.10%,3.3105703000000006,?,
+JetBlue Airways Corp,Net margin,3,-0.066431251,-6.60%,1.924608500000001,?,
+JetBlue Airways Corp,ROA,4,-0.036330718,-3.60%,1.0875505,?,
+JetBlue Airways Corp,Operating cash flow margin,5,-0.010372986,-1.00%,-2.589189977,,?
+ConocoPhillips,Revenue growth,1,0.076701069,7.70%,7.6701068999999995,?,
+ConocoPhillips,Operating margin,2,,–,,,
+ConocoPhillips,Net margin,3,0.135518458,13.60%,-3.3355412,,?
+ConocoPhillips,ROA,4,0.065508164,6.60%,-0.9789116,,?
+ConocoPhillips,Operating cash flow margin,5,0.3358441910966341,33.60%,-3.175102308,,?
+Newmont Corp,Revenue growth,1,0.213413981,21.30%,21.3413981,?,
+Newmont Corp,Operating margin,2,,–,,,
+Newmont Corp,Net margin,3,0.312541356,31.30%,13.3331421,?,
+Newmont Corp,ROA,4,0.124034943,12.40%,6.4619513999999985,?,
+Newmont Corp,Operating cash flow margin,5,0.4558648374432044,45.60%,11.52696120925995,?,
+"XPO, Inc.",Revenue growth,1,0.010530228,1.10%,1.0530228000000001,?,
+"XPO, Inc.",Operating margin,2,0.080421724,8.00%,-0.1342399,,?
+"XPO, Inc.",Net margin,3,0.038739733,3.90%,-0.9203775,,?
+"XPO, Inc.",ROA,4,0.038564804,3.90%,-1.1616731,,?
+"XPO, Inc.",Operating cash flow margin,5,,–,,,
+Comcast Corp,Revenue growth,1,-0.000193969,0.00%,-0.0193969,,?
+Comcast Corp,Operating margin,2,0.167104529,16.70%,-2.1182966,,?
+Comcast Corp,Net margin,3,0.161656171,16.20%,3.0791633999999983,?,
+Comcast Corp,ROA,4,0.073351893,7.30%,1.2527960000000005,?,
+Comcast Corp,Operating cash flow margin,5,0.2719571244957844,27.20%,4.830258359657563,?,
+CarMax Inc,Revenue growth,1,-0.017921355,-1.80%,-1.7921355,,?
+CarMax Inc,Operating margin,2,,–,,,
+CarMax Inc,Net margin,3,0.009554837,1.00%,-0.943913,,?
+CarMax Inc,ROA,4,0.009378448,0.90%,-0.8887215,,?
+CarMax Inc,Operating cash flow margin,5,0.068924615,6.90%,4.522981600404509,?,
+TD Synnex Corp,Revenue growth,1,0.069383764,6.90%,6.9383764,?,
+TD Synnex Corp,Operating margin,2,0.022635775,2.30%,0.22053009999999998,?,
+TD Synnex Corp,Net margin,3,0.013240847,1.30%,0.14519289999999993,?,
+TD Synnex Corp,ROA,4,0.024164622,2.40%,0.14031730000000006,?,
+TD Synnex Corp,Operating cash flow margin,5,0.024504093758365916,2.50%,0.3671360628133329,?,
+"Molina Healthcare, Inc.",Revenue growth,1,0.117490775,11.70%,11.7490775,?,
+"Molina Healthcare, Inc.",Operating margin,2,0.017192797,1.70%,-2.4799823,,?
+"Molina Healthcare, Inc.",Net margin,3,0.010390525,1.00%,-1.8613165,,?
+"Molina Healthcare, Inc.",ROA,4,0.030326394,3.00%,-4.5105468,,?
+"Molina Healthcare, Inc.",Operating cash flow margin,5,-0.011777396,-1.20%,-2.761995463,,?
+Somnigroup International Inc.,Revenue growth,1,0.516254639,51.60%,51.6254639,?,
+Somnigroup International Inc.,Operating margin,2,0.100969705,10.10%,-2.7647789,,?
+Somnigroup International Inc.,Net margin,3,0.051374306,5.10%,-2.6562785,,?
+Somnigroup International Inc.,ROA,4,0.033110071,3.30%,-3.1149845,,?
+Somnigroup International Inc.,Operating cash flow margin,5,0.10701531465257808,10.70%,-2.815270741,,?
+"Crown Holdings, Inc.",Revenue growth,1,0.04779256,4.80%,4.779256,?,
+"Crown Holdings, Inc.",Operating margin,2,0.125596442,12.60%,0.5352394999999996,?,
+"Crown Holdings, Inc.",Net margin,3,0.059684594,6.00%,2.3755435,?,
+"Crown Holdings, Inc.",ROA,4,0.051709641,5.20%,2.1091501000000004,?,
+"Crown Holdings, Inc.",Operating cash flow margin,5,0.12373635260816822,12.40%,2.272796348860208,?,
+"QVC Group, Inc.",Revenue growth,1,-0.078248305,-7.80%,-7.8248305,,?
+"QVC Group, Inc.",Operating margin,2,-0.243217171,-24.30%,-15.7633087,,?
+"QVC Group, Inc.",Net margin,3,-0.261425298,-26.10%,-14.2607914,,?
+"QVC Group, Inc.",ROA,4,-0.256385998,-25.60%,-14.8286089,,?
+"QVC Group, Inc.",Operating cash flow margin,5,0.050524539,5.10%,-0.89397271,,?
+TransDigm Group Inc,Revenue growth,1,0.112216625,11.20%,11.2216625,?,
+TransDigm Group Inc,Operating margin,2,0.471634017,47.20%,2.6923690000000002,?,
+TransDigm Group Inc,Net margin,3,0.23485449,23.50%,1.8985472000000003,?,
+TransDigm Group Inc,ROA,4,0.090532105,9.10%,2.3542345000000005,?,
+TransDigm Group Inc,Operating cash flow margin,5,0.23077794134299626,23.10%,-2.677873372,,?
+Westlake Corp,Revenue growth,1,-0.08005271,-8.00%,-8.005271,,?
+Westlake Corp,Operating margin,2,-0.141271262,-14.10%,-21.3335172,,?
+Westlake Corp,Net margin,3,-0.135004476,-13.50%,-18.4584446,,?
+Westlake Corp,ROA,4,-0.075547317,-7.60%,-10.4559365,,?
+Westlake Corp,Operating cash flow margin,5,0.041629364,4.20%,-6.659003935,,?
+"Assurant, Inc.",Revenue growth,1,0.078871816,7.90%,7.8871816,?,
+"Assurant, Inc.",Operating margin,2,,–,,,
+"Assurant, Inc.",Net margin,3,0.068103603,6.80%,0.4100234999999994,?,
+"Assurant, Inc.",ROA,4,0.024048212,2.40%,0.23409879999999988,?,
+"Assurant, Inc.",Operating cash flow margin,5,0.1431135528277003,14.30%,3.090980624803287,?,
+CCO Holdings LLC,Revenue growth,1,-0.00564582,-0.60%,-0.564582,,?
+CCO Holdings LLC,Operating margin,2,0.234143937,23.40%,-0.3034968,,?
+CCO Holdings LLC,Net margin,3,0.135830869,13.60%,0.13841049999999966,?,
+CCO Holdings LLC,ROA,4,0.048953166,4.90%,-0.0962249,,?
+CCO Holdings LLC,Operating cash flow margin,5,0.30790155913389566,30.80%,1.9583505217221409,?,
+Energy Transfer LP,Revenue growth,1,0.034655441,3.50%,3.4655441000000002,?,
+Energy Transfer LP,Operating margin,2,0.105534512,10.60%,-0.5000016,,?
+Energy Transfer LP,Net margin,3,0.051826132,5.20%,-0.6404687,,?
+Energy Transfer LP,ROA,4,0.031376074,3.10%,-0.7019204,,?
+Energy Transfer LP,Operating cash flow margin,5,0.11865179573512907,11.90%,-2.052639251,,?
+"T-Mobile US, Inc.",Revenue growth,1,0.08487715,8.50%,8.487715,?,
+"T-Mobile US, Inc.",Operating margin,2,0.206989095,20.70%,-1.4263976,,?
+"T-Mobile US, Inc.",Net margin,3,0.124472024,12.40%,-1.482773,,?
+"T-Mobile US, Inc.",ROA,4,0.050137522,5.00%,-0.436773,,?
+"T-Mobile US, Inc.",Operating cash flow margin,5,0.31650228176063594,31.70%,4.263250289085708,?,
+Mosaic Co,Revenue growth,1,0.083576078,8.40%,8.3576078,?,
+Mosaic Co,Operating margin,2,0.068160698,6.80%,1.2284480000000007,?,
+Mosaic Co,Net margin,3,0.044862434,4.50%,2.9137976,?,
+Mosaic Co,ROA,4,0.022087328,2.20%,1.4457768999999998,?,
+Mosaic Co,Operating cash flow margin,5,0.068434503,6.80%,-4.837061834,,?
+Las Vegas Sands Corp,Revenue growth,1,0.152150823,15.20%,15.215082299999999,?,
+Las Vegas Sands Corp,Operating margin,2,0.216486134,21.60%,0.3882133,?,
+Las Vegas Sands Corp,Net margin,3,0.124990397,12.50%,-0.2996857,,?
+Las Vegas Sands Corp,ROA,4,0.074224453,7.40%,0.4254453999999991,?,
+Las Vegas Sands Corp,Operating cash flow margin,5,0.23223476991626335,23.20%,-5.135524602,,?
+Novelis Inc.,Revenue growth,1,0.074931483,7.50%,7.4931483,?,
+Novelis Inc.,Operating margin,2,0.089237279,8.90%,-1.5841734,,?
+Novelis Inc.,Net margin,3,0.000813714,0.10%,-3.9013681,,?
+Novelis Inc.,ROA,4,0.000716127,0.10%,-4.0640216,,?
+Novelis Inc.,Operating cash flow margin,5,-0.010469784,-1.00%,-6.592491267,,?
+Celanese Corp,Revenue growth,1,-0.071595331,-7.20%,-7.1595331,,?
+Celanese Corp,Operating margin,2,-0.082355407,-8.20%,-1.2316496,,?
+Celanese Corp,Net margin,3,-0.12206622,-12.20%,2.7933779999999993,?,
+Celanese Corp,ROA,4,-0.053699009,-5.40%,1.3820038,?,
+Celanese Corp,Operating cash flow margin,5,0.12007544006705784,12.00%,2.610656847,?,
+"Builders FirstSource, Inc.",Revenue growth,1,-0.073769372,-7.40%,-7.3769372,,?
+"Builders FirstSource, Inc.",Operating margin,2,0.051760565,5.20%,-4.5507797,,?
+"Builders FirstSource, Inc.",Net margin,3,0.028649159,2.90%,-3.7074357,,?
+"Builders FirstSource, Inc.",ROA,4,0.038727283,3.90%,-6.3123727,,?
+"Builders FirstSource, Inc.",Operating cash flow margin,5,0.080041799,8.00%,-3.41433116,,?
+"Tesla, Inc.",Revenue growth,1,-0.029306992,-2.90%,-2.9306992,,?
+"Tesla, Inc.",Operating margin,2,0.045925738,4.60%,-2.6507469,,?
+"Tesla, Inc.",Net margin,3,0.040009702,4.00%,-3.2577052,,?
+"Tesla, Inc.",ROA,4,0.027531457,2.80%,-3.0558164,,?
+"Tesla, Inc.",Operating cash flow margin,5,0.15551477954590992,15.60%,0.27560529618173846,?,
+Global Partners LP,Revenue growth,1,0.081443157,8.10%,8.1443157,?,
+Global Partners LP,Operating margin,2,0.012642567,1.30%,-0.1994426,,?
+Global Partners LP,Net margin,3,0.005278529,0.50%,-0.1149448,,?
+Global Partners LP,ROA,4,0.025443833,2.50%,-0.3680041,,?
+Global Partners LP,Operating cash flow margin,5,0.015343868338528608,1.50%,1.350275909584559,?,
+"Expedia Group, Inc.",Revenue growth,1,0.076108392,7.60%,7.6108392,?,
+"Expedia Group, Inc.",Operating margin,2,0.126993823,12.70%,3.0653161000000013,?,
+"Expedia Group, Inc.",Net margin,3,0.087830041,8.80%,-0.2302163,,?
+"Expedia Group, Inc.",ROA,4,0.052920007,5.30%,-0.2198807,,?
+"Expedia Group, Inc.",Operating cash flow margin,5,0.26335437453336047,26.30%,3.8023865439795355,?,
+Duke Energy Corp,Revenue growth,1,0.056272879,5.60%,5.6272879,?,
+Duke Energy Corp,Operating margin,2,0.271762074,27.20%,0.8001675000000041,?,
+Duke Energy Corp,Net margin,3,0.156516808,15.70%,0.5967723000000008,?,
+Duke Energy Corp,ROA,4,0.025381126,2.50%,0.1103316,?,
+Duke Energy Corp,Operating cash flow margin,5,0.3884565703664031,38.80%,-2.179301366,,?
+"Meta Platforms, Inc.",Revenue growth,1,0.221670385,22.20%,22.1670385,?,
+"Meta Platforms, Inc.",Operating margin,2,0.414378552,41.40%,-0.7381802,,?
+"Meta Platforms, Inc.",Net margin,3,0.300836957,30.10%,-7.8248884,,?
+"Meta Platforms, Inc.",ROA,4,0.165176315,16.50%,-6.0721517,,?
+"Meta Platforms, Inc.",Operating cash flow margin,5,0.576216873,57.60%,2.1034837138230844,?,
+Palo Alto Networks Inc,Revenue growth,1,0.148738711,14.90%,14.873871099999999,?,
+Palo Alto Networks Inc,Operating margin,2,0.134793689,13.50%,4.9586588,?,
+Palo Alto Networks Inc,Net margin,3,0.122973486,12.30%,-19.8172574,,?
+Palo Alto Networks Inc,ROA,4,0.048099762,4.80%,-8.0858914,,?
+Palo Alto Networks Inc,Operating cash flow margin,5,0.4029713170308518,40.30%,-0.288355684,,?
+"Workday, Inc.",Revenue growth,1,0.130949562,13.10%,13.094956199999999,?,
+"Workday, Inc.",Operating margin,2,0.075481575,7.50%,2.6345889,?,
+"Workday, Inc.",Net margin,3,0.072550251,7.30%,1.0272249999999996,?,
+"Workday, Inc.",ROA,4,0.03834237,3.80%,0.9082760000000002,?,
+"Workday, Inc.",Operating cash flow margin,5,0.30768425460636517,30.80%,1.630371944179021,?,
+"Fidelity National Financial, Inc.",Revenue growth,1,0.055843871,5.60%,5.584387100000001,?,
+"Fidelity National Financial, Inc.",Operating margin,2,,–,,,
+"Fidelity National Financial, Inc.",Net margin,3,0.04167532,4.20%,-5.1154152,,?
+"Fidelity National Financial, Inc.",ROA,4,0.005522227,0.60%,-0.7809287,,?
+"Fidelity National Financial, Inc.",Operating cash flow margin,5,0.4034614053305642,40.30%,-9.467469583,,?
+"Equitable Holdings, Inc.",Revenue growth,1,-0.062072847,-6.20%,-6.2072847,,?
+"Equitable Holdings, Inc.",Operating margin,2,,–,,,
+"Equitable Holdings, Inc.",Net margin,3,-0.118302615,-11.80%,-22.1221325,,?
+"Equitable Holdings, Inc.",ROA,4,-0.004339759,-0.40%,-0.8668075,,?
+"Equitable Holdings, Inc.",Operating cash flow margin,5,0.061208744,6.10%,-10.00841722,,?
+"Live Nation Entertainment, Inc.",Revenue growth,1,0.088349202,8.80%,8.834920200000001,?,
+"Live Nation Entertainment, Inc.",Operating margin,2,0.049648698,5.00%,1.4041367,?,
+"Live Nation Entertainment, Inc.",Net margin,3,0.019680331,2.00%,-1.9026765,,?
+"Live Nation Entertainment, Inc.",ROA,4,0.021646319,2.20%,-2.3992331,,?
+"Live Nation Entertainment, Inc.",Operating cash flow margin,5,0.055366593,5.50%,-1.913690194,,?
+"Leidos Holdings, Inc.",Revenue growth,1,0.030728604,3.10%,3.0728604,?,
+"Leidos Holdings, Inc.",Operating margin,2,0.12280191,12.30%,1.3151207999999999,?,
+"Leidos Holdings, Inc.",Net margin,3,0.084313497,8.40%,0.9052424000000003,?,
+"Leidos Holdings, Inc.",ROA,4,0.107314904,10.70%,1.0927510000000002,?,
+"Leidos Holdings, Inc.",Operating cash flow margin,5,0.10189821823686969,10.20%,1.5774103484739093,?,
+Oracle Corp,Revenue growth,1,0.173487343,17.30%,17.3487343,?,
+Oracle Corp,Operating margin,2,0.305922176,30.60%,-0.2062284,,?
+Oracle Corp,Net margin,3,0.253678163,25.40%,3.6897383000000006,?,
+Oracle Corp,ROA,4,0.065277603,6.50%,-0.8629062,,?
+Oracle Corp,Operating cash flow margin,5,0.47473907685912375,47.50%,11.199756568297087,?,
+"Old QVC Group, Inc.",Revenue growth,1,-0.080402511,-8.00%,-8.0402511,,?
+"Old QVC Group, Inc.",Operating margin,2,-0.227302275,-22.70%,-14.6700502,,?
+"Old QVC Group, Inc.",Net margin,3,-0.264247021,-26.40%,-13.5722562,,?
+"Old QVC Group, Inc.",ROA,4,-0.319115531,-31.90%,-17.9550455,,?
+"Old QVC Group, Inc.",Operating cash flow margin,5,0.029685807150595885,3.00%,-2.262065892,,?
+"KBR, Inc.",Revenue growth,1,0.005683286,0.60%,0.5683286,?,
+"KBR, Inc.",Operating margin,2,0.099922939,10.00%,1.4802814999999998,?,
+"KBR, Inc.",Net margin,3,0.053300796,5.30%,0.48636999999999986,?,
+"KBR, Inc.",ROA,4,0.063031592,6.30%,0.6750636999999997,?,
+"KBR, Inc.",Operating cash flow margin,5,,–,,,
+Primoris Services Corp,Revenue growth,1,0.189742852,19.00%,18.9742852,?,
+Primoris Services Corp,Operating margin,2,0.054324149,5.40%,0.44720869999999996,?,
+Primoris Services Corp,Net margin,3,0.036290908,3.60%,0.7878059999999996,?,
+Primoris Services Corp,ROA,4,0.062366714,6.20%,1.9253198,?,
+Primoris Services Corp,Operating cash flow margin,5,0.06209983,6.20%,-1.773571818,,?
+Owens Corning,Revenue growth,1,-0.079453303,-7.90%,-7.9453303,,?
+Owens Corning,Operating margin,2,0.03563298,3.60%,-9.9401189,,?
+Owens Corning,Net margin,3,-0.051667821,-5.20%,-11.0619985,,?
+Owens Corning,ROA,4,-0.040215716,-4.00%,-8.6183744,,?
+Owens Corning,Operating cash flow margin,5,0.17677917450262298,17.70%,0.4387374958203849,?,
+"ServiceNow, Inc.",Revenue growth,1,0.208849235,20.90%,20.8849235,?,
+"ServiceNow, Inc.",Operating margin,2,0.137370086,13.70%,1.318946,?,
+"ServiceNow, Inc.",Net margin,3,0.131646332,13.20%,0.1912173000000017,?,
+"ServiceNow, Inc.",ROA,4,0.067132652,6.70%,-0.2778549,,?
+"ServiceNow, Inc.",Operating cash flow margin,5,0.4100015062509414,41.00%,2.152736204118172,?,
+"Cheniere Energy Partners, L.P.",Revenue growth,1,0.235983456,23.60%,23.598345600000002,?,
+"Cheniere Energy Partners, L.P.",Operating margin,2,0.344487823,34.40%,-3.2350412,,?
+"Cheniere Energy Partners, L.P.",Net margin,3,0.277653839,27.80%,-1.0719323,,?
+"Cheniere Energy Partners, L.P.",ROA,4,0.171302403,17.10%,2.748758599999998,?,
+"Cheniere Energy Partners, L.P.",Operating cash flow margin,5,0.25729689533370514,25.70%,-8.369575173,,?
+Targa Resources Corp.,Revenue growth,1,0.039483564,3.90%,3.9483563999999998,?,
+Targa Resources Corp.,Operating margin,2,0.195627279,19.60%,3.1088012,?,
+Targa Resources Corp.,Net margin,3,0.112929652,11.30%,3.2839305999999997,?,
+Targa Resources Corp.,ROA,4,0.076253846,7.60%,1.8543181999999998,?,
+Targa Resources Corp.,Operating cash flow margin,5,0.23005232465953737,23.00%,0.7258319226579463,?,
+Bank of New York Mellon Corp,Revenue growth,1,0.078468231,7.80%,7.8468231,?,
+Bank of New York Mellon Corp,Operating margin,2,,–,,,
+Bank of New York Mellon Corp,Net margin,3,0.276344622,27.60%,3.3044766999999977,?,
+Bank of New York Mellon Corp,ROA,4,0.011748888,1.20%,0.086114,?,
+Bank of New York Mellon Corp,Operating cash flow margin,5,0.3351593625498008,33.50%,29.826156997232616,?,
+Blackstone Inc.,Revenue growth,1,0.092237336,9.20%,9.223733600000001,?,
+Blackstone Inc.,Operating margin,2,,–,,,
+Blackstone Inc.,Net margin,3,0.208938314,20.90%,-0.0926744,,?
+Blackstone Inc.,ROA,4,0.063283984,6.30%,-0.0588019,,?
+Blackstone Inc.,Operating cash flow margin,5,0.3227041857017847,32.30%,5.953937683754557,?,
+Vulcan Materials Co,Revenue growth,1,0.070560956,7.10%,7.056095599999999,?,
+Vulcan Materials Co,Operating margin,2,0.203951594,20.40%,1.999969500000001,?,
+Vulcan Materials Co,Net margin,3,0.13558575,13.60%,1.2650069,?,
+Vulcan Materials Co,ROA,4,0.06447151,6.40%,1.1158989999999993,?,
+Vulcan Materials Co,Operating cash flow margin,5,0.2283059022049842,22.80%,3.8273951600349356,?,
+LPL Financial Holdings Inc.,Revenue growth,1,0.371766833,37.20%,37.1766833,?,
+LPL Financial Holdings Inc.,Operating margin,2,,–,,,
+LPL Financial Holdings Inc.,Net margin,3,0.050797555,5.10%,-3.4677363,,?
+LPL Financial Holdings Inc.,ROA,4,0.046668227,4.70%,-3.2822941,,?
+LPL Financial Holdings Inc.,Operating cash flow margin,5,-0.024215222,-2.40%,-4.66283506,,?
+CDW Corp,Revenue growth,1,0.067880393,6.80%,6.788039299999999,?,
+CDW Corp,Operating margin,2,0.07383128,7.40%,-0.4806921,,?
+CDW Corp,Net margin,3,0.047564897,4.80%,-0.376209,,?
+CDW Corp,ROA,4,0.066545214,6.70%,-0.6882408,,?
+CDW Corp,Operating cash flow margin,5,0.053745747,5.40%,-0.708182828,,?
+Visa Inc.,Revenue growth,1,0.113399766,11.30%,11.3399766,?,
+Visa Inc.,Operating margin,2,0.59985,60.00%,-5.6916687,,?
+Visa Inc.,Net margin,3,0.50145,50.10%,-4.809629,,?
+Visa Inc.,ROA,4,0.201330964,20.10%,-0.7565355,,?
+Visa Inc.,Operating cash flow margin,5,0.576475,57.60%,2.1166866614708013,?,
+"Ulta Beauty, Inc.",Revenue growth,1,0.097131693,9.70%,9.7131693,?,
+"Ulta Beauty, Inc.",Operating margin,2,0.123700013,12.40%,-1.484637,,?
+"Ulta Beauty, Inc.",Net margin,3,0.093076394,9.30%,-1.3258131,,?
+"Ulta Beauty, Inc.",ROA,4,0.164799335,16.50%,-3.5330528,,?
+"Ulta Beauty, Inc.",Operating cash flow margin,5,0.12126215018050775,12.10%,0.2755953018307139,?,
+KKR & Co. Inc.,Revenue growth,1,-0.110353505,-11.00%,-11.0353505,,?
+KKR & Co. Inc.,Operating margin,2,,–,,,
+KKR & Co. Inc.,Net margin,3,0.121785122,12.20%,-1.8819451,,?
+KKR & Co. Inc.,ROA,4,0.005779586,0.60%,-0.276318,,?
+KKR & Co. Inc.,Operating cash flow margin,5,0.024545441,2.50%,-27.93975998,,?
+Graphic Packaging Holding Co,Revenue growth,1,-0.021573748,-2.20%,-2.1573748,,?
+Graphic Packaging Holding Co,Operating margin,2,0.093303934,9.30%,-3.3754088,,?
+Graphic Packaging Holding Co,Net margin,3,0.051526053,5.20%,-2.3187243,,?
+Graphic Packaging Holding Co,ROA,4,0.037707006,3.80%,-2.133822,,?
+Graphic Packaging Holding Co,Operating cash flow margin,5,0.097597772,9.80%,0.22190957932106958,?,
+Philip Morris International Inc.,Revenue growth,1,0.073129521,7.30%,7.3129521,?,
+Philip Morris International Inc.,Operating margin,2,0.366364889,36.60%,1.2544730000000004,?,
+Philip Morris International Inc.,Net margin,3,0.279177327,27.90%,9.286865199999998,?,
+Philip Morris International Inc.,ROA,4,0.164023994,16.40%,4.9803484000000005,?,
+Philip Morris International Inc.,Operating cash flow margin,5,0.30094961621728006,30.10%,-2.158589252,,?
+EchoStar Corp,Revenue growth,1,-0.051848357,-5.20%,-5.1848357,,?
+EchoStar Corp,Operating margin,2,-1.181150216,-118.10%,-116.1936309,,?
+EchoStar Corp,Net margin,3,-0.966157323,-96.60%,-95.860332,,?
+EchoStar Corp,ROA,4,-0.337015537,-33.70%,-33.5053795,,?
+EchoStar Corp,Operating cash flow margin,5,-0.006622731,-0.70%,-8.577951767,,?
+Keurig Dr Pepper Inc.,Revenue growth,1,0.081558205,8.20%,8.155820499999999,?,
+Keurig Dr Pepper Inc.,Operating margin,2,0.215322532,21.50%,4.6538739000000025,?,
+Keurig Dr Pepper Inc.,Net margin,3,0.125218334,12.50%,3.1348227999999994,?,
+Keurig Dr Pepper Inc.,ROA,4,0.037487153,3.70%,1.0517286000000001,?,
+Keurig Dr Pepper Inc.,Operating cash flow margin,5,0.1199180870926941,12.00%,-2.46327565,,?
+"Warner Bros. Discovery, Inc.",Revenue growth,1,-0.051499199,-5.10%,-5.1499199,,?
+"Warner Bros. Discovery, Inc.",Operating margin,2,0.019787645,2.00%,27.491849100000003,?,
+"Warner Bros. Discovery, Inc.",Net margin,3,0.019492707,1.90%,30.7150701,?,
+"Warner Bros. Discovery, Inc.",ROA,4,0.007263826,0.70%,11.5440949,?,
+"Warner Bros. Discovery, Inc.",Operating cash flow margin,5,0.11580330330330331,11.60%,-2.089210119,,?
+Booz Allen Hamilton Holding Corp,Revenue growth,1,-0.063689482,-6.40%,-6.3689482,,?
+Booz Allen Hamilton Holding Corp,Operating margin,2,0.09209236,9.20%,-2.2264902,,?
+Booz Allen Hamilton Holding Corp,Net margin,3,0.075866988,7.60%,-0.2179757,,?
+Booz Allen Hamilton Holding Corp,ROA,4,0.119556055,12.00%,-0.8315936,,?
+Booz Allen Hamilton Holding Corp,Operating cash flow margin,5,0.092805563,9.30%,0.8581856807793677,?,
+General Motors Co,Revenue growth,1,-0.012926665,-1.30%,-1.2926665,,?
+General Motors Co,Operating margin,2,0.01572271,1.60%,-5.2479721,,?
+General Motors Co,Net margin,3,0.014576881,1.50%,-1.7475701,,?
+General Motors Co,ROA,4,0.009588174,1.00%,-1.18873,,?
+General Motors Co,Operating cash flow margin,5,0.14521211335052076,14.50%,3.782422803132869,?,
+First American Financial Corp,Revenue growth,1,0.216070234,21.60%,21.6070234,?,
+First American Financial Corp,Operating margin,2,,–,,,
+First American Financial Corp,Net margin,3,0.083438448,8.30%,6.2045194,?,
+First American Financial Corp,ROA,4,0.038314601,3.80%,2.9521018999999997,?,
+First American Financial Corp,Operating cash flow margin,5,0.12758648452805882,12.80%,-1.88700028,,?
+IQVIA Holdings Inc.,Revenue growth,1,0.05874716,5.90%,5.874716,?,
+IQVIA Holdings Inc.,Operating margin,2,0.133782955,13.40%,-0.9157649,,?
+IQVIA Holdings Inc.,Net margin,3,0.083384427,8.30%,-0.574248,,?
+IQVIA Holdings Inc.,ROA,4,0.045418114,4.50%,-0.5624676,,?
+IQVIA Holdings Inc.,Operating cash flow margin,5,0.16272225628448805,16.30%,-1.358413774,,?
+LyondellBasell Industries N.V.,Revenue growth,1,-0.251823731,-25.20%,-25.1823731,,?
+LyondellBasell Industries N.V.,Operating margin,2,-0.013928962,-1.40%,-6.1519652,,?
+LyondellBasell Industries N.V.,Net margin,3,-0.024475177,-2.40%,-5.8394089,,?
+LyondellBasell Industries N.V.,ROA,4,-0.021703967,-2.20%,-5.9946008,,?
+LyondellBasell Industries N.V.,Operating cash flow margin,5,0.075017411,7.50%,-1.974215408,,?
+Knight-Swift Transportation Holdings Inc.,Revenue growth,1,0.008044585,0.80%,0.8044585,?,
+Knight-Swift Transportation Holdings Inc.,Operating margin,2,0.028925167,2.90%,-0.3920371,,?
+Knight-Swift Transportation Holdings Inc.,Net margin,3,0.00882848,0.90%,-0.7045307,,?
+Knight-Swift Transportation Holdings Inc.,ROA,4,0.005515985,0.60%,-0.3746975,,?
+Knight-Swift Transportation Holdings Inc.,Operating cash flow margin,5,0.16957158457333366,17.00%,6.173695719154361,?,
+"Sabine Pass Liquefaction, LLC",Revenue growth,1,0.241533396,24.20%,24.153339600000002,?,
+"Sabine Pass Liquefaction, LLC",Operating margin,2,0.273820799,27.40%,-7.8954366,,?
+"Sabine Pass Liquefaction, LLC",Net margin,3,0.239344573,23.90%,-5.6986565,,?
+"Sabine Pass Liquefaction, LLC",ROA,4,0.183661603,18.40%,0.5733197999999995,?,
+"Sabine Pass Liquefaction, LLC",Operating cash flow margin,5,0.25677211593104754,25.70%,-7.718837325,,?
+"Huntington Ingalls Industries, Inc.",Revenue growth,1,0.082271348,8.20%,8.2271348,?,
+"Huntington Ingalls Industries, Inc.",Operating margin,2,0.052627363,5.30%,0.6246782000000006,?,
+"Huntington Ingalls Industries, Inc.",Net margin,3,0.048462031,4.80%,0.078106,?,
+"Huntington Ingalls Industries, Inc.",ROA,4,0.047454702,4.70%,0.21536560000000038,?,
+"Huntington Ingalls Industries, Inc.",Operating cash flow margin,5,0.095802627,9.60%,6.1732406296704765,?,
+"Kinder Morgan, Inc.",Revenue growth,1,0.121655629,12.20%,12.1655629,?,
+"Kinder Morgan, Inc.",Operating margin,2,0.278915983,27.90%,-1.1415143,,?
+"Kinder Morgan, Inc.",Net margin,3,0.180433371,18.00%,0.7387012999999998,?,
+"Kinder Morgan, Inc.",ROA,4,0.042008028,4.20%,0.5414977000000001,?,
+"Kinder Morgan, Inc.",Operating cash flow margin,5,0.3493534864497845,34.90%,-2.38253215,,?
+Marathon Petroleum Corp,Revenue growth,1,-0.044395956,-4.40%,-4.4395956,,?
+Marathon Petroleum Corp,Operating margin,2,0.062479747,6.20%,1.3539777000000002,?,
+Marathon Petroleum Corp,Net margin,3,0.030497592,3.00%,0.5689145999999999,?,
+Marathon Petroleum Corp,ROA,4,0.048204395,4.80%,0.45182759999999944,?,
+Marathon Petroleum Corp,Operating cash flow margin,5,0.062193385029276786,6.20%,-0.02057969,,?
+"Block, Inc.",Revenue growth,1,0.003011063,0.30%,0.3011063,?,
+"Block, Inc.",Operating margin,2,0.070613722,7.10%,3.3620022000000005,?,
+"Block, Inc.",Net margin,3,0.053965988,5.40%,-6.6138512,,?
+"Block, Inc.",ROA,4,0.033012383,3.30%,-4.5759679,,?
+"Block, Inc.",Operating cash flow margin,5,0.10662758539078156,10.70%,3.5845020467102637,?,
+Norwegian Cruise Line Holdings Ltd.,Revenue growth,1,0.036703988,3.70%,3.6703988,?,
+Norwegian Cruise Line Holdings Ltd.,Operating margin,2,0.158825071,15.90%,0.4187943999999999,?,
+Norwegian Cruise Line Holdings Ltd.,Net margin,3,0.043067111,4.30%,-5.2955095,,?
+Norwegian Cruise Line Holdings Ltd.,ROA,4,0.018776384,1.90%,-2.6805269,,?
+Norwegian Cruise Line Holdings Ltd.,Operating cash flow margin,5,0.21264069570653726,21.30%,-0.359331966,,?
+Xylem Inc.,Revenue growth,1,0.055244102,5.50%,5.5244102,?,
+Xylem Inc.,Operating margin,2,0.135362479,13.50%,1.7516181000000006,?,
+Xylem Inc.,Net margin,3,0.105921417,10.60%,0.1973741000000001,?,
+Xylem Inc.,ROA,4,0.05427016,5.40%,0.030787300000000017,?,
+Xylem Inc.,Operating cash flow margin,5,0.13735473159933592,13.70%,-1.015753189,,?
+Athene Holding Ltd.,Revenue growth,1,0.241094301,24.10%,24.1094301,?,
+Athene Holding Ltd.,Operating margin,2,,–,,,
+Athene Holding Ltd.,Net margin,3,0.10558087,10.60%,-6.1706094,,?
+Athene Holding Ltd.,ROA,4,0.006130641,0.60%,-0.3394794,,?
+Athene Holding Ltd.,Operating cash flow margin,5,0.20095805584764576,20.10%,11.028185110116212,?,
+"Post Holdings, Inc.",Revenue growth,1,0.029712093,3.00%,2.9712093,?,
+"Post Holdings, Inc.",Operating margin,2,0.097976244,9.80%,-0.2179006,,?
+"Post Holdings, Inc.",Net margin,3,0.041149287,4.10%,-0.5135439,,?
+"Post Holdings, Inc.",ROA,4,0.024814464,2.50%,-0.3713177,,?
+"Post Holdings, Inc.",Operating cash flow margin,5,0.12236917909807431,12.20%,0.47703807086363625,?,
+"BJ's Wholesale Club Holdings, Inc.",Revenue growth,1,0.046604192,4.70%,4.660419200000001,?,
+"BJ's Wholesale Club Holdings, Inc.",Operating margin,2,0.038057211,3.80%,0.039194000000000034,?,
+"BJ's Wholesale Club Holdings, Inc.",Net margin,3,0.026954822,2.70%,0.0887994,?,
+"BJ's Wholesale Club Holdings, Inc.",ROA,4,0.077009377,7.70%,0.13697550000000003,?,
+"BJ's Wholesale Club Holdings, Inc.",Operating cash flow margin,5,0.048004979570098236,4.80%,0.40638707779158467,?,
+PBF Energy Inc.,Revenue growth,1,-0.114237226,-11.40%,-11.4237226,,?
+PBF Energy Inc.,Operating margin,2,-0.001851202,-0.20%,1.9256866000000001,?,
+PBF Energy Inc.,Net margin,3,-0.005403599,-0.50%,1.0715838,?,
+PBF Energy Inc.,ROA,4,-0.012173673,-1.20%,2.9847235000000003,?,
+PBF Energy Inc.,Operating cash flow margin,5,-0.002659185,-0.30%,-0.396975704,,?
+Phillips 66,Revenue growth,1,-0.075283089,-7.50%,-7.5283089,,?
+Phillips 66,Operating margin,2,,–,,,
+Phillips 66,Net margin,3,0.033261316,3.30%,1.8472943,?,
+Phillips 66,ROA,4,0.059758415,6.00%,3.0591404000000004,?,
+Phillips 66,Operating cash flow margin,5,0.037484136,3.70%,0.820776746,?,
+"Voya Financial, Inc.",Revenue growth,1,0.017267081,1.70%,1.7267081,?,
+"Voya Financial, Inc.",Operating margin,2,0.126755404,12.70%,1.8680869999999987,?,
+"Voya Financial, Inc.",Net margin,3,0.079863231,8.00%,-0.2993912,,?
+"Voya Financial, Inc.",ROA,4,0.003656512,0.40%,-0.0413316,,?
+"Voya Financial, Inc.",Operating cash flow margin,5,0.15728416168030285,15.70%,-0.979658366,,?
+"Diamondback Energy, Inc.",Revenue growth,1,0.357852883,35.80%,35.7852883,?,
+"Diamondback Energy, Inc.",Operating margin,2,0.08425396,8.40%,-31.2998887,,?
+"Diamondback Energy, Inc.",Net margin,3,0.110741382,11.10%,-19.0903295,,?
+"Diamondback Energy, Inc.",ROA,4,0.02341716,2.30%,-2.6187548,,?
+"Diamondback Energy, Inc.",Operating cash flow margin,5,0.5828563822707308,58.30%,0.3333519447669131,?,
+"Uber Technologies, Inc",Revenue growth,1,0.182795943,18.30%,18.2795943,?,
+"Uber Technologies, Inc",Operating margin,2,0.106984255,10.70%,4.3338795999999995,?,
+"Uber Technologies, Inc",Net margin,3,0.193263741,19.30%,-3.0848315,,?
+"Uber Technologies, Inc",ROA,4,0.162664639,16.30%,-2.9670073,,?
+"Uber Technologies, Inc",Operating cash flow margin,5,0.1941480669781033,19.40%,3.186237868,?,
+AbbVie Inc.,Revenue growth,1,0.085667625,8.60%,8.5667625,?,
+AbbVie Inc.,Operating margin,2,0.24648463,24.60%,8.429128300000002,?,
+AbbVie Inc.,Net margin,3,0.069097449,6.90%,-0.6842481,,?
+AbbVie Inc.,ROA,4,0.03154673,3.20%,-0.0104412,,?
+AbbVie Inc.,Operating cash flow margin,5,0.31115107913669066,31.10%,-2.267928973,,?
+MPLX LP,Revenue growth,1,0.089248303,8.90%,8.9248303,?,
+MPLX LP,Operating margin,2,0.457224188,45.70%,1.4083317999999956,?,
+MPLX LP,Net margin,3,0.380981689,38.10%,1.5859758000000002,?,
+MPLX LP,ROA,4,0.115149401,11.50%,-0.1003194,,?
+MPLX LP,Operating cash flow margin,5,0.4546084012925065,45.50%,-4.367367363,,?
+Sunoco LP,Revenue growth,1,0.110518662,11.10%,11.051866200000001,?,
+Sunoco LP,Operating margin,2,0.037101702,3.70%,0.22451380000000007,?,
+Sunoco LP,Net margin,3,0.020911869,2.10%,-1.7249679,,?
+Sunoco LP,ROA,4,0.0185812,1.90%,-4.1662278,,?
+Sunoco LP,Operating cash flow margin,5,0.04729971,4.70%,2.310722806570221,?,
+Zoetis Inc.,Revenue growth,1,0.022796024,2.30%,2.2796024000000004,?,
+Zoetis Inc.,Operating margin,2,,–,,,
+Zoetis Inc.,Net margin,3,0.282349213,28.20%,1.376667199999998,?,
+Zoetis Inc.,ROA,4,0.172819551,17.30%,-0.1795888,,?
+Zoetis Inc.,Operating cash flow margin,5,0.30674976233231227,30.70%,-1.228653845,,?
+"Airbnb, Inc.",Revenue growth,1,0.102594127,10.30%,10.259412699999999,?,
+"Airbnb, Inc.",Operating margin,2,0.207826158,20.80%,-2.2132408,,?
+"Airbnb, Inc.",Net margin,3,0.2051303,20.50%,-3.3385283,,?
+"Airbnb, Inc.",ROA,4,0.113067363,11.30%,-1.3274543,,?
+"Airbnb, Inc.",Operating cash flow margin,5,0.37954415488930643,38.00%,-2.740954715,,?
+Taylor Morrison Home Corp,Revenue growth,1,-0.005711952,-0.60%,-0.5711952,,?
+Taylor Morrison Home Corp,Operating margin,2,,–,,,
+Taylor Morrison Home Corp,Net margin,3,0.096349434,9.60%,-1.1791395,,?
+Taylor Morrison Home Corp,ROA,4,0.079540165,8.00%,-1.5468607,,?
+Taylor Morrison Home Corp,Operating cash flow margin,5,0.10063990799706457,10.10%,7.492057619357843,?,
+Constellium SE,Revenue growth,1,0.151874574,15.20%,15.187457400000001,?,
+Constellium SE,Operating margin,2,,–,,,
+Constellium SE,Net margin,3,0.032311516,3.20%,2.4676888,?,
+Constellium SE,ROA,4,0.050989914,5.10%,3.916059399999999,?,
+Constellium SE,Operating cash flow margin,5,0.057876672,5.80%,1.6840543642786185,?,
+News Corp,Revenue growth,1,0.06814955,6.80%,6.814955,?,
+News Corp,Operating margin,2,,–,,,
+News Corp,Net margin,3,0.063469207,6.30%,-7.6142719,,?
+News Corp,ROA,4,0.036863098,3.70%,-3.9246293,,?
+News Corp,Operating cash flow margin,5,,–,,,
+PBF Holding Co LLC,Revenue growth,1,-0.114281741,-11.40%,-11.4281741,,?
+PBF Holding Co LLC,Operating margin,2,-0.009987132,-1.00%,1.5204914999999999,?,
+PBF Holding Co LLC,Net margin,3,-0.016431324,-1.60%,1.0641132000000002,?,
+PBF Holding Co LLC,ROA,4,-0.041123156,-4.10%,3.8605828,?,
+PBF Holding Co LLC,Operating cash flow margin,5,-0.00936251,-0.90%,-0.522681788,,?
+"Oscar Health, Inc.",Revenue growth,1,0.275003585,27.50%,27.5003585,?,
+"Oscar Health, Inc.",Operating margin,2,-0.033872535,-3.40%,-4.0112208,,?
+"Oscar Health, Inc.",Net margin,3,-0.037871535,-3.80%,-4.0642641,,?
+"Oscar Health, Inc.",ROA,4,-0.070058847,-7.00%,-7.5312854,,?
+"Oscar Health, Inc.",Operating cash flow margin,5,0.093565853,9.40%,-1.301940196,,?
+"Intercontinental Exchange, Inc.",Revenue growth,1,0.074738543,7.50%,7.4738543,?,
+"Intercontinental Exchange, Inc.",Operating margin,2,0.389952532,39.00%,2.357212200000003,?,
+"Intercontinental Exchange, Inc.",Net margin,3,0.262262658,26.20%,2.809889599999998,?,
+"Intercontinental Exchange, Inc.",ROA,4,0.024217055,2.40%,0.4464925000000002,?,
+"Intercontinental Exchange, Inc.",Operating cash flow margin,5,0.36882911392405066,36.90%,-2.305933094,,?
+Dell Technologies Inc.,Revenue growth,1,0.188046083,18.80%,18.8046083,?,
+Dell Technologies Inc.,Operating margin,2,0.071773327,7.20%,0.6510213,?,
+Dell Technologies Inc.,Net margin,3,0.052282055,5.20%,0.4231996000000002,?,
+Dell Technologies Inc.,ROA,4,0.058606323,5.90%,0.10234980000000046,?,
+Dell Technologies Inc.,Operating cash flow margin,5,0.098513273,9.90%,5.120614824483597,?,
+Murphy USA Inc.,Revenue growth,1,-0.042495912,-4.20%,-4.2495912,,?
+Murphy USA Inc.,Operating margin,2,0.037066653,3.70%,0.0369904,?,
+Murphy USA Inc.,Net margin,3,0.024277755,2.40%,-0.0544047,,?
+Murphy USA Inc.,ROA,4,0.099581023,10.00%,-1.1062803,,?
+Murphy USA Inc.,Operating cash flow margin,5,0.041988238,4.20%,0.011966237,?,
+"Sprouts Farmers Market, Inc.",Revenue growth,1,0.140799089,14.10%,14.0799089,?,
+"Sprouts Farmers Market, Inc.",Operating margin,2,0.077917966,7.80%,1.2562603000000006,?,
+"Sprouts Farmers Market, Inc.",Net margin,3,0.059466335,5.90%,1.0161152999999998,?,
+"Sprouts Farmers Market, Inc.",ROA,4,0.125923106,12.60%,2.1382467000000003,?,
+"Sprouts Farmers Market, Inc.",Operating cash flow margin,5,0.081306504,8.10%,-0.227812642,,?
+"Burlington Stores, Inc.",Revenue growth,1,0.087644806,8.80%,8.7644806,?,
+"Burlington Stores, Inc.",Operating margin,2,,–,,,
+"Burlington Stores, Inc.",Net margin,3,0.05274987,5.30%,0.5392334999999998,?,
+"Burlington Stores, Inc.",ROA,4,0.061513206,6.20%,0.4088430000000004,?,
+"Burlington Stores, Inc.",Operating cash flow margin,5,0.10645729931329975,10.60%,2.527343757907061,?,
+Plains GP Holdings LP,Revenue growth,1,-0.116050566,-11.60%,-11.6050566,,?
+Plains GP Holdings LP,Operating margin,2,0.032262437,3.20%,1.5047571,?,
+Plains GP Holdings LP,Net margin,3,0.005874113,0.60%,0.38171160000000004,?,
+Plains GP Holdings LP,ROA,4,0.008313084,0.80%,0.4602175,?,
+Plains GP Holdings LP,Operating cash flow margin,5,0.06621933,6.60%,1.6611757407588745,?,
+Aramark,Revenue growth,1,0.063537555,6.40%,6.353755499999999,?,
+Aramark,Operating margin,2,0.042787918,4.30%,0.21855310000000044,?,
+Aramark,Net margin,3,0.017636914,1.80%,0.25500509999999993,?,
+Aramark,ROA,4,0.024532364,2.50%,0.3819540999999999,?,
+Aramark,Operating cash flow margin,5,,–,,,
+Hilton Worldwide Holdings Inc.,Revenue growth,1,0.077411849,7.70%,7.7411849,?,
+Hilton Worldwide Holdings Inc.,Operating margin,2,0.223689675,22.40%,1.1590158000000017,?,
+Hilton Worldwide Holdings Inc.,Net margin,3,0.121023341,12.10%,-1.6349131,,?
+Hilton Worldwide Holdings Inc.,ROA,4,0.086860618,8.70%,-0.604581,,?
+Hilton Worldwide Holdings Inc.,Operating cash flow margin,5,0.17684193039288978,17.70%,-0.330841863,,?
+"Caesars Entertainment, Inc.",Revenue growth,1,0.021431747,2.10%,2.1431747000000003,?,
+"Caesars Entertainment, Inc.",Operating margin,2,0.161762145,16.20%,-4.3128918,,?
+"Caesars Entertainment, Inc.",Net margin,3,-0.04370538,-4.40%,-1.8983281,,?
+"Caesars Entertainment, Inc.",ROA,4,-0.015866494,-1.60%,-0.733627,,?
+"Caesars Entertainment, Inc.",Operating cash flow margin,5,0.11335538916942364,11.30%,1.7757345594501457,?,
+"Arista Networks, Inc.",Revenue growth,1,0.285950628,28.60%,28.595062799999997,?,
+"Arista Networks, Inc.",Operating margin,2,0.428184372,42.80%,0.7716200000000006,?,
+"Arista Networks, Inc.",Net margin,3,0.389908613,39.00%,-1.735121,,?
+"Arista Networks, Inc.",ROA,4,0.1805477,18.10%,-2.2536913,,?
+"Arista Networks, Inc.",Operating cash flow margin,5,0.4854592091675272,48.50%,-4.404567335,,?
+Wayfair Inc.,Revenue growth,1,0.051134925,5.10%,5.1134924999999996,?,
+Wayfair Inc.,Operating margin,2,0.001364695,0.10%,4.026436599999999,?,
+Wayfair Inc.,Net margin,3,-0.025126435,-2.50%,1.6389049,?,
+Wayfair Inc.,ROA,4,-0.090988372,-9.10%,5.1249269,?,
+Wayfair Inc.,Operating cash flow margin,5,0.042867464,4.30%,1.6118666506597565,?,
+Performance Food Group Co,Revenue growth,1,0.071732684,7.20%,7.1732684,?,
+Performance Food Group Co,Operating margin,2,0.013082349,1.30%,0.018638999999999982,?,
+Performance Food Group Co,Net margin,3,0.005296324,0.50%,-0.0078177,,?
+Performance Food Group Co,ROA,4,0.019061918,1.90%,0.0036349,?,
+Performance Food Group Co,Operating cash flow margin,5,0.020838891796077508,2.10%,0.17216559515367652,?,
+Restaurant Brands International Inc.,Revenue growth,1,0.1222936,12.20%,12.22936,?,
+Restaurant Brands International Inc.,Operating margin,2,0.233411066,23.30%,-5.4359574,,?
+Restaurant Brands International Inc.,Net margin,3,0.113949544,11.40%,-5.7951479,,?
+Restaurant Brands International Inc.,ROA,4,0.041967597,4.20%,-1.669593,,?
+Restaurant Brands International Inc.,Operating cash flow margin,5,0.18168327326690692,18.20%,0.2882416735857679,?,
+"PayPal Holdings, Inc.",Revenue growth,1,0.043243073,4.30%,4.3243073,?,
+"PayPal Holdings, Inc.",Operating margin,2,0.182834921,18.30%,1.5366292000000004,?,
+"PayPal Holdings, Inc.",Net margin,3,0.157753527,15.80%,2.7332417999999996,?,
+"PayPal Holdings, Inc.",ROA,4,0.065271351,6.50%,1.2594311000000005,?,
+"PayPal Holdings, Inc.",Operating cash flow margin,5,0.19341613408899072,19.30%,-4.088269913,,?
+Flutter Entertainment PLC,Revenue growth,1,0.166215831,16.60%,16.621583100000002,?,
+Flutter Entertainment PLC,Operating margin,2,0.0021974,0.20%,-5.9661939,,?
+Flutter Entertainment PLC,Net margin,3,-0.024842825,-2.50%,-3.6374716,,?
+Flutter Entertainment PLC,ROA,4,-0.013900273,-1.40%,-2.051036,,?
+Flutter Entertainment PLC,Operating cash flow margin,5,0.072270036,7.20%,-4.176754941,,?
+Kraft Heinz Co,Revenue growth,1,-0.034976399,-3.50%,-3.4976399,,?
+Kraft Heinz Co,Operating margin,2,-0.187194291,-18.70%,-25.231075,,?
+Kraft Heinz Co,Net margin,3,-0.23438377,-23.40%,-34.0551069,,?
+Kraft Heinz Co,ROA,4,-0.071479226,-7.10%,-10.255968,,?
+Kraft Heinz Co,Operating cash flow margin,5,0.1788950364846444,17.90%,1.7013120520858878,?,
+Hewlett Packard Enterprise Co,Revenue growth,1,0.138380854,13.80%,13.8380854,?,
+Hewlett Packard Enterprise Co,Operating margin,2,-0.012742011,-1.30%,-8.543428,,?
+Hewlett Packard Enterprise Co,Net margin,3,0.001662001,0.20%,-8.3942274,,?
+Hewlett Packard Enterprise Co,ROA,4,0.000750929,0.10%,-3.5439467,,?
+Hewlett Packard Enterprise Co,Operating cash flow margin,5,0.085111966,8.50%,-5.897805251,,?
+"Albertsons Companies, Inc.",Revenue growth,1,0.034600931,3.50%,3.4600931,?,
+"Albertsons Companies, Inc.",Operating margin,2,0.008748084,0.90%,-1.0484192,,?
+"Albertsons Companies, Inc.",Net margin,3,0.002613845,0.30%,-0.931039,,?
+"Albertsons Companies, Inc.",ROA,4,0.008122275,0.80%,-2.7705605,,?
+"Albertsons Companies, Inc.",Operating cash flow margin,5,0.028455319,2.80%,-0.488925133,,?
+Alphabet Inc.,Revenue growth,1,0.150900811,15.10%,15.090081099999999,?,
+Alphabet Inc.,Operating margin,2,0.320326386,32.00%,-0.0771386,,?
+Alphabet Inc.,Net margin,3,0.32809878,32.80%,4.206206199999995,?,
+Alphabet Inc.,ROA,4,0.222029596,22.20%,-0.0328351,,?
+Alphabet Inc.,Operating cash flow margin,5,0.40888351587246424,40.90%,5.090478335013682,?,
+"Hertz Global Holdings, Inc",Revenue growth,1,-0.060227649,-6.00%,-6.0227649,,?
+"Hertz Global Holdings, Inc",Operating margin,2,,–,,,
+"Hertz Global Holdings, Inc",Net margin,3,-0.087841016,-8.80%,22.8437026,?,
+"Hertz Global Holdings, Inc",ROA,4,-0.033481242,-3.30%,9.7791118,?,
+"Hertz Global Holdings, Inc",Operating cash flow margin,5,0.1910865475070555,19.10%,-5.468646609,,?
+"Blackstone Real Estate Income Trust, Inc.",Revenue growth,1,-0.066669761,-6.70%,-6.6669761,,?
+"Blackstone Real Estate Income Trust, Inc.",Operating margin,2,0.5067006,50.70%,-12.6328644,,?
+"Blackstone Real Estate Income Trust, Inc.",Net margin,3,-0.412464307,-41.20%,-30.8074968,,?
+"Blackstone Real Estate Income Trust, Inc.",ROA,4,-0.033306655,-3.30%,-2.5645243,,?
+"Blackstone Real Estate Income Trust, Inc.",Operating cash flow margin,5,0.28707245871530135,28.70%,4.239813201586492,?,
+US Foods Holding Corp.,Revenue growth,1,0.040842728,4.10%,4.0842728,?,
+US Foods Holding Corp.,Operating margin,2,0.030412946,3.00%,0.13979759999999986,?,
+US Foods Holding Corp.,Net margin,3,0.017146916,1.70%,0.4104700000000001,?,
+US Foods Holding Corp.,ROA,4,0.04848311,4.80%,1.1716215,?,
+US Foods Holding Corp.,Operating cash flow margin,5,0.034725040584415584,3.50%,0.3729977617443543,?,
+"Yum China Holdings, Inc.",Revenue growth,1,0.043705211,4.40%,4.3705211,?,
+"Yum China Holdings, Inc.",Operating margin,2,0.109349835,10.90%,0.6545270000000005,?,
+"Yum China Holdings, Inc.",Net margin,3,0.078748834,7.90%,-0.1849237,,?
+"Yum China Holdings, Inc.",ROA,4,0.086154132,8.60%,0.42370379999999985,?,
+"Yum China Holdings, Inc.",Operating cash flow margin,5,0.12426888191913198,12.40%,-0.127300961,,?
+Vertiv Holdings Co,Revenue growth,1,0.27685414,27.70%,27.685414,?,
+Vertiv Holdings Co,Operating margin,2,0.178858053,17.90%,0.8184795999999994,?,
+Vertiv Holdings Co,Net margin,3,0.130284754,13.00%,6.8401032,?,
+Vertiv Holdings Co,ROA,4,0.109134978,10.90%,5.484535299999999,?,
+Vertiv Holdings Co,Operating cash flow margin,5,0.2066295858219533,20.70%,4.195997350012798,?,
+Alcoa Corp,Revenue growth,1,0.078688525,7.90%,7.868852499999999,?,
+Alcoa Corp,Operating margin,2,,–,,,
+Alcoa Corp,Net margin,3,0.090172239,9.00%,8.5128103,?,
+Alcoa Corp,ROA,4,0.071734143,7.20%,6.7467931,?,
+Alcoa Corp,Operating cash flow margin,5,0.092354454,9.20%,4.006357554,?,
+TechnipFMC PLC,Revenue growth,1,0.093501261,9.40%,9.3501261,?,
+TechnipFMC PLC,Operating margin,2,0.1445845,14.50%,1.7174858000000015,?,
+TechnipFMC PLC,Net margin,3,0.097044077,9.70%,0.4247406000000009,?,
+TechnipFMC PLC,ROA,4,0.09526398,9.50%,0.9856854999999998,?,
+TechnipFMC PLC,Operating cash flow margin,5,0.17765741094980167,17.80%,7.1858857560614915,?,
+DXC Technology Co,Revenue growth,1,-0.017636547,-1.80%,-1.7636547,,?
+DXC Technology Co,Operating margin,2,0.076716229,7.70%,-0.2453999,,?
+DXC Technology Co,Net margin,3,0.0014236,0.10%,-2.8799382,,?
+DXC Technology Co,ROA,4,0.001396431,0.10%,-2.8062107,,?
+DXC Technology Co,Operating cash flow margin,5,0.098702942,9.90%,-0.991332703,,?
+Carvana Co.,Revenue growth,1,0.486286843,48.60%,48.6286843,?,
+Carvana Co.,Operating margin,2,0.092559787,9.30%,2.0154316000000003,?,
+Carvana Co.,Net margin,3,0.069235311,6.90%,5.3876574999999995,?,
+Carvana Co.,ROA,4,0.106582835,10.70%,8.183036000000001,?,
+Carvana Co.,Operating cash flow margin,5,0.050979234,5.10%,-1.61603839,,?
+Vistra Corp.,Revenue growth,1,0.029842081,3.00%,2.9842081,?,
+Vistra Corp.,Operating margin,2,0.107452926,10.70%,-12.9483906,,?
+Vistra Corp.,Net margin,3,0.053219078,5.30%,-10.1158535,,?
+Vistra Corp.,ROA,4,0.022719615,2.30%,-4.7680173,,?
+Vistra Corp.,Operating cash flow margin,5,0.22945089638065172,22.90%,-3.547014403,,?
+"Delek US Holdings, Inc.",Revenue growth,1,-0.095281889,-9.50%,-9.5281889,,?
+"Delek US Holdings, Inc.",Operating margin,2,0.028070764,2.80%,6.9539858,?,
+"Delek US Holdings, Inc.",Net margin,3,-0.00212629,-0.20%,4.5156070999999995,?,
+"Delek US Holdings, Inc.",ROA,4,-0.003329585,-0.30%,8.0741344,?,
+"Delek US Holdings, Inc.",Operating cash flow margin,5,0.049967826,5.00%,5.560391030802171,?,
+Ingersoll Rand Inc.,Revenue growth,1,0.057484451,5.70%,5.7484451,?,
+Ingersoll Rand Inc.,Operating margin,2,0.149603315,15.00%,-3.0092608,,?
+Ingersoll Rand Inc.,Net margin,3,0.07599106,7.60%,-3.9917717,,?
+Ingersoll Rand Inc.,ROA,4,0.031775354,3.20%,-1.4788184,,?
+Ingersoll Rand Inc.,Operating cash flow margin,5,0.17719483982276596,17.70%,-1.585284504,,?
+Baker Hughes Co,Revenue growth,1,-0.003449639,-0.30%,-0.3449639,,?
+Baker Hughes Co,Operating margin,2,,–,,,
+Baker Hughes Co,Net margin,3,0.093318429,9.30%,-1.3728177,,?
+Baker Hughes Co,ROA,4,0.063305692,6.30%,-1.4347255,,?
+Baker Hughes Co,Operating cash flow margin,5,0.13738145891176576,13.70%,1.7650243273402895,?,
+"Optimum Communications, Inc.",Revenue growth,1,-0.040644745,-4.10%,-4.0644745,,?
+"Optimum Communications, Inc.",Operating margin,2,-0.013102664,-1.30%,-20.0729843,,?
+"Optimum Communications, Inc.",Net margin,3,-0.217569545,-21.80%,-20.6075999,,?
+"Optimum Communications, Inc.",ROA,4,-0.060872651,-6.10%,-5.7626167,,?
+"Optimum Communications, Inc.",Operating cash flow margin,5,0.1430023536555114,14.30%,-3.371501387,,?
+Linde PLC,Revenue growth,1,0.029722769,3.00%,2.9722768999999998,?,
+Linde PLC,Operating margin,2,0.262549285,26.30%,0.0922259,?,
+Linde PLC,Net margin,3,0.202965927,20.30%,0.4056670999999984,?,
+Linde PLC,ROA,4,0.079454485,7.90%,-0.2457502,,?
+Linde PLC,Operating cash flow margin,5,0.30453716236097217,30.50%,1.9034965724098962,?,
+Broadcom Inc.,Revenue growth,1,0.238744329,23.90%,23.874432900000002,?,
+Broadcom Inc.,Operating margin,2,0.398891793,39.90%,13.784940699999998,?,
+Broadcom Inc.,Net margin,3,0.361982876,36.20%,24.7681096,?,
+Broadcom Inc.,ROA,4,0.135167045,13.50%,9.957889,?,
+Broadcom Inc.,Operating cash flow margin,5,0.4310266564402774,43.10%,4.397116336236989,?,
+Cigna Group,Revenue growth,1,4.650565262,465.10%,465.05652619999995,?,
+Cigna Group,Operating margin,2,0.033466715,3.30%,,,
+Cigna Group,Net margin,3,0.021669698,2.20%,,,
+Cigna Group,ROA,4,0.03772187,3.80%,,,
+Cigna Group,Operating cash flow margin,5,0.034925427,3.50%,,,
+"Resideo Technologies, Inc.",Revenue growth,1,0.105161958,10.50%,10.5161958,?,
+"Resideo Technologies, Inc.",Operating margin,2,0.081236617,8.10%,0.4324917999999997,?,
+"Resideo Technologies, Inc.",Net margin,3,-0.070529979,-7.10%,-8.7687204,,?
+"Resideo Technologies, Inc.",ROA,4,-0.062492589,-6.20%,-7.6640656,,?
+"Resideo Technologies, Inc.",Operating cash flow margin,5,-0.152168094,-15.20%,-21.7838853,,?
+Walt Disney Co,Revenue growth,1,0.033537286,3.40%,3.3537286,?,
+Walt Disney Co,Operating margin,2,0.185872385,18.60%,1.5110243999999995,?,
+Walt Disney Co,Net margin,3,0.131363516,13.10%,7.6942045000000014,?,
+Walt Disney Co,ROA,4,0.062800612,6.30%,3.746157800000001,?,
+Walt Disney Co,Operating cash flow margin,5,0.19169711411172888,19.20%,3.8776283560399527,?,
+Dow Inc.,Revenue growth,1,-0.0697328,-7.00%,-6.97328,,?
+Dow Inc.,Operating margin,2,,–,,,
+Dow Inc.,Net margin,3,-0.061148919,-6.10%,-8.9102555,,?
+Dow Inc.,ROA,4,-0.041750658,-4.20%,-6.270613,,?
+Dow Inc.,Operating cash flow margin,5,0.025820656525220177,2.60%,-4.200356841,,?
+Fox Corp,Revenue growth,1,0.050674847,5.10%,5.0674847000000005,?,
+Fox Corp,Operating margin,2,,–,,,
+Fox Corp,Net margin,3,0.100840827,10.10%,-3.983402,,?
+Fox Corp,ROA,4,0.076817009,7.70%,-2.2040503,,?
+Fox Corp,Operating cash flow margin,5,0.11502977928296158,11.50%,-8.889660109,,?
+"Corteva, Inc.",Revenue growth,1,0.029157795,2.90%,2.9157795,?,
+"Corteva, Inc.",Operating margin,2,,–,,,
+"Corteva, Inc.",Net margin,3,0.06286995,6.30%,0.9226703999999996,?,
+"Corteva, Inc.",ROA,4,0.025533901,2.60%,0.33171220000000023,?,
+"Corteva, Inc.",Operating cash flow margin,5,0.195735877,19.60%,6.887285382756813,?,
+"Chewy, Inc.",Revenue growth,1,0.062401492,6.20%,6.2401492,?,
+"Chewy, Inc.",Operating margin,2,0.020180137,2.00%,1.0687108,?,
+"Chewy, Inc.",Net margin,3,0.017680435,1.80%,-1.5427137,,?
+"Chewy, Inc.",ROA,4,0.06618346,6.60%,-6.40869,,?
+"Chewy, Inc.",Operating cash flow margin,5,0.054882355275165655,5.50%,0.46097679146366727,?,
+Otis Worldwide Corp,Revenue growth,1,0.011920623,1.20%,1.1920623,?,
+Otis Worldwide Corp,Operating margin,2,0.147806805,14.80%,0.7003215000000007,?,
+Otis Worldwide Corp,Net margin,3,0.09590465,9.60%,-1.9444905,,?
+Otis Worldwide Corp,ROA,4,0.129916455,13.00%,-1.5452933,,?
+Otis Worldwide Corp,Operating cash flow margin,5,0.11059524634467466,11.10%,0.099563902,?,
+Carrier Global Corp,Revenue growth,1,-0.032864894,-3.30%,-3.2864894,,?
+Carrier Global Corp,Operating margin,2,0.099875845,10.00%,-1.7797374,,?
+Carrier Global Corp,Net margin,3,0.068239297,6.80%,-18.0982441,,?
+Carrier Global Corp,ROA,4,0.0399032,4.00%,-10.9924354,,?
+Carrier Global Corp,Operating cash flow margin,5,0.11555616866694257,11.60%,9.051836736835678,?,
+Viatris Inc,Revenue growth,1,-0.029811456,-3.00%,-2.9811456,,?
+Viatris Inc,Operating margin,2,-0.186232072,-18.60%,-18.6917315,,?
+Viatris Inc,Net margin,3,-0.245798922,-24.60%,-20.2771098,,?
+Viatris Inc,ROA,4,-0.094504088,-9.50%,-7.9222492,,?
+Viatris Inc,Operating cash flow margin,5,0.1619521814837866,16.20%,0.5710026157549924,?,
+Ovintiv Inc.,Revenue growth,1,-0.026660839,-2.70%,-2.6660839,,?
+Ovintiv Inc.,Operating margin,2,0.126964526,12.70%,-4.5566068,,?
+Ovintiv Inc.,Net margin,3,0.139425236,13.90%,1.6501285000000006,?,
+Ovintiv Inc.,ROA,4,0.060912212,6.10%,0.2482795000000003,?,
+Ovintiv Inc.,Operating cash flow margin,5,0.4099685675797036,41.00%,0.3390770376906438,?,
+"DoorDash, Inc.",Revenue growth,1,0.279332214,27.90%,27.9332214,?,
+"DoorDash, Inc.",Operating margin,2,0.052708318,5.30%,5.6252433,?,
+"DoorDash, Inc.",Net margin,3,0.068163593,6.80%,5.6691853,?,
+"DoorDash, Inc.",ROA,4,0.047560914,4.80%,3.7985204,?,
+"DoorDash, Inc.",Operating cash flow margin,5,0.17722534081796312,17.70%,-2.161815853,,?
+APi Group Corp,Revenue growth,1,0.127244229,12.70%,12.724422899999999,?,
+APi Group Corp,Operating margin,2,0.070029073,7.00%,0.10635559999999933,?,
+APi Group Corp,Net margin,3,0.038174693,3.80%,0.2552008000000001,?,
+APi Group Corp,ROA,4,0.033795882,3.40%,0.31285609999999986,?,
+APi Group Corp,Operating cash flow margin,5,0.095942359,9.60%,0.7598101117739064,?,
+Concentrix Corp,Revenue growth,1,0.021506721,2.20%,2.1506721,?,
+Concentrix Corp,Operating margin,2,-0.093446407,-9.30%,-15.5447987,,?
+Concentrix Corp,Net margin,3,-0.130160168,-13.00%,-15.6277188,,?
+Concentrix Corp,ROA,4,-0.118847113,-11.90%,-13.9796811,,?
+Concentrix Corp,Operating cash flow margin,5,0.082127601,8.20%,1.2733803351511392,?,
+Arko Corp.,Revenue growth,1,-0.124655948,-12.50%,-12.4655948,,?
+Arko Corp.,Operating margin,2,0.013384233,1.30%,0.2616206000000001,?,
+Arko Corp.,Net margin,3,0.002975611,0.30%,0.0588404,?,
+Arko Corp.,ROA,4,0.006434288,0.60%,0.0677047,?,
+Arko Corp.,Operating cash flow margin,5,0.025196014,2.50%,-0.021156366,,?
+"Coupang, Inc.",Revenue growth,1,0.140940928,14.10%,14.094092799999999,?,
+"Coupang, Inc.",Operating margin,2,0.013696647,1.40%,-0.0708005,,?
+"Coupang, Inc.",Net margin,3,0.00602305,0.60%,0.0935168,?,
+"Coupang, Inc.",ROA,4,0.011693934,1.20%,0.16574379999999989,?,
+"Coupang, Inc.",Operating cash flow margin,5,0.051340707708345396,5.10%,-1.096932269,,?
+"Marvell Technology, Inc.",Revenue growth,1,0.420872852,42.10%,42.087285200000004,?,
+"Marvell Technology, Inc.",Operating margin,2,0.16143558,16.10%,28.6329378,?,
+"Marvell Technology, Inc.",Net margin,3,0.325836526,32.60%,47.928788100000006,?,
+"Marvell Technology, Inc.",ROA,4,0.119814407,12.00%,16.361652999999997,?,
+"Marvell Technology, Inc.",Operating cash flow margin,5,0.21361628389427184,21.40%,-7.78892733,,?
+"GXO Logistics, Inc.",Revenue growth,1,0.125459049,12.50%,12.545904899999998,?,
+"GXO Logistics, Inc.",Operating margin,2,0.018591592,1.90%,-0.0026565,,?
+"GXO Logistics, Inc.",Net margin,3,0.00242829,0.20%,-0.9015898,,?
+"GXO Logistics, Inc.",ROA,4,0.002609688,0.30%,-0.9284507,,?
+"GXO Logistics, Inc.",Operating cash flow margin,5,0.032933677,3.30%,-1.395333265,,?
+"Core & Main, Inc.",Revenue growth,1,0.027684451,2.80%,2.7684451,?,
+"Core & Main, Inc.",Operating margin,2,0.094416111,9.40%,-0.2210686,,?
+"Core & Main, Inc.",Net margin,3,0.057669674,5.80%,0.2435162999999997,?,
+"Core & Main, Inc.",ROA,4,0.072473295,7.20%,0.24562589999999884,?,
+"Core & Main, Inc.",Operating cash flow margin,5,0.085000654,8.50%,0.15441291905195775,?,
+"Apollo Global Management, Inc.",Revenue growth,1,0.227272727,22.70%,22.7272727,?,
+"Apollo Global Management, Inc.",Operating margin,2,,–,,,
+"Apollo Global Management, Inc.",Net margin,3,0.108958158,10.90%,-6.6311812,,?
+"Apollo Global Management, Inc.",ROA,4,0.007575675,0.80%,-0.4536155,,?
+"Apollo Global Management, Inc.",Operating cash flow margin,5,0.22609129770039627,22.60%,10.152210110087111,?,
+Galaxy Digital Inc.,Revenue growth,1,0.418109062,41.80%,41.8109062,?,
+Galaxy Digital Inc.,Operating margin,2,,–,,,
+Galaxy Digital Inc.,Net margin,3,-0.003995399,-0.40%,-1.2135049,,?
+Galaxy Digital Inc.,ROA,4,-0.021267825,-2.10%,-6.9965727,,?
+Galaxy Digital Inc.,Operating cash flow margin,5,-0.005241734,-0.50%,-0.042729697,,?
+"BrightSpring Health Services, Inc.",Revenue growth,1,0.145927847,14.60%,14.5927847,?,
+"BrightSpring Health Services, Inc.",Operating margin,2,0.022869024,2.30%,1.3287142000000003,?,
+"BrightSpring Health Services, Inc.",Net margin,3,0.014768216,1.50%,1.6371380000000002,?,
+"BrightSpring Health Services, Inc.",ROA,4,0.029729729,3.00%,3.2777581,?,
+"BrightSpring Health Services, Inc.",Operating cash flow margin,5,0.037966505568618074,3.80%,3.5856350765943374,?,
+"Kyndryl Holdings, Inc.",Revenue growth,1,0.0023245,0.20%,0.23245000000000002,?,
+"Kyndryl Holdings, Inc.",Operating margin,2,,–,,,
+"Kyndryl Holdings, Inc.",Net margin,3,0.013119534,1.30%,-0.3616868,,?
+"Kyndryl Holdings, Inc.",ROA,4,0.015775635,1.60%,-0.8334583,,?
+"Kyndryl Holdings, Inc.",Operating cash flow margin,5,0.062814736,6.30%,0.025247289,?,
+Constellation Energy Corp,Revenue growth,1,0.083375764,8.30%,8.3375764,?,
+Constellation Energy Corp,Operating margin,2,0.120863197,12.10%,-6.3793965,,?
+Constellation Energy Corp,Net margin,3,0.09082364,9.10%,-6.8247983,,?
+Constellation Energy Corp,ROA,4,0.040507258,4.10%,-3.0327492,,?
+Constellation Energy Corp,Operating cash flow margin,5,0.16594211412681628,16.60%,27.049065452057054,?,
+"Corebridge Financial, Inc.",Revenue growth,1,-0.01597359,-1.60%,-1.597359,,?
+"Corebridge Financial, Inc.",Operating margin,2,,–,,,
+"Corebridge Financial, Inc.",Net margin,3,-0.019804123,-2.00%,-13.8541144,,?
+"Corebridge Financial, Inc.",ROA,4,-0.000885026,-0.10%,-0.6611829,,?
+"Corebridge Financial, Inc.",Operating cash flow margin,5,0.10935555435311942,10.90%,-0.517508832,,?
+Ingram Micro Holding Corp,Revenue growth,1,0.095294751,9.50%,9.529475099999999,?,
+Ingram Micro Holding Corp,Operating margin,2,0.016685509,1.70%,-0.0360352,,?
+Ingram Micro Holding Corp,Net margin,3,0.006238686,0.60%,0.0732188,?,
+Ingram Micro Holding Corp,ROA,4,0.01543382,1.50%,0.13642589999999996,?,
+Ingram Micro Holding Corp,Operating cash flow margin,5,0.017431357324625613,1.70%,1.0474011355827186,?,
+HF Sinclair Corp,Revenue growth,1,-0.05986704,-6.00%,-5.986704,,?
+HF Sinclair Corp,Operating margin,2,0.034500726,3.50%,2.5368466,?,
+HF Sinclair Corp,Net margin,3,0.021548997,2.20%,1.5355855000000003,?,
+HF Sinclair Corp,ROA,4,0.035069655,3.50%,2.4434552999999997,?,
+HF Sinclair Corp,Operating cash flow margin,5,0.048941159,4.90%,1.0102810460966818,?,
+GE Healthcare Technologies Inc.,Revenue growth,1,0.04844449,4.80%,4.844449,?,
+GE Healthcare Technologies Inc.,Operating margin,2,0.133963636,13.40%,0.0525246,?,
+GE Healthcare Technologies Inc.,Net margin,3,0.101042424,10.10%,-0.0269085,,?
+GE Healthcare Technologies Inc.,ROA,4,0.056467783,5.60%,-0.3763714,,?
+GE Healthcare Technologies Inc.,Operating cash flow margin,5,,–,,,
+Kenvue Inc.,Revenue growth,1,-0.021417017,-2.10%,-2.1417017,,?
+Kenvue Inc.,Operating margin,2,0.159613859,16.00%,4.0493833,?,
+Kenvue Inc.,Net margin,3,0.097196509,9.70%,3.055141,?,
+Kenvue Inc.,ROA,4,0.054291624,5.40%,1.4058821,?,
+Kenvue Inc.,Operating cash flow margin,5,0.145265803,14.50%,3.0804463325327602,?,
+Solventum Corp,Revenue growth,1,0.00860189,0.90%,0.8601889999999999,?,
+Solventum Corp,Operating margin,2,0.261981982,26.20%,13.646707999999999,?,
+Solventum Corp,Net margin,3,0.186906907,18.70%,12.887443800000002,?,
+Solventum Corp,ROA,4,0.108856863,10.90%,7.5724125,?,
+Solventum Corp,Operating cash flow margin,5,0.044324324,4.40%,-9.924243119,,?
+GE Vernova Inc.,Revenue growth,1,0.089680836,9.00%,8.9680836,?,
+GE Vernova Inc.,Operating margin,2,0.03646107,3.60%,2.2978889,?,
+GE Vernova Inc.,Net margin,3,0.128296732,12.80%,8.3871371,?,
+GE Vernova Inc.,ROA,4,0.077504126,7.80%,4.735942400000001,?,
+GE Vernova Inc.,Operating cash flow margin,5,0.13100241672796048,13.10%,5.706510457682265,?,
+"Venture Global, Inc.",Revenue growth,1,1.769308126,176.90%,176.9308126,?,
+"Venture Global, Inc.",Operating margin,2,0.374464376,37.40%,1.9878695999999973,?,
+"Venture Global, Inc.",Net margin,3,0.19848936,19.80%,-15.2677173,,?
+"Venture Global, Inc.",ROA,4,0.051135726,5.10%,1.0989489,?,
+"Venture Global, Inc.",Operating cash flow margin,5,0.47686832740213525,47.70%,4.464789296931143,?,
+"Amentum Holdings, Inc.",Revenue growth,1,0.715903672,71.60%,71.5903672,?,
+"Amentum Holdings, Inc.",Operating margin,2,0.033349545,3.30%,-0.1342873,,?
+"Amentum Holdings, Inc.",Net margin,3,0.004585562,0.50%,1.4361432,?,
+"Amentum Holdings, Inc.",ROA,4,0.005759162,0.60%,1.2607333,?,
+"Amentum Holdings, Inc.",Operating cash flow margin,5,0.037726673,3.80%,3.212342996040603,?,
+"BlackRock, Inc.",Revenue growth,1,0.186651639,18.70%,18.6651639,?,
+"BlackRock, Inc.",Operating margin,2,0.290923356,29.10%,-8.0223799,,?
+"BlackRock, Inc.",Net margin,3,0.229311199,22.90%,-8.2787591,,?
+"BlackRock, Inc.",ROA,4,0.03266509,3.30%,-1.3282318,,?
+"BlackRock, Inc.",Operating cash flow margin,5,0.16216551040634292,16.20%,-8.069233249,,?
+Medline Inc.,Revenue growth,1,0.114674403,11.50%,11.4674403,?,
+Medline Inc.,Operating margin,2,0.077799662,7.80%,-0.6334105,,?
+Medline Inc.,Net margin,3,0.040763928,4.10%,-0.4831399,,?
+Medline Inc.,ROA,4,0.030116412,3.00%,-0.2208898,,?
+Medline Inc.,Operating cash flow margin,5,0.061339336,6.10%,-0.801417484,,?
+"FedEx Freight Holding Company, Inc.",Revenue growth,1,-0.010908682,-1.10%,-1.0908682,,?
+"FedEx Freight Holding Company, Inc.",Operating margin,2,0.061398522,6.10%,-9.6496215,,?
+"FedEx Freight Holding Company, Inc.",Net margin,3,0.074474133,7.40%,-7.6897887,,?
+"FedEx Freight Holding Company, Inc.",ROA,4,0.09514817,9.50%,-17.2872539,,?
+"FedEx Freight Holding Company, Inc.",Operating cash flow margin,5,0.018988061398521886,1.90%,-15.31891766,,?
+"Sunbelt Rentals Holdings, Inc.",Revenue growth,1,0.033639144,3.40%,3.3639144,?,
+"Sunbelt Rentals Holdings, Inc.",Operating margin,2,0.195535234,19.60%,-3.604664,,?
+"Sunbelt Rentals Holdings, Inc.",Net margin,3,0.118791465,11.90%,-2.5124761,,?
+"Sunbelt Rentals Holdings, Inc.",ROA,4,0.059502425,6.00%,-1.1184876,,?
+"Sunbelt Rentals Holdings, Inc.",Operating cash flow margin,5,0.33925049309664695,33.90%,-1.697228514,,?
+Sunococorp LLC,Revenue growth,1,0.110518662,11.10%,11.051866200000001,?,
+Sunococorp LLC,Operating margin,2,0.037101702,3.70%,0.22451380000000007,?,
+Sunococorp LLC,Net margin,3,-0.000198405,0.00%,-0.0198405,,?
+Sunococorp LLC,ROA,4,-0.000176292,0.00%,-0.0176292,,?
+Sunococorp LLC,Operating cash flow margin,5,0.04729971,4.70%,2.310722806570221,?,
